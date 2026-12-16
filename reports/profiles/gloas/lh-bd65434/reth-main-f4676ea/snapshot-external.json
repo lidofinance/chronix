@@ -1,0 +1,27 @@
+{
+  "passed": true,
+  "local": {
+    "passed": true,
+    "savedSlot": 3,
+    "finalSlot": 6,
+    "retainedSeedPrecedence": true,
+    "elapsedMs": 22116.986833000003
+  },
+  "https": {
+    "passed": true,
+    "savedSlot": 3,
+    "finalSlot": 128,
+    "retainedSeedPrecedence": false,
+    "elapsedMs": 28849.032333000003
+  },
+  "archiveBytes": 345720,
+  "archiveSha256": "0d3f77401895b67570d7f5483950235f2e1a8791d3b902dea85ebbe6ed69659f",
+  "elapsedMs": 73044.558083,
+  "profile": "gloas",
+  "bake": "lh-bd65434",
+  "bakeKey": "632a4f161906612477f97d96823a9b9d8c7a59cd3811c7e53c383e5f586f0d9d",
+  "el": "reth-main-f4676ea",
+  "elImage": "sha256:c0829596463ba0511b5a16e1de232efb3844349d5718fc2655b366db67cf2a3d",
+  "runId": "398b5803-7425-412b-bc8b-b1320f377455",
+  "recordedAt": "2026-12-16T12:27:28.069Z"
+}

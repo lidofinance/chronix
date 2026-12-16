@@ -1,0 +1,33 @@
+{
+  "passed": true,
+  "savedSlot": 3,
+  "restores": [
+    {
+      "elapsedMs": 27172.414125000003
+    },
+    {
+      "elapsedMs": 28764.273624999994
+    }
+  ],
+  "savedSszBytes": 3144225,
+  "savedSszSha256": "cb610a663fdc6020c7faf7d022eb9ecff1b573861a6ca2eaff848ca9e0ec1d63",
+  "stableFrontends": [
+    "el",
+    "cl",
+    "vc"
+  ],
+  "restoredContractExecutes": true,
+  "fastWarpAfterRestore": {
+    "from": 128,
+    "to": 8320
+  },
+  "finalizedEpoch": "260",
+  "elapsedMs": 112280.747,
+  "profile": "gloas",
+  "bake": "lh-bd65434",
+  "bakeKey": "632a4f161906612477f97d96823a9b9d8c7a59cd3811c7e53c383e5f586f0d9d",
+  "el": "geth-master-5d8fd6b",
+  "elImage": "sha256:50acd60c272047362ff5369de1eae09dc0094ba714eeff0f88e8ab64d53903e5",
+  "runId": "37430bb2-5d3c-4d18-af72-e8924d4e35e6",
+  "recordedAt": "2026-12-16T13:14:33.488Z"
+}

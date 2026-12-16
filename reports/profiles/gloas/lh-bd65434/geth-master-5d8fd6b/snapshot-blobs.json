@@ -1,0 +1,28 @@
+{
+  "passed": true,
+  "elapsedMs": 67211.724625,
+  "savedSlot": 4,
+  "transaction": "0x7a35f5b4f1c6551317fd8ca8356f4be6bc7633d584fd9f554fe4641dc764f191",
+  "blockRoot": "0x516a74c1aae3b747526759a5e96fa26a061f48bc2745a6a2034922f5d775b975",
+  "savedStateSha256": "0x18985bf9b4cb067ae3ed44f1a0e57343f3bfe6ec68ad4cc71527b4c7917f1048",
+  "columns": {
+    "count": 128,
+    "bytes": 275968,
+    "sha256": "0x7ec6d18bed22b4cce56933e11b4804ebffeb69bd37a9a46eaa1a0f3b4645c298"
+  },
+  "envelope": {
+    "bytes": 1954,
+    "sha256": "0xcc547e05bd7d33e8158eac3694bd18bc3a4c39d22d5d9e308cb29143722856ff"
+  },
+  "nextStateSha256": "0xb4075ce8f308a5caf48d1dda6dc5a2dbfc0fd933cf64507b88867adc8a6ae50b",
+  "finalStateSha256": "0x0f1bfd7dd0fafab003b49db02e4430a3b2f6b5498d595ea25686801a9a4fda17",
+  "finalizedExecution": "0xaf891d9a6c95242674b8d5901711d8891d495b3c61c974fd40f1c38f03662dc4",
+  "coverage": "EL-accepted KZG sidecar, verified custody columns and raw blob, exact snapshot restore and branch replay",
+  "profile": "gloas",
+  "bake": "lh-bd65434",
+  "bakeKey": "632a4f161906612477f97d96823a9b9d8c7a59cd3811c7e53c383e5f586f0d9d",
+  "el": "geth-master-5d8fd6b",
+  "elImage": "sha256:50acd60c272047362ff5369de1eae09dc0094ba714eeff0f88e8ab64d53903e5",
+  "runId": "37430bb2-5d3c-4d18-af72-e8924d4e35e6",
+  "recordedAt": "2026-12-16T13:24:15.616Z"
+}

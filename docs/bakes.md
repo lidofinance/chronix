@@ -206,7 +206,7 @@ affected profiles to be verified again, without necessarily rebuilding their cli
 
 Gloas finality is checked through the execution parent of the finalized Beacon checkpoint: that
 checkpoint's own envelope is not yet the finalized payload. This follows the
-[pinned Lighthouse implementation](https://github.com/sigp/lighthouse/blob/2d281dfa1b407f7c81cd123954a9fd18ee8f02d2/consensus/proto_array/src/proto_array_fork_choice.rs#L363).
+[pinned Lighthouse implementation](https://github.com/sigp/lighthouse/blob/bd6543400a2b0755decc803b0cd78f0c6a8588c2/consensus/proto_array/src/proto_array_fork_choice.rs#L368).
 
 Use `--rust-image` for another toolchain. `--baseline-image` selects an ordinary Lighthouse for
 checks without controlled clocks. To run a particular bake's native regression:

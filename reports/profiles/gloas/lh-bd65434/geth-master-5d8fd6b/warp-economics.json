@@ -1,0 +1,3686 @@
+{
+  "passed": true,
+  "criteria": [
+    "W03",
+    "W04",
+    "W07"
+  ],
+  "scope": "96-slot healthy fixed-registry regression; not full acceptance or performance",
+  "samples": [
+    {
+      "method": "advanceTime",
+      "elapsedMs": 8374.600833,
+      "start": {
+        "id": "economics-57d76f47",
+        "profile": "gloas",
+        "bake": "lh-bd65434",
+        "bakeKey": "632a4f161906612477f97d96823a9b9d8c7a59cd3811c7e53c383e5f586f0d9d",
+        "sessionId": "ec1541a4-ada2-416b-801c-17b735597d4c",
+        "now": 2000001547.5,
+        "slot": 128,
+        "automine": false,
+        "intervalMining": 0,
+        "el": {
+          "baseFeePerGas": "0x2a",
+          "blobGasUsed": "0x0",
+          "blockAccessListHash": "0xef3609f43cc76d0ffdf523e3307937f72981dd61bedad88c41e8977dfa6257d5",
+          "difficulty": "0x0",
+          "excessBlobGas": "0x0",
+          "extraData": "0xd883011107846765746888676f312e32372e31856c696e7578",
+          "gasLimit": "0xa85014b",
+          "gasUsed": "0x0",
+          "hash": "0x5f99ec554e88d969bdefea01edd9e50b31d37ad6e09aadff36a644ff04b65010",
+          "logsBloom": "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "miner": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+          "mixHash": "0xe18c561b3272154015630b930d9388ce971e083ea46b188d91a2cc959ae5c577",
+          "nonce": "0x0000000000000000",
+          "number": "0x80",
+          "parentBeaconBlockRoot": "0x81ba45561e4539f912dd2c2914d1d98f6d061870b49fc5f994bf4790aba2914d",
+          "parentHash": "0x6de8e7172179b1004cc1315096aa9c1f39d812a361e308a7465451b72cb99263",
+          "receiptsRoot": "0x56e81f171bcc55a6ff8345e692c0f86e5b48e01b996cadc001622fb5e363b421",
+          "requestsHash": "0xe3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "sha3Uncles": "0x1dcc4de8dec75d7aab85b567b6ccd41ad312451b948a7413f0a142fd40d49347",
+          "size": "0x483",
+          "slotNumber": "0x80",
+          "stateRoot": "0x9cd279db49b5130d57eb1ddc31a3d683f45a02567661da5b2c9827a259152262",
+          "timestamp": "0x77359a00",
+          "transactions": [],
+          "transactionsRoot": "0x56e81f171bcc55a6ff8345e692c0f86e5b48e01b996cadc001622fb5e363b421",
+          "uncles": [],
+          "withdrawals": [
+            {
+              "index": "0x7c1",
+              "validatorIndex": "0x10",
+              "address": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+              "amount": "0x12826b"
+            },
+            {
+              "index": "0x7c2",
+              "validatorIndex": "0x11",
+              "address": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+              "amount": "0x12826b"
+            },
+            {
+              "index": "0x7c3",
+              "validatorIndex": "0x12",
+              "address": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+              "amount": "0x17f609"
+            },
+            {
+              "index": "0x7c4",
+              "validatorIndex": "0x13",
+              "address": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+              "amount": "0x12826b"
+            },
+            {
+              "index": "0x7c5",
+              "validatorIndex": "0x14",
+              "address": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+              "amount": "0x12826b"
+            },
+            {
+              "index": "0x7c6",
+              "validatorIndex": "0x15",
+              "address": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+              "amount": "0x12826b"
+            },
+            {
+              "index": "0x7c7",
+              "validatorIndex": "0x16",
+              "address": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+              "amount": "0x17f609"
+            },
+            {
+              "index": "0x7c8",
+              "validatorIndex": "0x17",
+              "address": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+              "amount": "0x12826b"
+            },
+            {
+              "index": "0x7c9",
+              "validatorIndex": "0x18",
+              "address": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+              "amount": "0x12826b"
+            },
+            {
+              "index": "0x7ca",
+              "validatorIndex": "0x19",
+              "address": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+              "amount": "0x12826b"
+            },
+            {
+              "index": "0x7cb",
+              "validatorIndex": "0x1a",
+              "address": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+              "amount": "0x12826b"
+            },
+            {
+              "index": "0x7cc",
+              "validatorIndex": "0x1b",
+              "address": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+              "amount": "0x12826b"
+            },
+            {
+              "index": "0x7cd",
+              "validatorIndex": "0x1c",
+              "address": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+              "amount": "0x12826b"
+            },
+            {
+              "index": "0x7ce",
+              "validatorIndex": "0x1d",
+              "address": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+              "amount": "0x12826b"
+            },
+            {
+              "index": "0x7cf",
+              "validatorIndex": "0x1e",
+              "address": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+              "amount": "0x12826b"
+            },
+            {
+              "index": "0x7d0",
+              "validatorIndex": "0x1f",
+              "address": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+              "amount": "0x12826b"
+            }
+          ],
+          "withdrawalsRoot": "0x87fcc9096ce94ff57d59c13880345119294fdae74a3e5b5e4fc3470f60479f91"
+        },
+        "finality": {
+          "execution_optimistic": false,
+          "finalized": false,
+          "data": {
+            "previous_justified": {
+              "epoch": "2",
+              "root": "0xf5cb8268452e93af8b4630996cd4a73b115e3226560349eb3e29c4d234c6d97d"
+            },
+            "current_justified": {
+              "epoch": "3",
+              "root": "0x0621e8ae42b0505c471d14aebdbe08639a031913ee84cd2bdbc15976ca77451a"
+            },
+            "finalized": {
+              "epoch": "2",
+              "root": "0xf5cb8268452e93af8b4630996cd4a73b115e3226560349eb3e29c4d234c6d97d"
+            }
+          }
+        }
+      },
+      "end": {
+        "id": "economics-57d76f47",
+        "profile": "gloas",
+        "bake": "lh-bd65434",
+        "bakeKey": "632a4f161906612477f97d96823a9b9d8c7a59cd3811c7e53c383e5f586f0d9d",
+        "sessionId": "ec1541a4-ada2-416b-801c-17b735597d4c",
+        "now": 2000002699.5,
+        "slot": 224,
+        "automine": false,
+        "intervalMining": 0,
+        "el": {
+          "baseFeePerGas": "0x7",
+          "blobGasUsed": "0x0",
+          "blockAccessListHash": "0xfcaecaf0ee735261786b2f7e2bb760d428ecc03193489d5a3a1cc0fc216c528f",
+          "difficulty": "0x0",
+          "excessBlobGas": "0x0",
+          "extraData": "0xd883011107846765746888676f312e32372e31856c696e7578",
+          "gasLimit": "0x993e615",
+          "gasUsed": "0x0",
+          "hash": "0x251d50f49a1640363d8cf7383f47fe12b5edaf5135446e0a4ddb368f59072733",
+          "logsBloom": "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "miner": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+          "mixHash": "0x0c3da5708b5369766787362ab727ed3a35989997cfa65c01e8dda79d563e210c",
+          "nonce": "0x0000000000000000",
+          "number": "0xe0",
+          "parentBeaconBlockRoot": "0xca72b6d5582e0b17acb2bf39354b9cbda00c039ca886e9f89d8d3fc50e0b9f7b",
+          "parentHash": "0x8351593b468c63f6760cfe6419016b727a96ca20416df1780c44333c4b671698",
+          "receiptsRoot": "0x56e81f171bcc55a6ff8345e692c0f86e5b48e01b996cadc001622fb5e363b421",
+          "requestsHash": "0xe3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "sha3Uncles": "0x1dcc4de8dec75d7aab85b567b6ccd41ad312451b948a7413f0a142fd40d49347",
+          "size": "0x483",
+          "slotNumber": "0xe0",
+          "stateRoot": "0x2676cc3ebec98c076851551d7a187f110b2aca36d2584080dd64bd73c83ba916",
+          "timestamp": "0x77359e80",
+          "transactions": [],
+          "transactionsRoot": "0x56e81f171bcc55a6ff8345e692c0f86e5b48e01b996cadc001622fb5e363b421",
+          "uncles": [],
+          "withdrawals": [
+            {
+              "index": "0xdc1",
+              "validatorIndex": "0x10",
+              "address": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+              "amount": "0x12826b"
+            },
+            {
+              "index": "0xdc2",
+              "validatorIndex": "0x11",
+              "address": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+              "amount": "0x12826b"
+            },
+            {
+              "index": "0xdc3",
+              "validatorIndex": "0x12",
+              "address": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+              "amount": "0x12826b"
+            },
+            {
+              "index": "0xdc4",
+              "validatorIndex": "0x13",
+              "address": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+              "amount": "0x12826b"
+            },
+            {
+              "index": "0xdc5",
+              "validatorIndex": "0x14",
+              "address": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+              "amount": "0x12826b"
+            },
+            {
+              "index": "0xdc6",
+              "validatorIndex": "0x15",
+              "address": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+              "amount": "0x12826b"
+            },
+            {
+              "index": "0xdc7",
+              "validatorIndex": "0x16",
+              "address": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+              "amount": "0x12826b"
+            },
+            {
+              "index": "0xdc8",
+              "validatorIndex": "0x17",
+              "address": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+              "amount": "0x12826b"
+            },
+            {
+              "index": "0xdc9",
+              "validatorIndex": "0x18",
+              "address": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+              "amount": "0x12826b"
+            },
+            {
+              "index": "0xdca",
+              "validatorIndex": "0x19",
+              "address": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+              "amount": "0x12826b"
+            },
+            {
+              "index": "0xdcb",
+              "validatorIndex": "0x1a",
+              "address": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+              "amount": "0x12826b"
+            },
+            {
+              "index": "0xdcc",
+              "validatorIndex": "0x1b",
+              "address": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+              "amount": "0x12826b"
+            },
+            {
+              "index": "0xdcd",
+              "validatorIndex": "0x1c",
+              "address": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+              "amount": "0x12826b"
+            },
+            {
+              "index": "0xdce",
+              "validatorIndex": "0x1d",
+              "address": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+              "amount": "0x12826b"
+            },
+            {
+              "index": "0xdcf",
+              "validatorIndex": "0x1e",
+              "address": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+              "amount": "0x12826b"
+            },
+            {
+              "index": "0xdd0",
+              "validatorIndex": "0x1f",
+              "address": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+              "amount": "0x12826b"
+            }
+          ],
+          "withdrawalsRoot": "0x077091a3e6b653c2ab4c56f0b8d1681fbe2381d89bb3d794a4c8a608275297db"
+        },
+        "finality": {
+          "execution_optimistic": false,
+          "finalized": false,
+          "data": {
+            "previous_justified": {
+              "epoch": "5",
+              "root": "0xc89af8190122d5ca3ee3bb0b3623455bb862045d89bbf7814622f81cc6b3d4cb"
+            },
+            "current_justified": {
+              "epoch": "6",
+              "root": "0x5c96e6152e456d662c6951e4946dd59f25d08988e5e92475e085dc279fa3c9c2"
+            },
+            "finalized": {
+              "epoch": "5",
+              "root": "0xc89af8190122d5ca3ee3bb0b3623455bb862045d89bbf7814622f81cc6b3d4cb"
+            }
+          }
+        }
+      },
+      "participation": [
+        "7",
+        "7",
+        "7",
+        "7",
+        "7",
+        "7",
+        "7",
+        "7",
+        "7",
+        "7",
+        "7",
+        "7",
+        "7",
+        "7",
+        "7",
+        "7",
+        "7",
+        "7",
+        "7",
+        "7",
+        "7",
+        "7",
+        "7",
+        "7",
+        "7",
+        "7",
+        "7",
+        "7",
+        "7",
+        "7",
+        "7",
+        "7",
+        "7",
+        "7",
+        "7",
+        "7",
+        "7",
+        "7",
+        "7",
+        "7",
+        "7",
+        "7",
+        "7",
+        "7",
+        "7",
+        "7",
+        "7",
+        "7",
+        "7",
+        "7",
+        "7",
+        "7",
+        "7",
+        "7",
+        "7",
+        "7",
+        "7",
+        "7",
+        "7",
+        "7",
+        "7",
+        "7",
+        "7",
+        "7"
+      ],
+      "inactivity": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "balances": [
+        "32001210251",
+        "32001210251",
+        "32001210251",
+        "32001210251",
+        "32001210251",
+        "32001210251",
+        "32001210251",
+        "32001210251",
+        "32001210251",
+        "32001210251",
+        "32001210251",
+        "32001210251",
+        "32001210251",
+        "32001210251",
+        "32001210251",
+        "32001210251",
+        "32000001392",
+        "32000001392",
+        "32000001392",
+        "32000001392",
+        "32000001392",
+        "32000001392",
+        "32000001392",
+        "32000001392",
+        "32000001392",
+        "32000001392",
+        "32000001392",
+        "32000001392",
+        "32000001392",
+        "32000001392",
+        "32000001392",
+        "32000001392",
+        "32001213035",
+        "32001213035",
+        "32001213035",
+        "32001213035",
+        "32001213035",
+        "32001213035",
+        "32001213035",
+        "32001213035",
+        "32001213035",
+        "32001570313",
+        "32001213035",
+        "32001213035",
+        "32001213035",
+        "32001570313",
+        "32001213035",
+        "32001213035",
+        "32001211643",
+        "32001211643",
+        "32001211643",
+        "32001211643",
+        "32001211643",
+        "32001568921",
+        "32001211643",
+        "32001211643",
+        "32001211643",
+        "32001211643",
+        "32001211643",
+        "32001211643",
+        "32001211643",
+        "32001568921",
+        "32001211643",
+        "32001211643"
+      ],
+      "rewards": [
+        {
+          "epoch": 4,
+          "data": {
+            "total_rewards": [
+              {
+                "validator_index": "0",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "1",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "2",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "3",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "4",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "5",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "6",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "7",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "8",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "9",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "10",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "11",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "12",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "13",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "14",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "15",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "16",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "17",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "18",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "19",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "20",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "21",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "22",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "23",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "24",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "25",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "26",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "27",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "28",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "29",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "30",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "31",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "32",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "33",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "34",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "35",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "36",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "37",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "38",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "39",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "40",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "41",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "42",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "43",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "44",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "45",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "46",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "47",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "48",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "49",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "50",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "51",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "52",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "53",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "54",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "55",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "56",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "57",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "58",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "59",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "60",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "61",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "62",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "63",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              }
+            ]
+          }
+        },
+        {
+          "epoch": 5,
+          "data": {
+            "total_rewards": [
+              {
+                "validator_index": "0",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "1",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "2",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "3",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "4",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "5",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "6",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "7",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "8",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "9",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "10",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "11",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "12",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "13",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "14",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "15",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "16",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "17",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "18",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "19",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "20",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "21",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "22",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "23",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "24",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "25",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "26",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "27",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "28",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "29",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "30",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "31",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "32",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "33",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "34",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "35",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "36",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "37",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "38",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "39",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "40",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "41",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "42",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "43",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "44",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "45",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "46",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "47",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "48",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "49",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "50",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "51",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "52",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "53",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "54",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "55",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "56",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "57",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "58",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "59",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "60",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "61",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "62",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "63",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              }
+            ]
+          }
+        }
+      ],
+      "blocks": [
+        {
+          "slot": 129,
+          "stateRoot": "0x4642483f6ab3e61cf590062f212b0e253c670134eb7975bf0d7b9f56f87eb438"
+        },
+        {
+          "slot": 130,
+          "stateRoot": "0x1f45cf50b1e5ff24136148fb2b0a3b7419d4a7b7ed61bdd48c10e8dd6d408018"
+        },
+        {
+          "slot": 131,
+          "stateRoot": "0xb6f5a4a9de1ad88f84de1f4f27da2aeda9c00b690cfb354655773813be0740b9"
+        },
+        {
+          "slot": 132,
+          "stateRoot": "0xd41f12a9ce7e414ba692ba703d69bbc0a6e0b29f16dd78ab2df953b07f0e5d83"
+        },
+        {
+          "slot": 133,
+          "stateRoot": "0x4764e6869af42b981a0c8e10b67829ee57d2a394a0b5f7ac7eddd7f2af6faefd"
+        },
+        {
+          "slot": 134,
+          "stateRoot": "0xfb4a1a6c2a12a9d0c6c9fbffdb1852f66a6fe42abf89aab66f3047b4cfd8d815"
+        },
+        {
+          "slot": 135,
+          "stateRoot": "0x302a913284eaf16aab98b9b8d02a0103900c9fb0355a164673d44e406b730479"
+        },
+        {
+          "slot": 136,
+          "stateRoot": "0xe110ddf9b7cbbd46810484fc85ffc482a1c21de73c6bc12f5fc4ec76e3197db5"
+        },
+        {
+          "slot": 137,
+          "stateRoot": "0x43ad8e896362f80da6b15fd5b03f124f00786da8121f49f2b1c3b24969d75095"
+        },
+        {
+          "slot": 138,
+          "stateRoot": "0x998d4de173dee2507d425b3c5f071e2a54945bd14b24797a551ff74de3de4de9"
+        },
+        {
+          "slot": 139,
+          "stateRoot": "0xcc088f3069d46cc9375ab7ea0145126ec74b233fffef9e1eec8b6a9584eb6b20"
+        },
+        {
+          "slot": 140,
+          "stateRoot": "0xbf3560b34ccafe78656a5041a2f7f39f773b1f6955927ba6571ea49bec2054b0"
+        },
+        {
+          "slot": 141,
+          "stateRoot": "0x31b94a708f37b5a901b613158c06754afd557dd0249f3cc0e794ad6067750cd4"
+        },
+        {
+          "slot": 142,
+          "stateRoot": "0x7059e2e1e2d53dd6355cf958041dc9937afe1ae476e41d2a11bafbd018a09ebb"
+        },
+        {
+          "slot": 143,
+          "stateRoot": "0x1a10f5baab43d119dd4df690defb6593a11bbbabe839b1c5320288b5a4eeac30"
+        },
+        {
+          "slot": 144,
+          "stateRoot": "0x359354937038f3b62cc1f22c154bb54112e17736bc6014db3847cd8e0d9d2a03"
+        },
+        {
+          "slot": 145,
+          "stateRoot": "0xc8d5c4797addbd3e42b8b28a6f0516f50a4fdfa9b161ab906515eb9ce7c8a030"
+        },
+        {
+          "slot": 146,
+          "stateRoot": "0x486240be1602ae7ae14597a8d2809db524f7d8121d45cb48729419874ee3fc2a"
+        },
+        {
+          "slot": 147,
+          "stateRoot": "0x1d79a191b2413d2eff33e2be5a722a6eaca5e9e16a83b868f462e513165ce3e0"
+        },
+        {
+          "slot": 148,
+          "stateRoot": "0x038c959c52f42686a7e7bb67ca4e17089eda4862e99d7ba57087c912d18a20ba"
+        },
+        {
+          "slot": 149,
+          "stateRoot": "0xd0e312e180ff2d4b66a4bad3f78f2dbc09dd16830327e0cf588f0b0dd7981e93"
+        },
+        {
+          "slot": 150,
+          "stateRoot": "0xbbeba43839b35c3631286dcb6cbc42729c18355497e8952c73f25208a1fe9088"
+        },
+        {
+          "slot": 151,
+          "stateRoot": "0xd2958abd55b69ae5be531aca1603a7f056ec2cf20557547e8087cfcf8bfc4f05"
+        },
+        {
+          "slot": 152,
+          "stateRoot": "0xb22084234c8e68ebe33547da8e2368d14cedceee257b2b75c0232be9773d836b"
+        },
+        {
+          "slot": 153,
+          "stateRoot": "0x1aa4bf60945be9770da5699ee860cc04270129cafe9c303410612f2f5fdf4c05"
+        },
+        {
+          "slot": 154,
+          "stateRoot": "0xe9797f0d84869fb9a2dda69bb0a347e600b943785aec036ad03275133e854ab9"
+        },
+        {
+          "slot": 155,
+          "stateRoot": "0x1056e3ab8b7870f9ef591d63898cc07dd1f9ce4072ed7aff7d8978bee7f842f1"
+        },
+        {
+          "slot": 156,
+          "stateRoot": "0xe3f1f269a3f7a5a024c0ff33c45cedf47a8d7bfc677bfe7109029d3b4d06dd36"
+        },
+        {
+          "slot": 157,
+          "stateRoot": "0xa807e63e3227d040c604148b7c20aa627ebf709016cab0960c2a469be2afba97"
+        },
+        {
+          "slot": 158,
+          "stateRoot": "0xf4a1e594ce66921eb6c6c0f122051dcf78084fe00912a18a00cbe5269e307e47"
+        },
+        {
+          "slot": 159,
+          "stateRoot": "0x749976f4192c7b6d1fb5e3a326b64b48b7ea005070a675b379720b11ce056e02"
+        },
+        {
+          "slot": 160,
+          "stateRoot": "0xbb45037eceeb08a0d3e8a3a595c3b5bdc4eb0809155da716333c098f82094977"
+        },
+        {
+          "slot": 161,
+          "stateRoot": "0xeaee5c82caca0419bc58d3fc33bd670bda57397b0ec2da2ce1435f082996c735"
+        },
+        {
+          "slot": 162,
+          "stateRoot": "0x4b2cc0cda73fdd38ff7a8c1d34f95cff222a09a77cba5a0877c39325e3d8fca0"
+        },
+        {
+          "slot": 163,
+          "stateRoot": "0x313c0d7820f327853e7db09cccc41765f52ee0b81caa41d7d3c048e2412461fa"
+        },
+        {
+          "slot": 164,
+          "stateRoot": "0x1c7120869ecb78894cd4f6fb5a3396967edc21a62f77d9da231af01d22a1a8fe"
+        },
+        {
+          "slot": 165,
+          "stateRoot": "0x9237c25a3ada7f8ac8b433d030dc729d4f1f476e616167500c3f117cbcd95176"
+        },
+        {
+          "slot": 166,
+          "stateRoot": "0xf8726c066b929282236f81d77abd695dbf4fdc56e809ea455028ea014802ea92"
+        },
+        {
+          "slot": 167,
+          "stateRoot": "0xcbfe69eea438df2863ecc3d0f478e765cb474ea29ef226caf7822b678285808e"
+        },
+        {
+          "slot": 168,
+          "stateRoot": "0x1ca88c9e40c5829d425d844940aa295b53c907dfb45b3f09ce981580fdc332c7"
+        },
+        {
+          "slot": 169,
+          "stateRoot": "0xace2985a072159ef784772c6727cad67095bf9a33f883d4b81eab381a8f4ae23"
+        },
+        {
+          "slot": 170,
+          "stateRoot": "0x49a3132d81ae9d5ae48989f43a0d4d1fc6c2e224686cf3d6bd488773df9e7744"
+        },
+        {
+          "slot": 171,
+          "stateRoot": "0x70e9c4f90b6ec75cbd0bb8bfdea62f99c3c4531320b20fa925a265c8f1f562c1"
+        },
+        {
+          "slot": 172,
+          "stateRoot": "0x7b44158c0fd40471b74292492f8c8d1646dd7d953439af5548d9da7934064533"
+        },
+        {
+          "slot": 173,
+          "stateRoot": "0x0f02131569118a0a7124ccd3f79720f4b92fe43510f6e7650c0cf763d36f4a31"
+        },
+        {
+          "slot": 174,
+          "stateRoot": "0x9984a41231f7d48f8c135244ae67301d4b1d83492d55a2973cec6d3482b54e45"
+        },
+        {
+          "slot": 175,
+          "stateRoot": "0x3576c07b7ea9befa19fcfdd9ad73550c400a37b0674a5dc1eace25ad7500472e"
+        },
+        {
+          "slot": 176,
+          "stateRoot": "0x7a57a5a1f904ffb1f5d78fff81f4b7ed20e81cdf343bf37d2e557a56abae8533"
+        },
+        {
+          "slot": 177,
+          "stateRoot": "0x3b01eab489eefe477ffbdc664344a6d6944f108544f7b07e6f41c16355dfe57a"
+        },
+        {
+          "slot": 178,
+          "stateRoot": "0x475b8112f637526be5257be01b122566115a3499af42cc730d191619bef13f51"
+        },
+        {
+          "slot": 179,
+          "stateRoot": "0xa5b5e1bfb98ed9d908a266edd016b604af1d35dacff82e0c80045d0982aadcf4"
+        },
+        {
+          "slot": 180,
+          "stateRoot": "0x926c2003552dee813ae474b0f207b70a3eebec7678e5c1dc8edd843b38d3b174"
+        },
+        {
+          "slot": 181,
+          "stateRoot": "0x7041f5250355fe715e68bc93ce88e74d56d7f781900d1c5ad8dd3a7015aca02d"
+        },
+        {
+          "slot": 182,
+          "stateRoot": "0x1928f5af41b9f264981734493fb94cefe1b659df69b662c68af475b28db14d61"
+        },
+        {
+          "slot": 183,
+          "stateRoot": "0xbd8c67e3d5025e333b7ea5ce9d00b7d4a70adefcb9c4d5648d7c94a620c5d0fe"
+        },
+        {
+          "slot": 184,
+          "stateRoot": "0xa7e0ae09e048b861d0a0ba6fe7340d958798a98d043880e0c9a03c44c440df8f"
+        },
+        {
+          "slot": 185,
+          "stateRoot": "0x91e72cd91774d5dd51391225c8cd359e885400cc27a77ae04456404ce549c49a"
+        },
+        {
+          "slot": 186,
+          "stateRoot": "0xeb31ccb17d38c208ea20885761d120da756b5169ed4573207e8fa89bf2a6608c"
+        },
+        {
+          "slot": 187,
+          "stateRoot": "0x4593825a5645815653db8395442cf15bae92bb75fdb2720a01ecc79e44a1657e"
+        },
+        {
+          "slot": 188,
+          "stateRoot": "0x1784abd794032b1d57df96ed6106d5402501ca980cb1cfef2c1ca043839de4af"
+        },
+        {
+          "slot": 189,
+          "stateRoot": "0x8e97bd88f671421ef468e10182ba15cc97c8108144a56bf387b4335ad2139e85"
+        },
+        {
+          "slot": 190,
+          "stateRoot": "0xcc24fd7540c5db2c0c91229bbc7d959499dc7152f72b05ac6a5d7180f5783f0b"
+        },
+        {
+          "slot": 191,
+          "stateRoot": "0x21a8f47cc4f9a1bcec5aa967b0def598a4ca050180d0ea69b8cd0491e26c5c78"
+        },
+        {
+          "slot": 192,
+          "stateRoot": "0x1c3e61787666eafe7751ef10981fcef4ec50cad30e8b68549e8647406775bf77"
+        },
+        {
+          "slot": 193,
+          "stateRoot": "0xecdebd4c019c0d0840ead3b870d1f77dc29a45f0e87b4c5673a8078d7ac9dde6"
+        },
+        {
+          "slot": 194,
+          "stateRoot": "0xff19616486da8cce4d01b395b817ec831caa89ea6535107b607022e9c9fdb292"
+        },
+        {
+          "slot": 195,
+          "stateRoot": "0x5620fdbeaca6ab648b1354282df296c68aa9881acbed045bf820a5cd89c39a77"
+        },
+        {
+          "slot": 196,
+          "stateRoot": "0xa36417d2c2c306aaa717c2219a80883fff766c48544364377a7cdc7bff5b97b5"
+        },
+        {
+          "slot": 197,
+          "stateRoot": "0x363c3e9adbb044e7f87b883142369aee188f1f38e5f4aeddf8534604821d724a"
+        },
+        {
+          "slot": 198,
+          "stateRoot": "0xd376844c49684b8d0f31656ae921ca44aa405b7b2868c5325d61eb25d39a93cb"
+        },
+        {
+          "slot": 199,
+          "stateRoot": "0x194dcee6d347feffafdc1f6775526342c446feef47574288a0d4f182067b3ba8"
+        },
+        {
+          "slot": 200,
+          "stateRoot": "0x45762f6c31d2569a8ac158017b5af0e336364ea0842824f5af66e15d340672b3"
+        },
+        {
+          "slot": 201,
+          "stateRoot": "0x47fee59d18890cabf54be88fababfa53bc4650d700748d8e0e5460753e5a76ec"
+        },
+        {
+          "slot": 202,
+          "stateRoot": "0x0446fd2d473a8d1f4128e4a2eb40b51cc041bbfb8c76ad06f735abcccab095e6"
+        },
+        {
+          "slot": 203,
+          "stateRoot": "0x342c41d2f476f7cd6292d9f00d3540953249f794d1e11c392fe42e8b650dec21"
+        },
+        {
+          "slot": 204,
+          "stateRoot": "0xe296c8977b7a70352ef72a00cf37e989e36360e0dda9fb3f44b9bc2c2d556951"
+        },
+        {
+          "slot": 205,
+          "stateRoot": "0xfe3bf72c792208659f22fba289f0cf501d2b55bbce7f4146663bda6435dfd0dd"
+        },
+        {
+          "slot": 206,
+          "stateRoot": "0x6354c09ce134b1ce64823973641a25cc14c6b06e30b65fe4ab8fcafb0873ba51"
+        },
+        {
+          "slot": 207,
+          "stateRoot": "0x33c19abe93f54a5f05e90968d52ede2c632c55c646a52a37deecc83ec6208577"
+        },
+        {
+          "slot": 208,
+          "stateRoot": "0x5531ae66f9a6cb9e0a1054012f4c649e8b1318a5acbacd6ec20f68c7c6ef2271"
+        },
+        {
+          "slot": 209,
+          "stateRoot": "0x0dcd79f90f40c9d72e234a0182b2a389d69cea03ea7a29e8b96cbf2d087e0897"
+        },
+        {
+          "slot": 210,
+          "stateRoot": "0x3ec2177eff7247b403b36859ca39d8507ed3761bdb8a06c948d14b8b1fcdb7ef"
+        },
+        {
+          "slot": 211,
+          "stateRoot": "0x34c622a627d8ccdfcc3d6116ccc42e91e5df0531b2520380232a62ec1345a7a7"
+        },
+        {
+          "slot": 212,
+          "stateRoot": "0xb8f22c1e1886a5ad14c0c4f346aed2a54cbcbb7febb7169c1a60d428b19b597b"
+        },
+        {
+          "slot": 213,
+          "stateRoot": "0x6abd2551381a4ea48af7eb424bfcc5619fd318b38f89084cd6852c398cd90022"
+        },
+        {
+          "slot": 214,
+          "stateRoot": "0xea4f29571e6f1ef7cca991783ea8beec76fe9058c58d691e42dcf8a9305abbea"
+        },
+        {
+          "slot": 215,
+          "stateRoot": "0x0aa8f2b0df6e2ee7c5bc7941c6dcac9c8d333418cdedf5346c31614aa649b998"
+        },
+        {
+          "slot": 216,
+          "stateRoot": "0x6ceb0ba76c31b38f2844f4c0e887d37060bdb95591bb77889d3afe3b8fc40dfe"
+        },
+        {
+          "slot": 217,
+          "stateRoot": "0x1e2b15d69aabdd32a70ce6aba6663b2c4dfabea694978d40c7368dd0c3d3f389"
+        },
+        {
+          "slot": 218,
+          "stateRoot": "0x09d1d8e3482825555228a89366609e6e4a060ddefd94fcd5216f8da598d3f1fc"
+        },
+        {
+          "slot": 219,
+          "stateRoot": "0xde76fb42d47f233bfd3cfef015e244b8218e4a33eb21e76897ba3c91e482f426"
+        },
+        {
+          "slot": 220,
+          "stateRoot": "0x53753369ebde0e81401e3232255fbdeb7575c38dacce30898b1581d7ea9acede"
+        },
+        {
+          "slot": 221,
+          "stateRoot": "0xb1b4f73d9d0cd5c4ef29420b14be097a14bab2fef08092f4a93d24fc744dceb2"
+        },
+        {
+          "slot": 222,
+          "stateRoot": "0xef4d68a9371cd7fd4478de5bfe7f0f9db1ee913d75781d40415c9dc342b6f366"
+        },
+        {
+          "slot": 223,
+          "stateRoot": "0xae6f51752eedfadf4668377877afda1fe8666738331a89cea6d02b512636613c"
+        },
+        {
+          "slot": 224,
+          "stateRoot": "0x7e6eed9c10e5834edc7647e567cc1e72b9cdd7849340d1d49d6fcb5fa6f9ca28"
+        }
+      ],
+      "nextTransactionMs": 131.59741700000086,
+      "warpAndNextTransactionMs": 8506.198250000001,
+      "receipt": {
+        "blockHash": "0xfbad55e0e292357c49b265b22b9b6179e16789a4bb11765e57ba23d4cb115090",
+        "blockNumber": "0xe1",
+        "contractAddress": "0x5fbdb2315678afecb367f032d93f642f64180aa3",
+        "cumulativeGasUsed": "0x33180",
+        "effectiveGasPrice": "0x3b9aca07",
+        "from": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+        "gasUsed": "0x33180",
+        "logs": [],
+        "logsBloom": "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "status": "0x1",
+        "to": null,
+        "transactionHash": "0xaf95d3190e0c5714863d51ff4cb1fa353e4c6706295487d61c3258dd26b6eea1",
+        "transactionIndex": "0x0",
+        "type": "0x2"
+      }
+    },
+    {
+      "method": "advanceTo",
+      "elapsedMs": 9910.426458999998,
+      "start": {
+        "id": "economics-57d76f47",
+        "profile": "gloas",
+        "bake": "lh-bd65434",
+        "bakeKey": "632a4f161906612477f97d96823a9b9d8c7a59cd3811c7e53c383e5f586f0d9d",
+        "sessionId": "ec1541a4-ada2-416b-801c-17b735597d4c",
+        "now": 2000002711.5,
+        "slot": 225,
+        "automine": false,
+        "intervalMining": 0,
+        "el": {
+          "baseFeePerGas": "0x7",
+          "blobGasUsed": "0x0",
+          "blockAccessListHash": "0xe0ab80bcb45c11350b255dd3434baf199b8c68cf74b7f09ceb039fb4511a21ac",
+          "difficulty": "0x0",
+          "excessBlobGas": "0x0",
+          "extraData": "0xd883011107846765746888676f312e32372e31856c696e7578",
+          "gasLimit": "0x991811d",
+          "gasUsed": "0x2d32a",
+          "hash": "0xfbad55e0e292357c49b265b22b9b6179e16789a4bb11765e57ba23d4cb115090",
+          "logsBloom": "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "miner": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+          "mixHash": "0xfb3d81f52e020ba318d05ff1d09d6e5aaab91db4aa54a9b089aabceeea2aecd4",
+          "nonce": "0x0000000000000000",
+          "number": "0xe1",
+          "parentBeaconBlockRoot": "0xf80bec13cae74077d3ec22f76dfc014f5019f48f8f7eac816b0193b7e39ed65a",
+          "parentHash": "0x251d50f49a1640363d8cf7383f47fe12b5edaf5135446e0a4ddb368f59072733",
+          "receiptsRoot": "0x8a1ff326e37c3ded2dfbe1b975a13e5329a17bd48f38dd52717fbf6091d572c1",
+          "requestsHash": "0xe3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "sha3Uncles": "0x1dcc4de8dec75d7aab85b567b6ccd41ad312451b948a7413f0a142fd40d49347",
+          "size": "0x4f0",
+          "slotNumber": "0xe1",
+          "stateRoot": "0x2db9bab76f3ad8ea4e22e187255f4dd5b0f20b98ad3664bfaa0511e5751dd5b7",
+          "timestamp": "0x77359e8c",
+          "transactions": [
+            "0xaf95d3190e0c5714863d51ff4cb1fa353e4c6706295487d61c3258dd26b6eea1"
+          ],
+          "transactionsRoot": "0xca7f2c00ec5b3fc6880d32f298efe572a1d6622404523eadda9ee148eeb1e423",
+          "uncles": [],
+          "withdrawals": [
+            {
+              "index": "0xdd1",
+              "validatorIndex": "0x20",
+              "address": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+              "amount": "0x12826b"
+            },
+            {
+              "index": "0xdd2",
+              "validatorIndex": "0x21",
+              "address": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+              "amount": "0x12826b"
+            },
+            {
+              "index": "0xdd3",
+              "validatorIndex": "0x22",
+              "address": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+              "amount": "0x12826b"
+            },
+            {
+              "index": "0xdd4",
+              "validatorIndex": "0x23",
+              "address": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+              "amount": "0x12826b"
+            },
+            {
+              "index": "0xdd5",
+              "validatorIndex": "0x24",
+              "address": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+              "amount": "0x12826b"
+            },
+            {
+              "index": "0xdd6",
+              "validatorIndex": "0x25",
+              "address": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+              "amount": "0x12826b"
+            },
+            {
+              "index": "0xdd7",
+              "validatorIndex": "0x26",
+              "address": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+              "amount": "0x12826b"
+            },
+            {
+              "index": "0xdd8",
+              "validatorIndex": "0x27",
+              "address": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+              "amount": "0x12826b"
+            },
+            {
+              "index": "0xdd9",
+              "validatorIndex": "0x28",
+              "address": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+              "amount": "0x12826b"
+            },
+            {
+              "index": "0xdda",
+              "validatorIndex": "0x29",
+              "address": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+              "amount": "0x17f609"
+            },
+            {
+              "index": "0xddb",
+              "validatorIndex": "0x2a",
+              "address": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+              "amount": "0x12826b"
+            },
+            {
+              "index": "0xddc",
+              "validatorIndex": "0x2b",
+              "address": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+              "amount": "0x12826b"
+            },
+            {
+              "index": "0xddd",
+              "validatorIndex": "0x2c",
+              "address": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+              "amount": "0x12826b"
+            },
+            {
+              "index": "0xdde",
+              "validatorIndex": "0x2d",
+              "address": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+              "amount": "0x17f609"
+            },
+            {
+              "index": "0xddf",
+              "validatorIndex": "0x2e",
+              "address": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+              "amount": "0x12826b"
+            },
+            {
+              "index": "0xde0",
+              "validatorIndex": "0x2f",
+              "address": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+              "amount": "0x12826b"
+            }
+          ],
+          "withdrawalsRoot": "0xaa8bd1673641eb56b6255dedaa08a6fa7d5a1f4a6258f40ea1fd9690b703caa3"
+        },
+        "finality": {
+          "execution_optimistic": false,
+          "finalized": false,
+          "data": {
+            "previous_justified": {
+              "epoch": "5",
+              "root": "0xc89af8190122d5ca3ee3bb0b3623455bb862045d89bbf7814622f81cc6b3d4cb"
+            },
+            "current_justified": {
+              "epoch": "6",
+              "root": "0x5c96e6152e456d662c6951e4946dd59f25d08988e5e92475e085dc279fa3c9c2"
+            },
+            "finalized": {
+              "epoch": "5",
+              "root": "0xc89af8190122d5ca3ee3bb0b3623455bb862045d89bbf7814622f81cc6b3d4cb"
+            }
+          }
+        }
+      },
+      "end": {
+        "id": "economics-57d76f47",
+        "profile": "gloas",
+        "bake": "lh-bd65434",
+        "bakeKey": "632a4f161906612477f97d96823a9b9d8c7a59cd3811c7e53c383e5f586f0d9d",
+        "sessionId": "ec1541a4-ada2-416b-801c-17b735597d4c",
+        "now": 2000003863.5,
+        "slot": 321,
+        "automine": false,
+        "intervalMining": 0,
+        "el": {
+          "baseFeePerGas": "0x7",
+          "blobGasUsed": "0x0",
+          "blockAccessListHash": "0x1b20c9eb41634f522dd4edb0c8b89a2eacd334b907a0c9a37b038f6cf1a0a634",
+          "difficulty": "0x0",
+          "excessBlobGas": "0x0",
+          "extraData": "0xd883011107846765746888676f312e32372e31856c696e7578",
+          "gasLimit": "0x8b632f3",
+          "gasUsed": "0x0",
+          "hash": "0xf1419bf214bc159476fe872d6670008d89234ebf2f6659b406ccc597bf0d62bf",
+          "logsBloom": "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+          "miner": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+          "mixHash": "0x704877c78aba96afb4866281de2f96a5ff7d8225f94c2faac0c1e31596ea5f43",
+          "nonce": "0x0000000000000000",
+          "number": "0x141",
+          "parentBeaconBlockRoot": "0xab7121606a89c5e87a6727046c16c9f4b5f35dc72ac3f4746e75d6862f8c2ae4",
+          "parentHash": "0xbe9fa51b9c92297a293a71378159629d6d5ce93a1a5aa992aff92b5597a078d1",
+          "receiptsRoot": "0x56e81f171bcc55a6ff8345e692c0f86e5b48e01b996cadc001622fb5e363b421",
+          "requestsHash": "0xe3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+          "sha3Uncles": "0x1dcc4de8dec75d7aab85b567b6ccd41ad312451b948a7413f0a142fd40d49347",
+          "size": "0x485",
+          "slotNumber": "0x141",
+          "stateRoot": "0x12e5f2495757242b7781b29ea2948b115642c3e8113450d8357c1153bad18d9a",
+          "timestamp": "0x7735a30c",
+          "transactions": [],
+          "transactionsRoot": "0x56e81f171bcc55a6ff8345e692c0f86e5b48e01b996cadc001622fb5e363b421",
+          "uncles": [],
+          "withdrawals": [
+            {
+              "index": "0x13d1",
+              "validatorIndex": "0x20",
+              "address": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+              "amount": "0x12826b"
+            },
+            {
+              "index": "0x13d2",
+              "validatorIndex": "0x21",
+              "address": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+              "amount": "0x12826b"
+            },
+            {
+              "index": "0x13d3",
+              "validatorIndex": "0x22",
+              "address": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+              "amount": "0x12826b"
+            },
+            {
+              "index": "0x13d4",
+              "validatorIndex": "0x23",
+              "address": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+              "amount": "0x12826b"
+            },
+            {
+              "index": "0x13d5",
+              "validatorIndex": "0x24",
+              "address": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+              "amount": "0x12826b"
+            },
+            {
+              "index": "0x13d6",
+              "validatorIndex": "0x25",
+              "address": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+              "amount": "0x12826b"
+            },
+            {
+              "index": "0x13d7",
+              "validatorIndex": "0x26",
+              "address": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+              "amount": "0x12826b"
+            },
+            {
+              "index": "0x13d8",
+              "validatorIndex": "0x27",
+              "address": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+              "amount": "0x12826b"
+            },
+            {
+              "index": "0x13d9",
+              "validatorIndex": "0x28",
+              "address": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+              "amount": "0x12826b"
+            },
+            {
+              "index": "0x13da",
+              "validatorIndex": "0x29",
+              "address": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+              "amount": "0x12826b"
+            },
+            {
+              "index": "0x13db",
+              "validatorIndex": "0x2a",
+              "address": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+              "amount": "0x12826b"
+            },
+            {
+              "index": "0x13dc",
+              "validatorIndex": "0x2b",
+              "address": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+              "amount": "0x12826b"
+            },
+            {
+              "index": "0x13dd",
+              "validatorIndex": "0x2c",
+              "address": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+              "amount": "0x12826b"
+            },
+            {
+              "index": "0x13de",
+              "validatorIndex": "0x2d",
+              "address": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+              "amount": "0x12826b"
+            },
+            {
+              "index": "0x13df",
+              "validatorIndex": "0x2e",
+              "address": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+              "amount": "0x12826b"
+            },
+            {
+              "index": "0x13e0",
+              "validatorIndex": "0x2f",
+              "address": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+              "amount": "0x12826b"
+            }
+          ],
+          "withdrawalsRoot": "0x9438339058923483ee35c5cf36f704ba1c42a472094b75e16bc00e891d9b0d4b"
+        },
+        "finality": {
+          "execution_optimistic": false,
+          "finalized": false,
+          "data": {
+            "previous_justified": {
+              "epoch": "8",
+              "root": "0x95bb96e29c8faa37cafcc738241157eeac677972b7d15742642f2b773569cd8f"
+            },
+            "current_justified": {
+              "epoch": "9",
+              "root": "0x941378e8091afb974a1020d562d28bb734d357b55d19757246f483565069f15f"
+            },
+            "finalized": {
+              "epoch": "8",
+              "root": "0x95bb96e29c8faa37cafcc738241157eeac677972b7d15742642f2b773569cd8f"
+            }
+          }
+        }
+      },
+      "participation": [
+        "7",
+        "7",
+        "7",
+        "7",
+        "7",
+        "7",
+        "7",
+        "7",
+        "7",
+        "7",
+        "7",
+        "7",
+        "7",
+        "7",
+        "7",
+        "7",
+        "7",
+        "7",
+        "7",
+        "7",
+        "7",
+        "7",
+        "7",
+        "7",
+        "7",
+        "7",
+        "7",
+        "7",
+        "7",
+        "7",
+        "7",
+        "7",
+        "7",
+        "7",
+        "7",
+        "7",
+        "7",
+        "7",
+        "7",
+        "7",
+        "7",
+        "7",
+        "7",
+        "7",
+        "7",
+        "7",
+        "7",
+        "7",
+        "7",
+        "7",
+        "7",
+        "7",
+        "7",
+        "7",
+        "7",
+        "7",
+        "7",
+        "7",
+        "7",
+        "7",
+        "7",
+        "7",
+        "7",
+        "7"
+      ],
+      "inactivity": [
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0",
+        "0"
+      ],
+      "balances": [
+        "32001211643",
+        "32001211643",
+        "32001211643",
+        "32001926199",
+        "32001211643",
+        "32001211643",
+        "32001211643",
+        "32001211643",
+        "32001211643",
+        "32001211643",
+        "32001211643",
+        "32001211643",
+        "32001211643",
+        "32001211643",
+        "32001211643",
+        "32001211643",
+        "32000002784",
+        "32000002784",
+        "32000002784",
+        "32000002784",
+        "32000002784",
+        "32000002784",
+        "32000002784",
+        "32000002784",
+        "32000002784",
+        "32000002784",
+        "32000002784",
+        "32000002784",
+        "32000002784",
+        "32000002784",
+        "32000002784",
+        "32000002784",
+        "32000001392",
+        "32000001392",
+        "32000001392",
+        "32000001392",
+        "32000001392",
+        "32000001392",
+        "32000001392",
+        "32000001392",
+        "32000001392",
+        "32000001392",
+        "32000001392",
+        "32000001392",
+        "32000001392",
+        "32000001392",
+        "32000001392",
+        "32000001392",
+        "32001570313",
+        "32001213035",
+        "32001213035",
+        "32001213035",
+        "32001213035",
+        "32001213035",
+        "32001213035",
+        "32001213035",
+        "32001213035",
+        "32001213035",
+        "32001213035",
+        "32001213035",
+        "32001213035",
+        "32001570313",
+        "32001213035",
+        "32001213035"
+      ],
+      "rewards": [
+        {
+          "epoch": 7,
+          "data": {
+            "total_rewards": [
+              {
+                "validator_index": "0",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "1",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "2",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "3",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "4",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "5",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "6",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "7",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "8",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "9",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "10",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "11",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "12",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "13",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "14",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "15",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "16",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "17",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "18",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "19",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "20",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "21",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "22",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "23",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "24",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "25",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "26",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "27",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "28",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "29",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "30",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "31",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "32",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "33",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "34",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "35",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "36",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "37",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "38",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "39",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "40",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "41",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "42",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "43",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "44",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "45",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "46",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "47",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "48",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "49",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "50",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "51",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "52",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "53",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "54",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "55",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "56",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "57",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "58",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "59",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "60",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "61",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "62",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "63",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              }
+            ]
+          }
+        },
+        {
+          "epoch": 8,
+          "data": {
+            "total_rewards": [
+              {
+                "validator_index": "0",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "1",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "2",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "3",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "4",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "5",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "6",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "7",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "8",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "9",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "10",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "11",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "12",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "13",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "14",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "15",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "16",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "17",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "18",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "19",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "20",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "21",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "22",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "23",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "24",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "25",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "26",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "27",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "28",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "29",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "30",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "31",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "32",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "33",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "34",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "35",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "36",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "37",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "38",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "39",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "40",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "41",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "42",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "43",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "44",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "45",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "46",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "47",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "48",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "49",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "50",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "51",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "52",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "53",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "54",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "55",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "56",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "57",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "58",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "59",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "60",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "61",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "62",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              },
+              {
+                "validator_index": "63",
+                "head": "313047",
+                "target": "581373",
+                "source": "313047",
+                "inactivity": "0"
+              }
+            ]
+          }
+        }
+      ],
+      "blocks": [
+        {
+          "slot": 226,
+          "stateRoot": "0xddd11170e30eb312965b8fa793e02987af60f80148126c898c21c6d89e24f802"
+        },
+        {
+          "slot": 227,
+          "stateRoot": "0xf6cb91dd7da82e925682d1b1dfd97a5c47aced845c781582541914e112c18ef1"
+        },
+        {
+          "slot": 228,
+          "stateRoot": "0x01a508eec2ef973e946d9ef77e23bd61e567762aaabe680947ac84c04ff11b39"
+        },
+        {
+          "slot": 229,
+          "stateRoot": "0xa1a0dee18a3bb8158150e1cb0ff7762d56e19b62a2d55a50810b8c0220aff879"
+        },
+        {
+          "slot": 230,
+          "stateRoot": "0xd94a29f0222ef6f105207dd8e787768ba296938de5963d2ad78f86ad21a82fc9"
+        },
+        {
+          "slot": 231,
+          "stateRoot": "0xfb9d311ed571942c6f354c101e4aca66128168c7cdd67bce2e8b5a5b68a3e1b6"
+        },
+        {
+          "slot": 232,
+          "stateRoot": "0x7d583c0e79a0b09517be0d3e0f7e88d7e3df9e04308e30dc5f3a3d03f1488a2d"
+        },
+        {
+          "slot": 233,
+          "stateRoot": "0x293e392a8f9c22954dfc3bafcb535bc9604644b5f618789b00702d0fd2c84ce5"
+        },
+        {
+          "slot": 234,
+          "stateRoot": "0x9dd0ec4b6922672ad12f4ca9847ab99b294973b2195b93b5ccc2144ef3f26ffe"
+        },
+        {
+          "slot": 235,
+          "stateRoot": "0x570bcdfd583aba310a2841ea0351169d4271d2b2f63c1c899b41ada8b6cf5757"
+        },
+        {
+          "slot": 236,
+          "stateRoot": "0x374ba1bd39fb9693c2a03b4cd4531001599d1f117a5c205fc8d7fb61b883e49c"
+        },
+        {
+          "slot": 237,
+          "stateRoot": "0x35c90074ab27718b3fc348e38774588a4f90cfb40f3cd000d3979f5a3798e754"
+        },
+        {
+          "slot": 238,
+          "stateRoot": "0x0de009d060402c1b347518d1278d9c321b565c1293c2e471a84b9198e6d20ce7"
+        },
+        {
+          "slot": 239,
+          "stateRoot": "0xe487f94170025e8db22136cc389a7f4b1c03fd05b9e20c3fee1a54ffec29802b"
+        },
+        {
+          "slot": 240,
+          "stateRoot": "0xca909f0f2e05e771d9444e9a99939e1f0710105ed28f0bf3be113b8144de4013"
+        },
+        {
+          "slot": 241,
+          "stateRoot": "0xc26e91cd295d1c0940c4e9a7addf84fe457d3505ec38223c92cf3c24ea2ebdfc"
+        },
+        {
+          "slot": 242,
+          "stateRoot": "0xa0c4f8c933e7ef5b3083825d017203a88852985c73591fdaf32ceb1f7b95672e"
+        },
+        {
+          "slot": 243,
+          "stateRoot": "0xcc496862b20ed51c0b5c3478a3570d9471056c3ef2af60f63cc2206bc9ca0ea4"
+        },
+        {
+          "slot": 244,
+          "stateRoot": "0x2cc833a684403da29393aa0149a8ce923f047a9ad3878fac43e97dbb94cb8b86"
+        },
+        {
+          "slot": 245,
+          "stateRoot": "0x8cf8155ec80f476042b1d612386046a2995c4750a13a3966f86082eaccab7190"
+        },
+        {
+          "slot": 246,
+          "stateRoot": "0x59a559666a6fd636db5a66aa863a258eb026fa5ba8f0368a2eddb0e01875fd8f"
+        },
+        {
+          "slot": 247,
+          "stateRoot": "0x87c2bebd57bf71e9a388658cedb1a3332b000d4aa1a4b744e23bfc1f50cc7f8c"
+        },
+        {
+          "slot": 248,
+          "stateRoot": "0x19511f0d76804cce530005b647b52a080d30a7ae88b38871a1ebf7f0aacda64a"
+        },
+        {
+          "slot": 249,
+          "stateRoot": "0x7738220031be343547b9ef2c910de364d2fcca4b3028ee46d519a30aaec1b3f1"
+        },
+        {
+          "slot": 250,
+          "stateRoot": "0xad07e0fc93628a60aa992cbc1d4a2bac7ba1cf4c22f6cd180e97a6e868bbcacf"
+        },
+        {
+          "slot": 251,
+          "stateRoot": "0x8ce1873f35371acf550c943b1dd5e85ed4143bddfa23be8e38d30a7fbfd00883"
+        },
+        {
+          "slot": 252,
+          "stateRoot": "0xdd8979be399b8317126932d3a401814eacf4c66ea2c6409408cf9b733fd7b06a"
+        },
+        {
+          "slot": 253,
+          "stateRoot": "0x2bc7d256eb4cdbfa8e7f8a89c2b2e8d767a5a28c4b5412d9984478fe4b02f274"
+        },
+        {
+          "slot": 254,
+          "stateRoot": "0x5da48338d7aec1e9a70960f9d2ade78427a155f2b88e614b18ee44ed39f6879c"
+        },
+        {
+          "slot": 255,
+          "stateRoot": "0x5610cb58f7ccdc9fb9fc872aaa9a5d43f7b9c1fe2257bf7a73bb94b87e2fd67c"
+        },
+        {
+          "slot": 256,
+          "stateRoot": "0xa54473368ecf61c0957edc53daff9922ed70d29124c3bf149532515db57ca86c"
+        },
+        {
+          "slot": 257,
+          "stateRoot": "0xf2c5e19bd41e5fc31fdbff345484ecb8882962980d683cf3f65f7e780c5f0518"
+        },
+        {
+          "slot": 258,
+          "stateRoot": "0xde750e6700c60ee002695f1612975f13b9953a1196f4a53e535fd9bb4457f58c"
+        },
+        {
+          "slot": 259,
+          "stateRoot": "0x373331187903bf3e74bf8549758240e7781a53c5d3396231fe3d46b596f29d05"
+        },
+        {
+          "slot": 260,
+          "stateRoot": "0x8699161460b61696c270204d6bca9eddaaaa22a0b88dc27788de4d59bf5a97a5"
+        },
+        {
+          "slot": 261,
+          "stateRoot": "0x302d8135aeb0d81c44bb0e327b004d2e5ee922f5137320ce9cd143e01cb73f71"
+        },
+        {
+          "slot": 262,
+          "stateRoot": "0xe4643d4d0a1acefc2851ba359dc62e31a7e547733df8a0e16a1b55d6b01042e9"
+        },
+        {
+          "slot": 263,
+          "stateRoot": "0xd5e9a44bd4dae43fc1961d7fc791435c5db6b5f058cebfb37d38bb5ea908d9f5"
+        },
+        {
+          "slot": 264,
+          "stateRoot": "0x58d5085803b21242b091ce6249de8268dccc42b51f2c8632cb95285d6070a3dc"
+        },
+        {
+          "slot": 265,
+          "stateRoot": "0x2e7f1b1fa3fdad28effff8269dffdf0cc52409e91f576c3b332fceb6fc8c6b35"
+        },
+        {
+          "slot": 266,
+          "stateRoot": "0xe900745d3c872430492902be23a764271867d96bdb34522d631ca1ff4762020e"
+        },
+        {
+          "slot": 267,
+          "stateRoot": "0x38c359a9f0beeb6a7a135bfe4cad9f10bfa448af8f06de5cfdb4fc08149ad456"
+        },
+        {
+          "slot": 268,
+          "stateRoot": "0xb424be3987addc1594d1c0973e98b1877b6ef9bf97745ae843fab68c19846794"
+        },
+        {
+          "slot": 269,
+          "stateRoot": "0xd84e0825ecc0355b1f73f2f3b514e62bf3d19845fff74f10e28a7d76d2926cdf"
+        },
+        {
+          "slot": 270,
+          "stateRoot": "0x719d45cde7ae0b2c8b31341a0908b1bb50a8e179c26f20383c6b37cd25919a09"
+        },
+        {
+          "slot": 271,
+          "stateRoot": "0x3317c2da10522c893af0b76ab306ad024c297bd062efb4904b0f533dc76366c9"
+        },
+        {
+          "slot": 272,
+          "stateRoot": "0x95f9ccc31a0d796b3b3d85c7e755208c31edb28c0feb45cee99070ceb4f9aa0a"
+        },
+        {
+          "slot": 273,
+          "stateRoot": "0xa9d3bd52136143e2e245e58972336a82a525c6f7e8e173b2a44faabcc7691aed"
+        },
+        {
+          "slot": 274,
+          "stateRoot": "0xf289a4e51326bbf2fec2b14d5c80cade7d0c9aaa085fab7bb73d45d896263b95"
+        },
+        {
+          "slot": 275,
+          "stateRoot": "0x94b3957e59f74f5f00019ca5550088410b807ca64ca7e1ffbe06d75f8ecb0e1b"
+        },
+        {
+          "slot": 276,
+          "stateRoot": "0xd84aa7123eb2901f0c98e2104c4220d4620600d501beb1d073f9d1f1aa7e5686"
+        },
+        {
+          "slot": 277,
+          "stateRoot": "0xce3f6b641378a94ab5fff0aaf41faafd657ab29f48814e3a990e2744043dd219"
+        },
+        {
+          "slot": 278,
+          "stateRoot": "0x5c4ab70abefa4d68cbb6801929012710ecd2fb725e80f1a6e9231a93cf921710"
+        },
+        {
+          "slot": 279,
+          "stateRoot": "0x1f73ab69b768afa3ffeca7aea3b432584fa6ac3241f2e0b5651bcff4d8bcc4d9"
+        },
+        {
+          "slot": 280,
+          "stateRoot": "0xbee69446f790737319d8d96beb707f03795235edd73078b5a7e835c1b96788fc"
+        },
+        {
+          "slot": 281,
+          "stateRoot": "0xeb2972c21b788739aa255fc5acbdb99314b4209a6ba26c7beec44aed988f36bb"
+        },
+        {
+          "slot": 282,
+          "stateRoot": "0x9668354d304df4774d708387afb49039a7995121e32dd8e6e71fdc0df3eb748f"
+        },
+        {
+          "slot": 283,
+          "stateRoot": "0x2ead52e67550c6fd4a240796155c262a9d058c7b3ead8dc77618b891f3eb1565"
+        },
+        {
+          "slot": 284,
+          "stateRoot": "0x2027a19bf5a7ad44be692e14d89dd27833579445d56c4fa192ba1e0ec839045f"
+        },
+        {
+          "slot": 285,
+          "stateRoot": "0x7a975b6a476501e72103a352967e5895aea958b09252ada431522fb58c720936"
+        },
+        {
+          "slot": 286,
+          "stateRoot": "0xd06535e1c7454479599ce5885064c1ff3298b4135c506cbfb80e49c7091c9b3e"
+        },
+        {
+          "slot": 287,
+          "stateRoot": "0xb557fbd1062819f55b3a27a4166016fa71f1ec11038a3179312721d864b961f1"
+        },
+        {
+          "slot": 288,
+          "stateRoot": "0x38742b6ca51b1cf0dd51b21da1e7dd6fec729fdbb108b0c1d2a86d3c8215a74b"
+        },
+        {
+          "slot": 289,
+          "stateRoot": "0x059df92cc9771fdc24b1869af6892f791831fcb1a2b6c4401a9eec70ed020b52"
+        },
+        {
+          "slot": 290,
+          "stateRoot": "0xca36d45f6d1eb22f5322761051b4a1d9ba013ee0716752bb55f083d9cdbe70d7"
+        },
+        {
+          "slot": 291,
+          "stateRoot": "0xf09d77902c2fa17ace3eec510e46c79da1f75a539f13c72c4ec2ef8e2eb6ca02"
+        },
+        {
+          "slot": 292,
+          "stateRoot": "0x41583b508fa47c9ed0c49928c53a7735195ff4da75f4841b5088189c67efe77a"
+        },
+        {
+          "slot": 293,
+          "stateRoot": "0x1aec9c1a300149944a701d4236a58410dd9cad4d7bfde952eb3d86928ade29e7"
+        },
+        {
+          "slot": 294,
+          "stateRoot": "0xe71aafba5c3c41a6cfc49d5fd0e53f75ef881e173d7ae04444dd38d4f34036c3"
+        },
+        {
+          "slot": 295,
+          "stateRoot": "0xfcdcb4f29d74dcdae57abf74978a48bfc20dac9d9759744d8409de927bff936f"
+        },
+        {
+          "slot": 296,
+          "stateRoot": "0x05489d5f081a9d44fc36b79ec727835b794bbe618fca0853b71c338311bf8681"
+        },
+        {
+          "slot": 297,
+          "stateRoot": "0x397d2101b2f446fd82800feeedf7edce114a32c2bc183d130ca5dadb5f405d2c"
+        },
+        {
+          "slot": 298,
+          "stateRoot": "0xed4217b6724af4864d23b739d8c8aaf771347a9ff1404b6baeb5a46c0eb48c5a"
+        },
+        {
+          "slot": 299,
+          "stateRoot": "0xb128a664e05861e260478dd8128ccc452285cbaaf33c309c7f852a8a25be880c"
+        },
+        {
+          "slot": 300,
+          "stateRoot": "0xbbbd3c6e5bf1f6e753967b20646c1b420ec91c8d6fdf8afe73d851aef926f51e"
+        },
+        {
+          "slot": 301,
+          "stateRoot": "0x32b8a8b2674b481ef4c471ba27dcdc5dcf8040755752ea74992d2e8ea358cb85"
+        },
+        {
+          "slot": 302,
+          "stateRoot": "0x1e76355d9b3781d22c4fd0a5d0484926b39cb123a8b79b2d4b128ee58019e093"
+        },
+        {
+          "slot": 303,
+          "stateRoot": "0xc40a167fef89af572737f36a4f74a2097387d44d75ab813225691488a8bd1983"
+        },
+        {
+          "slot": 304,
+          "stateRoot": "0x0e5298a4220e35238f8d9a2761919e085cca189a114b39785d2f4e71918835db"
+        },
+        {
+          "slot": 305,
+          "stateRoot": "0xeb74e5ff57b6fd7b628eb11c9f15193ff54e333a15f99716623bad983bf4e6e2"
+        },
+        {
+          "slot": 306,
+          "stateRoot": "0xc11026a22edebe62af48998942d229616cdce01f3554128c1aa1aeebec8de3f7"
+        },
+        {
+          "slot": 307,
+          "stateRoot": "0x1cb03afb4ae000394b041418091b73890341accadc56f1ad7a95a1bcf1e287ae"
+        },
+        {
+          "slot": 308,
+          "stateRoot": "0x312591b1bf7bcb4bd03c8472580c6d0a012b47fdd89995e73f8401dede2642f9"
+        },
+        {
+          "slot": 309,
+          "stateRoot": "0x051be6eb42700b1b9cd6e7379bbbb44a8b8a59a2f5b17b72b1ec0de2948282f2"
+        },
+        {
+          "slot": 310,
+          "stateRoot": "0xa5466bd1b40e611e56a9bf33d8416e2d4a4a26cbe265fa2df940f614ec985cac"
+        },
+        {
+          "slot": 311,
+          "stateRoot": "0x894b826ee33552dc2c1cdf9599d99f7f8ca38c444680353fb6800bf940f16ea7"
+        },
+        {
+          "slot": 312,
+          "stateRoot": "0x56f6d5db78df4da97876a29a4636c5aeb4f9782d0a0ca0441bdc4533ed2b0115"
+        },
+        {
+          "slot": 313,
+          "stateRoot": "0x460700efcb4d2996b2de2188305e61cbf33536ec46239c9f856f266bb4bb6760"
+        },
+        {
+          "slot": 314,
+          "stateRoot": "0x9406845bea69085247bcafc2e184d9fb289fbe232a91ee729f395e7d890681cb"
+        },
+        {
+          "slot": 315,
+          "stateRoot": "0x084d53647d2065baade5e0a6c65bc55e7a8aed14ee52bdb3468b79528d527951"
+        },
+        {
+          "slot": 316,
+          "stateRoot": "0x19ea12a24a6742c220343986fcf70c1eb317e41d42a4527755859f3df604f11d"
+        },
+        {
+          "slot": 317,
+          "stateRoot": "0xcf6c879e3caae2f47863194dcfa9c6f8f01ec2fff00cd935f43d614a6cd1b169"
+        },
+        {
+          "slot": 318,
+          "stateRoot": "0x7c59b53b0c5494c957ee5538bd6d7e5576d78be8d5880b05e54c6d3445aa829b"
+        },
+        {
+          "slot": 319,
+          "stateRoot": "0x122cbd9f86b20ded6a7e9ec31731c9a68f1ee9cd3030c4589b8e0100a75d6fad"
+        },
+        {
+          "slot": 320,
+          "stateRoot": "0x74d3add599a886e29ee48701d943cc9e4252dec3c858020408f472f63280cb0d"
+        },
+        {
+          "slot": 321,
+          "stateRoot": "0x0634d762c53d6af3559ccf0ec534c103c3727d10a1dd786d8dd3003a440a5cdf"
+        }
+      ],
+      "nextTransactionMs": 99.97699999999895,
+      "warpAndNextTransactionMs": 10010.403458999997,
+      "receipt": {
+        "blockHash": "0xc62c6dc43cd8103bf130a68182a97898adb8a13ffd5b7d2c3b90fa22d4d03876",
+        "blockNumber": "0x142",
+        "contractAddress": "0xe7f1725e7734ce288f8367e1bb143e90bb3f0512",
+        "cumulativeGasUsed": "0x33180",
+        "effectiveGasPrice": "0x3b9aca07",
+        "from": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+        "gasUsed": "0x33180",
+        "logs": [],
+        "logsBloom": "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "status": "0x1",
+        "to": null,
+        "transactionHash": "0x945c26d2f24a6b65b82adf6dbdf012add1f3403e24cadcc77dbe8688b06d283e",
+        "transactionIndex": "0x0",
+        "type": "0x2"
+      }
+    }
+  ],
+  "failures": [],
+  "failureSafety": {
+    "removedIndex": "45",
+    "elapsedMs": 32138.668708999998,
+    "stoppedSlot": 323
+  },
+  "profile": "gloas",
+  "bake": "lh-bd65434",
+  "bakeKey": "632a4f161906612477f97d96823a9b9d8c7a59cd3811c7e53c383e5f586f0d9d",
+  "el": "geth-master-5d8fd6b",
+  "elImage": "sha256:50acd60c272047362ff5369de1eae09dc0094ba714eeff0f88e8ab64d53903e5",
+  "runId": "37430bb2-5d3c-4d18-af72-e8924d4e35e6",
+  "recordedAt": "2026-12-16T13:04:29.528Z"
+}

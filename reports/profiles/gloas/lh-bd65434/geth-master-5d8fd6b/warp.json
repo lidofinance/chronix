@@ -1,0 +1,628 @@
+{
+  "event": "warp-measured",
+  "passed": true,
+  "mode": "honest",
+  "latencyBudgetMet": true,
+  "watchdogMs": 1200000,
+  "environment": {
+    "architecture": "aarch64",
+    "dockerVersion": "29.10.1",
+    "dockerCpus": 6,
+    "dockerMemoryBytes": 8319963136,
+    "beaconCpuLimit": 2,
+    "beaconHierarchy": "--hierarchy-exponents=9,13,16,18,21",
+    "validators": 64,
+    "otherContainers": 0
+  },
+  "elapsedMs": 215480.6745,
+  "samples": [
+    {
+      "advanceMs": 89676.739125,
+      "slots": 1000,
+      "readyMs": 89783.64374999999,
+      "targetSlot": 1128,
+      "receipt": {
+        "blockHash": "0x4eb31b00fc1720b96289339dfa32d406394f83b9567eade5c568b5871f71c1c3",
+        "blockNumber": "0x469",
+        "contractAddress": null,
+        "cumulativeGasUsed": "0x2ee0",
+        "effectiveGasPrice": "0x3b9aca07",
+        "from": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+        "gasUsed": "0x2ee0",
+        "logs": [],
+        "logsBloom": "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "status": "0x1",
+        "to": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+        "transactionHash": "0xca72c436e29559986fb32dff6bb12ba9f7796a52286f76aa4fae0c5646e461b4",
+        "transactionIndex": "0x0",
+        "type": "0x2"
+      },
+      "syncBlocksChecked": 1000,
+      "rewardEpochsChecked": 30,
+      "penaltiesAllowed": false,
+      "finalizedBefore": {
+        "epoch": "2",
+        "root": "0xf5cb8268452e93af8b4630996cd4a73b115e3226560349eb3e29c4d234c6d97d"
+      }
+    },
+    {
+      "advanceMs": 92849.960958,
+      "slots": 1000,
+      "readyMs": 92945.3295,
+      "targetSlot": 2184,
+      "receipt": {
+        "blockHash": "0xf2b68217d21f914b66c9df8e0120ef79827e58ecaf284e0c2cd5f367c4efee02",
+        "blockNumber": "0x889",
+        "contractAddress": null,
+        "cumulativeGasUsed": "0x2ee0",
+        "effectiveGasPrice": "0x3b9aca07",
+        "from": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+        "gasUsed": "0x2ee0",
+        "logs": [],
+        "logsBloom": "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+        "status": "0x1",
+        "to": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+        "transactionHash": "0x889435da152e5f26719fcc22fa8e151d6e081f9bac1ef40e98fd951c42f24d23",
+        "transactionIndex": "0x0",
+        "type": "0x2"
+      },
+      "syncBlocksChecked": 1000,
+      "rewardEpochsChecked": 30,
+      "penaltiesAllowed": false,
+      "finalizedBefore": {
+        "epoch": "35",
+        "root": "0x001612ea7e0c34cc43a7a06a4ef0213c17a68a1c2e4ccf9b70745bde517ad8b8"
+      }
+    }
+  ],
+  "validators": [
+    {
+      "index": "0",
+      "slashed": false,
+      "balance": "32001210251",
+      "status": "active_ongoing"
+    },
+    {
+      "index": "1",
+      "slashed": false,
+      "balance": "32001210251",
+      "status": "active_ongoing"
+    },
+    {
+      "index": "2",
+      "slashed": false,
+      "balance": "32001210251",
+      "status": "active_ongoing"
+    },
+    {
+      "index": "3",
+      "slashed": false,
+      "balance": "32001210251",
+      "status": "active_ongoing"
+    },
+    {
+      "index": "4",
+      "slashed": false,
+      "balance": "32001210251",
+      "status": "active_ongoing"
+    },
+    {
+      "index": "5",
+      "slashed": false,
+      "balance": "32001210251",
+      "status": "active_ongoing"
+    },
+    {
+      "index": "6",
+      "slashed": false,
+      "balance": "32001210251",
+      "status": "active_ongoing"
+    },
+    {
+      "index": "7",
+      "slashed": false,
+      "balance": "32001210251",
+      "status": "active_ongoing"
+    },
+    {
+      "index": "8",
+      "slashed": false,
+      "balance": "32001210251",
+      "status": "active_ongoing"
+    },
+    {
+      "index": "9",
+      "slashed": false,
+      "balance": "32001210251",
+      "status": "active_ongoing"
+    },
+    {
+      "index": "10",
+      "slashed": false,
+      "balance": "32001210251",
+      "status": "active_ongoing"
+    },
+    {
+      "index": "11",
+      "slashed": false,
+      "balance": "32001210251",
+      "status": "active_ongoing"
+    },
+    {
+      "index": "12",
+      "slashed": false,
+      "balance": "32001210251",
+      "status": "active_ongoing"
+    },
+    {
+      "index": "13",
+      "slashed": false,
+      "balance": "32001210251",
+      "status": "active_ongoing"
+    },
+    {
+      "index": "14",
+      "slashed": false,
+      "balance": "32001210251",
+      "status": "active_ongoing"
+    },
+    {
+      "index": "15",
+      "slashed": false,
+      "balance": "32001210251",
+      "status": "active_ongoing"
+    },
+    {
+      "index": "16",
+      "slashed": false,
+      "balance": "32000001392",
+      "status": "active_ongoing"
+    },
+    {
+      "index": "17",
+      "slashed": false,
+      "balance": "32000001392",
+      "status": "active_ongoing"
+    },
+    {
+      "index": "18",
+      "slashed": false,
+      "balance": "32000001392",
+      "status": "active_ongoing"
+    },
+    {
+      "index": "19",
+      "slashed": false,
+      "balance": "32000001392",
+      "status": "active_ongoing"
+    },
+    {
+      "index": "20",
+      "slashed": false,
+      "balance": "32000001392",
+      "status": "active_ongoing"
+    },
+    {
+      "index": "21",
+      "slashed": false,
+      "balance": "32000001392",
+      "status": "active_ongoing"
+    },
+    {
+      "index": "22",
+      "slashed": false,
+      "balance": "32000001392",
+      "status": "active_ongoing"
+    },
+    {
+      "index": "23",
+      "slashed": false,
+      "balance": "32000001392",
+      "status": "active_ongoing"
+    },
+    {
+      "index": "24",
+      "slashed": false,
+      "balance": "32000001392",
+      "status": "active_ongoing"
+    },
+    {
+      "index": "25",
+      "slashed": false,
+      "balance": "32000001392",
+      "status": "active_ongoing"
+    },
+    {
+      "index": "26",
+      "slashed": false,
+      "balance": "32000001392",
+      "status": "active_ongoing"
+    },
+    {
+      "index": "27",
+      "slashed": false,
+      "balance": "32000001392",
+      "status": "active_ongoing"
+    },
+    {
+      "index": "28",
+      "slashed": false,
+      "balance": "32000001392",
+      "status": "active_ongoing"
+    },
+    {
+      "index": "29",
+      "slashed": false,
+      "balance": "32000001392",
+      "status": "active_ongoing"
+    },
+    {
+      "index": "30",
+      "slashed": false,
+      "balance": "32000001392",
+      "status": "active_ongoing"
+    },
+    {
+      "index": "31",
+      "slashed": false,
+      "balance": "32000001392",
+      "status": "active_ongoing"
+    },
+    {
+      "index": "32",
+      "slashed": false,
+      "balance": "32001213035",
+      "status": "active_ongoing"
+    },
+    {
+      "index": "33",
+      "slashed": false,
+      "balance": "32001213035",
+      "status": "active_ongoing"
+    },
+    {
+      "index": "34",
+      "slashed": false,
+      "balance": "32001213035",
+      "status": "active_ongoing"
+    },
+    {
+      "index": "35",
+      "slashed": false,
+      "balance": "32001213035",
+      "status": "active_ongoing"
+    },
+    {
+      "index": "36",
+      "slashed": false,
+      "balance": "32001213035",
+      "status": "active_ongoing"
+    },
+    {
+      "index": "37",
+      "slashed": false,
+      "balance": "32001213035",
+      "status": "active_ongoing"
+    },
+    {
+      "index": "38",
+      "slashed": false,
+      "balance": "32001213035",
+      "status": "active_ongoing"
+    },
+    {
+      "index": "39",
+      "slashed": false,
+      "balance": "32001213035",
+      "status": "active_ongoing"
+    },
+    {
+      "index": "40",
+      "slashed": false,
+      "balance": "32001213035",
+      "status": "active_ongoing"
+    },
+    {
+      "index": "41",
+      "slashed": false,
+      "balance": "32001213035",
+      "status": "active_ongoing"
+    },
+    {
+      "index": "42",
+      "slashed": false,
+      "balance": "32001213035",
+      "status": "active_ongoing"
+    },
+    {
+      "index": "43",
+      "slashed": false,
+      "balance": "32001213035",
+      "status": "active_ongoing"
+    },
+    {
+      "index": "44",
+      "slashed": false,
+      "balance": "32001213035",
+      "status": "active_ongoing"
+    },
+    {
+      "index": "45",
+      "slashed": false,
+      "balance": "32001213035",
+      "status": "active_ongoing"
+    },
+    {
+      "index": "46",
+      "slashed": false,
+      "balance": "32001213035",
+      "status": "active_ongoing"
+    },
+    {
+      "index": "47",
+      "slashed": false,
+      "balance": "32001213035",
+      "status": "active_ongoing"
+    },
+    {
+      "index": "48",
+      "slashed": false,
+      "balance": "32001211643",
+      "status": "active_ongoing"
+    },
+    {
+      "index": "49",
+      "slashed": false,
+      "balance": "32001211643",
+      "status": "active_ongoing"
+    },
+    {
+      "index": "50",
+      "slashed": false,
+      "balance": "32001211643",
+      "status": "active_ongoing"
+    },
+    {
+      "index": "51",
+      "slashed": false,
+      "balance": "32001211643",
+      "status": "active_ongoing"
+    },
+    {
+      "index": "52",
+      "slashed": false,
+      "balance": "32001211643",
+      "status": "active_ongoing"
+    },
+    {
+      "index": "53",
+      "slashed": false,
+      "balance": "32001568921",
+      "status": "active_ongoing"
+    },
+    {
+      "index": "54",
+      "slashed": false,
+      "balance": "32001211643",
+      "status": "active_ongoing"
+    },
+    {
+      "index": "55",
+      "slashed": false,
+      "balance": "32001211643",
+      "status": "active_ongoing"
+    },
+    {
+      "index": "56",
+      "slashed": false,
+      "balance": "32001211643",
+      "status": "active_ongoing"
+    },
+    {
+      "index": "57",
+      "slashed": false,
+      "balance": "32001211643",
+      "status": "active_ongoing"
+    },
+    {
+      "index": "58",
+      "slashed": false,
+      "balance": "32001211643",
+      "status": "active_ongoing"
+    },
+    {
+      "index": "59",
+      "slashed": false,
+      "balance": "32001211643",
+      "status": "active_ongoing"
+    },
+    {
+      "index": "60",
+      "slashed": false,
+      "balance": "32001211643",
+      "status": "active_ongoing"
+    },
+    {
+      "index": "61",
+      "slashed": false,
+      "balance": "32001211643",
+      "status": "active_ongoing"
+    },
+    {
+      "index": "62",
+      "slashed": false,
+      "balance": "32001211643",
+      "status": "active_ongoing"
+    },
+    {
+      "index": "63",
+      "slashed": false,
+      "balance": "32001211643",
+      "status": "active_ongoing"
+    }
+  ],
+  "signedValidators": 64,
+  "status": {
+    "id": "warp-46c26f7e",
+    "profile": "gloas",
+    "bake": "lh-bd65434",
+    "bakeKey": "632a4f161906612477f97d96823a9b9d8c7a59cd3811c7e53c383e5f586f0d9d",
+    "sessionId": "0b8765c9-68b5-45a7-b73c-cebbe7fe62c5",
+    "now": 2000026891.5,
+    "slot": 2240,
+    "automine": false,
+    "intervalMining": 0,
+    "el": {
+      "baseFeePerGas": "0x7",
+      "blobGasUsed": "0x0",
+      "blockAccessListHash": "0x4774a6d6aa0b0f0ac4a80aca1896324b5e2a76a1a49be7088c9eb6e4133abb2e",
+      "difficulty": "0x0",
+      "excessBlobGas": "0x0",
+      "extraData": "0xd883011107846765746888676f312e32372e31856c696e7578",
+      "gasLimit": "0x3938700",
+      "gasUsed": "0x0",
+      "hash": "0x940361cf40f428b4aaa68d7f7562f6a7769b2217f14bbd0d5d3e1ca38f0badd7",
+      "logsBloom": "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "miner": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+      "mixHash": "0xe57a6a3725b4c17879dc2978a24b462c82dbc43e827613fdc9b08a7b7a364092",
+      "nonce": "0x0000000000000000",
+      "number": "0x8c0",
+      "parentBeaconBlockRoot": "0x8422d60534719d1d5a8cd2d734792ca3e8d75852fff46c5b7fce6ebe14e91869",
+      "parentHash": "0x0367f0d650321f9a62c387a7e730bb439eae40e3b8f962c024a3ed886561f053",
+      "receiptsRoot": "0x56e81f171bcc55a6ff8345e692c0f86e5b48e01b996cadc001622fb5e363b421",
+      "requestsHash": "0xe3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "sha3Uncles": "0x1dcc4de8dec75d7aab85b567b6ccd41ad312451b948a7413f0a142fd40d49347",
+      "size": "0x485",
+      "slotNumber": "0x8c0",
+      "stateRoot": "0xa687c064cbb0bf3c2a042de79a124027caaaa2528e8a1423b0d1aa13aa420acd",
+      "timestamp": "0x7735fd00",
+      "transactions": [],
+      "transactionsRoot": "0x56e81f171bcc55a6ff8345e692c0f86e5b48e01b996cadc001622fb5e363b421",
+      "uncles": [],
+      "withdrawals": [
+        {
+          "index": "0x8bc1",
+          "validatorIndex": "0x10",
+          "address": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+          "amount": "0x12826b"
+        },
+        {
+          "index": "0x8bc2",
+          "validatorIndex": "0x11",
+          "address": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+          "amount": "0x12826b"
+        },
+        {
+          "index": "0x8bc3",
+          "validatorIndex": "0x12",
+          "address": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+          "amount": "0x12826b"
+        },
+        {
+          "index": "0x8bc4",
+          "validatorIndex": "0x13",
+          "address": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+          "amount": "0x12826b"
+        },
+        {
+          "index": "0x8bc5",
+          "validatorIndex": "0x14",
+          "address": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+          "amount": "0x12826b"
+        },
+        {
+          "index": "0x8bc6",
+          "validatorIndex": "0x15",
+          "address": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+          "amount": "0x12826b"
+        },
+        {
+          "index": "0x8bc7",
+          "validatorIndex": "0x16",
+          "address": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+          "amount": "0x12826b"
+        },
+        {
+          "index": "0x8bc8",
+          "validatorIndex": "0x17",
+          "address": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+          "amount": "0x17f609"
+        },
+        {
+          "index": "0x8bc9",
+          "validatorIndex": "0x18",
+          "address": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+          "amount": "0x12826b"
+        },
+        {
+          "index": "0x8bca",
+          "validatorIndex": "0x19",
+          "address": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+          "amount": "0x12826b"
+        },
+        {
+          "index": "0x8bcb",
+          "validatorIndex": "0x1a",
+          "address": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+          "amount": "0x12826b"
+        },
+        {
+          "index": "0x8bcc",
+          "validatorIndex": "0x1b",
+          "address": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+          "amount": "0x12826b"
+        },
+        {
+          "index": "0x8bcd",
+          "validatorIndex": "0x1c",
+          "address": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+          "amount": "0x17f609"
+        },
+        {
+          "index": "0x8bce",
+          "validatorIndex": "0x1d",
+          "address": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+          "amount": "0x12826b"
+        },
+        {
+          "index": "0x8bcf",
+          "validatorIndex": "0x1e",
+          "address": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+          "amount": "0x12826b"
+        },
+        {
+          "index": "0x8bd0",
+          "validatorIndex": "0x1f",
+          "address": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+          "amount": "0x12826b"
+        }
+      ],
+      "withdrawalsRoot": "0xe8fe219b6a7bd6ee7e465b89ff87f7bfb26fe4ac73831e2a4252a6774d10465c"
+    },
+    "finality": {
+      "execution_optimistic": false,
+      "finalized": false,
+      "data": {
+        "previous_justified": {
+          "epoch": "68",
+          "root": "0x27cd699610690bd742f658219468ff413cba387af9523d38624a0063e12a060b"
+        },
+        "current_justified": {
+          "epoch": "69",
+          "root": "0x10ec1c186841f41aa6bdda0f4ded2055084e6c8bd4c2188d9de07d4d7caea77f"
+        },
+        "finalized": {
+          "epoch": "68",
+          "root": "0x27cd699610690bd742f658219468ff413cba387af9523d38624a0063e12a060b"
+        }
+      }
+    }
+  },
+  "profile": "gloas",
+  "bake": "lh-bd65434",
+  "bakeKey": "632a4f161906612477f97d96823a9b9d8c7a59cd3811c7e53c383e5f586f0d9d",
+  "el": "geth-master-5d8fd6b",
+  "elImage": "sha256:50acd60c272047362ff5369de1eae09dc0094ba714eeff0f88e8ab64d53903e5",
+  "runId": "37430bb2-5d3c-4d18-af72-e8924d4e35e6",
+  "recordedAt": "2026-12-16T13:02:24.078Z"
+}

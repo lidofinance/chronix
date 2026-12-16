@@ -17,6 +17,8 @@ import { lighthouseImage, releaseImage, releaseMetadata } from "../src/release.t
 async function fixture(): Promise<PublishedClients> {
   const bake = await readBake("gloas", "ci-main-merge");
   bake.tag = "unit-client-set";
+  // The tracked manifest may predate the recipe's Lighthouse pin.
+  bake.source.cl = profiles.gloas.clRef;
   bake.recipe.clVersion = profiles.gloas.clVersion;
   bake.recipe.bakerVersion = profiles.gloas.bakerVersion;
   bake.lighthouse = await lighthouseBuild(profiles.gloas, "linux/amd64");

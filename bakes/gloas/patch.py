@@ -155,6 +155,9 @@ edit('consensus/types/src/state/beacon_state.rs',
 (root / 'consensus/types/tests').mkdir(exist_ok=True)
 (root / 'consensus/types/tests/chronix_weighted_selection.rs').write_text(
     '#[path = "../src/state/chronix_weighted_selection.rs"]\nmod selection;\n')
+# The types package lists its test targets explicitly (autotests = false).
+with (root / 'consensus/types/Cargo.toml').open('a') as file:
+    file.write('\n[[test]]\nname = "chronix_weighted_selection"\npath = "tests/chronix_weighted_selection.rs"\n')
 
 shutil.copyfile('bakes/gloas/native/prepare_skip.rs', root / 'beacon_node/beacon_chain/src/chronix_controlled_skip.rs')
 edit('beacon_node/beacon_chain/src/lib.rs', 'pub mod chronix_sync_batch;', 'pub mod chronix_sync_batch;\nmod chronix_controlled_skip;')
@@ -189,7 +192,8 @@ edit('beacon_node/beacon_chain/src/beacon_proposer_cache.rs',
         } else { None };
         let (head_state_root, head_state) = cached.unwrap_or_else(||
             (head.head_state_root(), head.snapshot.beacon_state.clone()));''')
-for path in ['beacon_node/http_api/src/attester_duties.rs', 'beacon_node/http_api/src/ptc_duties.rs']:
+# PTC duties need no edit: upstream reads the advanced state through get_advanced_hot_state.
+for path in ['beacon_node/http_api/src/attester_duties.rs']:
     edit(path, '''            Some((
                 head.beacon_state_root(),
                 head.beacon_state.clone(),

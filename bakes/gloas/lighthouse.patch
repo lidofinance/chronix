@@ -1,8 +1,8 @@
 diff --git a/Cargo.lock b/Cargo.lock
-index 65ddfb1..00594df 100644
+index 157786f..7d74049 100644
 --- a/Cargo.lock
 +++ b/Cargo.lock
-@@ -8634,6 +8634,7 @@ version = "0.2.0"
+@@ -9262,6 +9262,7 @@ version = "0.2.0"
  dependencies = [
   "metrics",
   "parking_lot",
@@ -11,22 +11,22 @@ index 65ddfb1..00594df 100644
  ]
  
 diff --git a/beacon_node/beacon_chain/Cargo.toml b/beacon_node/beacon_chain/Cargo.toml
-index 5657c09..31fbbd6 100644
+index 13f4dd4..b0e90b6 100644
 --- a/beacon_node/beacon_chain/Cargo.toml
 +++ b/beacon_node/beacon_chain/Cargo.toml
-@@ -97,3 +97,7 @@ harness = false
- [[test]]
- name = "beacon_chain_tests"
- path = "tests/main.rs"
+@@ -105,3 +105,7 @@ path = "tests/main.rs"
+ name = "beacon_chain_spec_minimal_tests"
+ path = "tests/spec_minimal.rs"
+ required-features = ["spec-minimal"]
 +
 +[[test]]
 +name = "chronix_direct_sync"
 +path = "tests/chronix_direct_sync.rs"
 diff --git a/beacon_node/beacon_chain/src/beacon_chain.rs b/beacon_node/beacon_chain/src/beacon_chain.rs
-index f51278d..18e71a8 100644
+index 1a7522b..991333d 100644
 --- a/beacon_node/beacon_chain/src/beacon_chain.rs
 +++ b/beacon_node/beacon_chain/src/beacon_chain.rs
-@@ -1520,7 +1520,13 @@ impl<T: BeaconChainTypes> BeaconChain<T> {
+@@ -1534,7 +1534,13 @@ impl<T: BeaconChainTypes> BeaconChain<T> {
          slot: Slot,
          config: StateSkipConfig,
      ) -> Result<BeaconState<T::EthSpec>, Error> {
@@ -41,7 +41,7 @@ index f51278d..18e71a8 100644
  
          match slot.cmp(&head_state.slot()) {
              Ordering::Equal => Ok(head_state),
-@@ -2667,6 +2673,31 @@ impl<T: BeaconChainTypes> BeaconChain<T> {
+@@ -2769,6 +2775,31 @@ impl<T: BeaconChainTypes> BeaconChain<T> {
                  };
              }
          }
@@ -73,7 +73,7 @@ index f51278d..18e71a8 100644
          Ok(verified_sync_committee_message)
      }
  
-@@ -5331,11 +5362,12 @@ impl<T: BeaconChainTypes> BeaconChain<T> {
+@@ -5488,11 +5519,12 @@ impl<T: BeaconChainTypes> BeaconChain<T> {
  
          let (unadvanced_state, unadvanced_state_root, parent_bid_block_hash) =
              if parent_block_root == head_block_root {
@@ -91,8 +91,8 @@ index f51278d..18e71a8 100644
              } else {
                  let block = self
                      .get_blinded_block(&parent_block_root)?
-@@ -7237,7 +7269,7 @@ impl<T: BeaconChainTypes> BeaconChain<T> {
-             self.inclusion_list_store.write().prune(slot);
+@@ -7588,7 +7620,7 @@ impl<T: BeaconChainTypes> BeaconChain<T> {
+             );
  
              // Don't run heavy-weight tasks during sync.
 -            if self.best_slot() + MAX_PER_SLOT_FORK_CHOICE_DISTANCE < slot {
@@ -101,7 +101,7 @@ index f51278d..18e71a8 100644
              }
  
 diff --git a/beacon_node/beacon_chain/src/beacon_proposer_cache.rs b/beacon_node/beacon_chain/src/beacon_proposer_cache.rs
-index 85e9442..a12cd5e 100644
+index 85e9442..ad40e5d 100644
 --- a/beacon_node/beacon_chain/src/beacon_proposer_cache.rs
 +++ b/beacon_node/beacon_chain/src/beacon_proposer_cache.rs
 @@ -260,8 +260,12 @@ pub fn compute_proposer_duties_from_head<T: BeaconChainTypes>(
@@ -119,22 +119,9 @@ index 85e9442..a12cd5e 100644
          let head_block_root = head.head_block_root();
          let head_node = head.head_node();
          (head_state, head_state_root, head_block_root, head_node)
-diff --git a/beacon_node/beacon_chain/src/lib.rs b/beacon_node/beacon_chain/src/lib.rs
-index 04ea7b8..628f74f 100644
---- a/beacon_node/beacon_chain/src/lib.rs
-+++ b/beacon_node/beacon_chain/src/lib.rs
-@@ -4,6 +4,8 @@ pub mod attestation_verification;
- pub mod beacon_block_reward;
- mod beacon_block_streamer;
- mod beacon_chain;
-+pub mod chronix_sync_batch;
-+mod chronix_controlled_skip;
- mod beacon_fork_choice_store;
- pub mod beacon_proposer_cache;
- mod beacon_snapshot;
 diff --git a/beacon_node/beacon_chain/src/chronix_controlled_skip.rs b/beacon_node/beacon_chain/src/chronix_controlled_skip.rs
 new file mode 100644
-index 0000000..1c2219f
+index 0000000..d9c458a
 --- /dev/null
 +++ b/beacon_node/beacon_chain/src/chronix_controlled_skip.rs
 @@ -0,0 +1,43 @@
@@ -183,7 +170,7 @@ index 0000000..1c2219f
 +}
 diff --git a/beacon_node/beacon_chain/src/chronix_sync_batch.rs b/beacon_node/beacon_chain/src/chronix_sync_batch.rs
 new file mode 100644
-index 0000000..f16fa5e
+index 0000000..4465c28
 --- /dev/null
 +++ b/beacon_node/beacon_chain/src/chronix_sync_batch.rs
 @@ -0,0 +1,42 @@
@@ -229,8 +216,21 @@ index 0000000..f16fa5e
 +        let _ = bls::impls::blst::chronix_preverify_single_key_sets(&sets);
 +    }
 +}
+diff --git a/beacon_node/beacon_chain/src/lib.rs b/beacon_node/beacon_chain/src/lib.rs
+index cb91cc7..e21983a 100644
+--- a/beacon_node/beacon_chain/src/lib.rs
++++ b/beacon_node/beacon_chain/src/lib.rs
+@@ -4,6 +4,8 @@ pub mod attestation_verification;
+ pub mod beacon_block_reward;
+ mod beacon_block_streamer;
+ mod beacon_chain;
++pub mod chronix_sync_batch;
++mod chronix_controlled_skip;
+ mod beacon_fork_choice_store;
+ pub mod beacon_proposer_cache;
+ mod beacon_snapshot;
 diff --git a/beacon_node/beacon_chain/src/proposer_prep_service.rs b/beacon_node/beacon_chain/src/proposer_prep_service.rs
-index 14f7414..188635e 100644
+index 57acf5b..48ae6d1 100644
 --- a/beacon_node/beacon_chain/src/proposer_prep_service.rs
 +++ b/beacon_node/beacon_chain/src/proposer_prep_service.rs
 @@ -2,7 +2,7 @@ use crate::{BeaconChain, BeaconChainTypes};
@@ -243,7 +243,7 @@ index 14f7414..188635e 100644
  
  /// Spawns a routine which ensures the EL is provided advance notice of any block producers.
 diff --git a/beacon_node/beacon_chain/src/shuffling_cache.rs b/beacon_node/beacon_chain/src/shuffling_cache.rs
-index c57af26..4d7fedf 100644
+index cbf0c44..f6a7517 100644
 --- a/beacon_node/beacon_chain/src/shuffling_cache.rs
 +++ b/beacon_node/beacon_chain/src/shuffling_cache.rs
 @@ -398,7 +398,9 @@ where
@@ -258,7 +258,7 @@ index c57af26..4d7fedf 100644
                  cached_head.snapshot.beacon_state.clone(),
                  cached_head.head_state_root(),
 diff --git a/beacon_node/beacon_chain/src/state_advance_timer.rs b/beacon_node/beacon_chain/src/state_advance_timer.rs
-index 185f16c..bea1a64 100644
+index 96ef798..78d5be4 100644
 --- a/beacon_node/beacon_chain/src/state_advance_timer.rs
 +++ b/beacon_node/beacon_chain/src/state_advance_timer.rs
 @@ -26,7 +26,7 @@ use std::sync::{
@@ -312,7 +312,7 @@ index 185f16c..bea1a64 100644
                              && let Err(e) = tx.notify_fork_choice_complete(next_slot)
 diff --git a/beacon_node/beacon_chain/tests/chronix_direct_sync.rs b/beacon_node/beacon_chain/tests/chronix_direct_sync.rs
 new file mode 100644
-index 0000000..92a703e
+index 0000000..1248288
 --- /dev/null
 +++ b/beacon_node/beacon_chain/tests/chronix_direct_sync.rs
 @@ -0,0 +1,97 @@
@@ -414,7 +414,7 @@ index 0000000..92a703e
 +    process_sync_aggregate(&mut next_state, &aggregate, 0, VerifySignatures::True, &chain.spec).unwrap();
 +}
 diff --git a/beacon_node/http_api/src/attester_duties.rs b/beacon_node/http_api/src/attester_duties.rs
-index 2106539..8c3f390 100644
+index 2106539..68c93fc 100644
 --- a/beacon_node/http_api/src/attester_duties.rs
 +++ b/beacon_node/http_api/src/attester_duties.rs
 @@ -96,11 +96,13 @@ fn compute_historic_attester_duties<T: BeaconChainTypes>(
@@ -436,31 +436,8 @@ index 2106539..8c3f390 100644
          } else {
              None
          }
-diff --git a/beacon_node/http_api/src/ptc_duties.rs b/beacon_node/http_api/src/ptc_duties.rs
-index 6d27fa5..6b56c7f 100644
---- a/beacon_node/http_api/src/ptc_duties.rs
-+++ b/beacon_node/http_api/src/ptc_duties.rs
-@@ -99,11 +99,13 @@ fn compute_ptc_duties_from_state<T: BeaconChainTypes>(
-         let head = &cached_head.snapshot;
- 
-         if head.beacon_state.current_epoch() <= request_epoch {
--            Some((
--                head.beacon_state_root(),
--                head.beacon_state.clone(),
--                execution_status.is_optimistic_or_invalid(),
--            ))
-+            let cached = if std::env::var_os("CHRONIX_CLOCK_START_MS").is_some() {
-+                chain.store.get_advanced_hot_state_from_cache(
-+                    head.beacon_block_root, request_epoch.end_slot(T::EthSpec::slots_per_epoch()))
-+            } else { None };
-+            let (root, state) = cached.unwrap_or_else(||
-+                (head.beacon_state_root(), head.beacon_state.clone()));
-+            Some((root, state, execution_status.is_optimistic_or_invalid()))
-         } else {
-             None
-         }
 diff --git a/beacon_node/http_api/src/sync_committees.rs b/beacon_node/http_api/src/sync_committees.rs
-index 0dba4ff..c438a9c 100644
+index 0dba4ff..bf7876c 100644
 --- a/beacon_node/http_api/src/sync_committees.rs
 +++ b/beacon_node/http_api/src/sync_committees.rs
 @@ -183,6 +183,9 @@ pub fn process_sync_committee_signatures<T: BeaconChainTypes>(
@@ -582,11 +559,23 @@ index 7701320..3ddf94b 100644
          self.clock.duration_to_slot(slot, now)
      }
  
+diff --git a/consensus/types/Cargo.toml b/consensus/types/Cargo.toml
+index 0dc4336..f8cb2da 100644
+--- a/consensus/types/Cargo.toml
++++ b/consensus/types/Cargo.toml
+@@ -93,3 +93,7 @@ path = "tests/main.rs"
+ name = "types_spec_minimal_tests"
+ path = "tests/spec_minimal.rs"
+ required-features = ["spec-minimal"]
++
++[[test]]
++name = "chronix_weighted_selection"
++path = "tests/chronix_weighted_selection.rs"
 diff --git a/consensus/types/src/state/beacon_state.rs b/consensus/types/src/state/beacon_state.rs
-index b4644a5..17f93c6 100644
+index d8f2d84..dbb3a06 100644
 --- a/consensus/types/src/state/beacon_state.rs
 +++ b/consensus/types/src/state/beacon_state.rs
-@@ -3674,6 +3674,17 @@ impl<E: EthSpec> BeaconState<E> {
+@@ -3642,6 +3642,17 @@ impl<E: EthSpec> BeaconState<E> {
              return Err(BeaconStateError::InvalidIndicesCount);
          }
  
@@ -604,18 +593,6 @@ index b4644a5..17f93c6 100644
          let mut selected = Vec::with_capacity(size);
          let mut i = 0usize;
  
-diff --git a/consensus/types/src/state/mod.rs b/consensus/types/src/state/mod.rs
-index 715db4b..867d6d2 100644
---- a/consensus/types/src/state/mod.rs
-+++ b/consensus/types/src/state/mod.rs
-@@ -1,6 +1,7 @@
- mod activation_queue;
- mod balance;
- mod beacon_state;
-+mod chronix_weighted_selection;
- #[macro_use]
- mod committee_cache;
- mod epoch_cache;
 diff --git a/consensus/types/src/state/chronix_weighted_selection.rs b/consensus/types/src/state/chronix_weighted_selection.rs
 new file mode 100644
 index 0000000..0f2c4ed
@@ -718,19 +695,31 @@ index 0000000..0f2c4ed
 +        }
 +    }
 +}
+diff --git a/consensus/types/src/state/mod.rs b/consensus/types/src/state/mod.rs
+index 715db4b..343a7ae 100644
+--- a/consensus/types/src/state/mod.rs
++++ b/consensus/types/src/state/mod.rs
+@@ -1,6 +1,7 @@
+ mod activation_queue;
+ mod balance;
+ mod beacon_state;
++mod chronix_weighted_selection;
+ #[macro_use]
+ mod committee_cache;
+ mod epoch_cache;
 diff --git a/consensus/types/tests/chronix_weighted_selection.rs b/consensus/types/tests/chronix_weighted_selection.rs
 new file mode 100644
-index 0000000..68da697
+index 0000000..cfd025b
 --- /dev/null
 +++ b/consensus/types/tests/chronix_weighted_selection.rs
 @@ -0,0 +1,2 @@
 +#[path = "../src/state/chronix_weighted_selection.rs"]
 +mod selection;
 diff --git a/crypto/bls/src/impls/blst.rs b/crypto/bls/src/impls/blst.rs
-index c1ed2c7..35b1547 100644
+index d9bda56..8d3590f 100644
 --- a/crypto/bls/src/impls/blst.rs
 +++ b/crypto/bls/src/impls/blst.rs
-@@ -261,6 +261,9 @@ impl TAggregateSignature<blst_core::PublicKey, BlstAggregatePublicKey, blst_core
+@@ -267,6 +267,9 @@ impl TAggregateSignature<blst_core::PublicKey, BlstAggregatePublicKey, blst_core
      ) -> bool {
          let pubkeys = pubkeys.iter().map(|pk| pk.point()).collect::<Vec<_>>();
          let signature = self.0.clone().to_signature();
@@ -740,7 +729,7 @@ index c1ed2c7..35b1547 100644
          // Public keys are already valid due to PoP
          // Check Signature inside function for subgroup
          signature.fast_aggregate_verify(true, msg.as_slice(), DST, &pubkeys)
-@@ -305,3 +308,16 @@ impl TSecretKey<blst_core::Signature, blst_core::PublicKey> for blst_core::Secre
+@@ -311,3 +314,16 @@ impl TSecretKey<blst_core::Signature, blst_core::PublicKey> for blst_core::Secre
          Self::from_bytes(bytes).map_err(Into::into)
      }
  }
@@ -1021,7 +1010,7 @@ index 0000000..ca67624
 +}
 diff --git a/crypto/bls/tests/chronix_verified_signature.rs b/crypto/bls/tests/chronix_verified_signature.rs
 new file mode 100644
-index 0000000..4809ed0
+index 0000000..e377ba2
 --- /dev/null
 +++ b/crypto/bls/tests/chronix_verified_signature.rs
 @@ -0,0 +1,25 @@
@@ -1050,19 +1039,9 @@ index 0000000..4809ed0
 +    assert!(!chronix_preverify_single_key_sets(&wrong_root));
 +    assert!(!chronix_preverify_single_key_sets(&[]));
 +}
-diff --git a/testing/validator_test_rig/src/mock_beacon_node.rs b/testing/validator_test_rig/src/mock_beacon_node.rs
-index 81c7a7f..3d2121c 100644
---- a/testing/validator_test_rig/src/mock_beacon_node.rs
-+++ b/testing/validator_test_rig/src/mock_beacon_node.rs
-@@ -695,3 +695,5 @@ impl<E: EthSpec> MockBeaconNode<E> {
-             .create()
-     }
- }
-+
-+include!("chronix_ptc_duties_deadline_mock.rs");
 diff --git a/testing/validator_test_rig/src/chronix_ptc_duties_deadline_mock.rs b/testing/validator_test_rig/src/chronix_ptc_duties_deadline_mock.rs
 new file mode 100644
-index 0000000..2adb163
+index 0000000..40fe898
 --- /dev/null
 +++ b/testing/validator_test_rig/src/chronix_ptc_duties_deadline_mock.rs
 @@ -0,0 +1,25 @@
@@ -1091,6 +1070,16 @@ index 0000000..2adb163
 +            .create()
 +    }
 +}
+diff --git a/testing/validator_test_rig/src/mock_beacon_node.rs b/testing/validator_test_rig/src/mock_beacon_node.rs
+index 81c7a7f..5b9f170 100644
+--- a/testing/validator_test_rig/src/mock_beacon_node.rs
++++ b/testing/validator_test_rig/src/mock_beacon_node.rs
+@@ -695,3 +695,5 @@ impl<E: EthSpec> MockBeaconNode<E> {
+             .create()
+     }
+ }
++
++include!("chronix_ptc_duties_deadline_mock.rs");
 diff --git a/validator_client/beacon_node_fallback/src/beacon_head_monitor.rs b/validator_client/beacon_node_fallback/src/beacon_head_monitor.rs
 index d093813..a63893c 100644
 --- a/validator_client/beacon_node_fallback/src/beacon_head_monitor.rs
@@ -1105,7 +1094,7 @@ index d093813..a63893c 100644
  use types::EthSpec;
  
 diff --git a/validator_client/beacon_node_fallback/src/lib.rs b/validator_client/beacon_node_fallback/src/lib.rs
-index f3cd524..e7230a6 100644
+index ce4872d..7b14f48 100644
 --- a/validator_client/beacon_node_fallback/src/lib.rs
 +++ b/validator_client/beacon_node_fallback/src/lib.rs
 @@ -94,7 +94,7 @@ pub fn start_fallback_updater_service<T: SlotClock + 'static, E: EthSpec>(
@@ -1145,10 +1134,10 @@ index f3cd524..e7230a6 100644
      };
  
 diff --git a/validator_client/src/lib.rs b/validator_client/src/lib.rs
-index 6cf519b..1e5aae8 100644
+index 8b47934..8ef3fc1 100644
 --- a/validator_client/src/lib.rs
 +++ b/validator_client/src/lib.rs
-@@ -750,6 +750,7 @@ impl<E: EthSpec> ProductionValidatorClient<E> {
+@@ -773,6 +773,7 @@ impl<E: EthSpec> ProductionValidatorClient<E> {
              );
          }
  
@@ -1156,7 +1145,7 @@ index 6cf519b..1e5aae8 100644
          Ok(())
      }
  }
-@@ -838,9 +839,7 @@ async fn init_from_beacon_node<E: EthSpec>(
+@@ -861,9 +862,7 @@ async fn init_from_beacon_node<E: EthSpec>(
  }
  
  async fn wait_for_genesis(genesis_time: u64) -> Result<(), String> {
@@ -1168,7 +1157,7 @@ index 6cf519b..1e5aae8 100644
  
      // If the time now is less than (prior to) genesis, then delay until the
 diff --git a/validator_client/validator_services/src/attestation_service.rs b/validator_client/validator_services/src/attestation_service.rs
-index e18c940..b2a00c9 100644
+index a790333..a88b1ca 100644
 --- a/validator_client/validator_services/src/attestation_service.rs
 +++ b/validator_client/validator_services/src/attestation_service.rs
 @@ -11,7 +11,8 @@ use std::ops::Deref;
@@ -1215,7 +1204,7 @@ index e18c940..b2a00c9 100644
          Ok(())
      }
  
-@@ -879,12 +882,12 @@ mod tests {
+@@ -882,12 +885,12 @@ mod tests {
      /// trigger.
      #[tokio::test]
      async fn delay_triggers_when_in_the_past() {
@@ -1243,70 +1232,9 @@ index 0acae03..cc461c9 100644
  use tracing::{debug, error, info};
  use types::{ChainSpec, EthSpec, ForkName, Slot};
  use validator_store::ValidatorStore;
-diff --git a/validator_client/validator_services/src/duties_service.rs b/validator_client/validator_services/src/duties_service.rs
-index 5fe413a..bce80cb 100644
---- a/validator_client/validator_services/src/duties_service.rs
-+++ b/validator_client/validator_services/src/duties_service.rs
-@@ -28,7 +28,8 @@ use std::sync::Arc;
- use std::sync::atomic::{AtomicBool, Ordering};
- use std::time::Duration;
- use task_executor::TaskExecutor;
--use tokio::{sync::mpsc::Sender, time::sleep};
-+use tokio::sync::mpsc::Sender;
-+use slot_clock::controlled::sleep;
- use tracing::{debug, error, info, warn};
- use types::{ChainSpec, Epoch, EthSpec, Hash256, SelectionProof, Slot};
- use validator_metrics::{ATTESTATION_DUTY, get_int_gauge, set_int_gauge};
-@@ -608,6 +609,7 @@ pub fn start_update_service<S: ValidatorStore + 'static, T: SlotClock + 'static>
-                 // Run this poll before the wait, this should hopefully download all the indices
-                 // before the block/attestation tasks need them.
-                 poll_validator_indices(&duties_service).await;
-+                if let Some(slot) = duties_service.slot_clock.now() { slot_clock::controlled::mark("indices", slot.as_u64()); }
- 
-                 if let Some(duration) = duties_service.slot_clock.duration_to_next_slot() {
-                     sleep(duration).await;
-@@ -751,7 +753,17 @@ pub fn start_update_service<S: ValidatorStore + 'static, T: SlotClock + 'static>
-                     // This doesn't mean that the beacon node will get polled every slot
-                     // as the PTC duties service will return early if it deems it already has
-                     // enough information.
--                    if let Some(duration) = duties_service.slot_clock.duration_to_next_slot() {
-+                    if std::env::var_os("CHRONIX_CLOCK_START_MS").is_some() {
-+                        if let Some(deadline) = duties_service.slot_clock
-+                            .start_of(current_slot + 1)
-+                            .and_then(slot_clock::controlled::instant_at) {
-+                            #[cfg(test)]
-+                            chronix_ptc_duties_before_sleep();
-+                            slot_clock::controlled::sleep_until(deadline).await;
-+                        } else {
-+                            sleep(duties_service.slot_clock.slot_duration()).await;
-+                        }
-+                    } else if let Some(duration) = duties_service.slot_clock.duration_to_next_slot() {
-                         sleep(duration).await;
-                     } else {
-                         // Just sleep for one slot if we are unable to read the system clock, this gives
-@@ -2015,6 +2027,7 @@ async fn notify_block_production_service<S: ValidatorStore>(
- 
- #[cfg(test)]
- mod test {
-+    include!("chronix_ptc_duties_deadline_test.rs");
-     use super::*;
- 
-     #[test]
-@@ -2097,3 +2110,11 @@ mod test {
-         assert!(subscription_slots.should_send_subscription_at(current_slot + 1),);
-     }
- }
-+
-+#[cfg(test)]
-+static CHRONIX_PTC_DUTIES_BEFORE_SLEEP: std::sync::Mutex<Option<Box<dyn FnOnce() + Send>>> = std::sync::Mutex::new(None);
-+#[cfg(test)]
-+fn chronix_ptc_duties_before_sleep() {
-+    let callback = CHRONIX_PTC_DUTIES_BEFORE_SLEEP.lock().unwrap().take();
-+    if let Some(callback) = callback { callback(); }
-+}
 diff --git a/validator_client/validator_services/src/chronix_ptc_deadline_test.rs b/validator_client/validator_services/src/chronix_ptc_deadline_test.rs
 new file mode 100644
-index 0000000..99bf957
+index 0000000..9f4da07
 --- /dev/null
 +++ b/validator_client/validator_services/src/chronix_ptc_deadline_test.rs
 @@ -0,0 +1,143 @@
@@ -1455,7 +1383,7 @@ index 0000000..99bf957
 +}
 diff --git a/validator_client/validator_services/src/chronix_ptc_duties_deadline_test.rs b/validator_client/validator_services/src/chronix_ptc_duties_deadline_test.rs
 new file mode 100644
-index 0000000..dfb035a
+index 0000000..03dd7c9
 --- /dev/null
 +++ b/validator_client/validator_services/src/chronix_ptc_duties_deadline_test.rs
 @@ -0,0 +1,137 @@
@@ -1596,8 +1524,69 @@ index 0000000..dfb035a
 +    if chronix_duties_clock::child("chronix_ptc_duties_epoch_refresh_delayed_sleep") { return; }
 +    chronix_ptc_duties_after_delayed_sleep(false).await;
 +}
+diff --git a/validator_client/validator_services/src/duties_service.rs b/validator_client/validator_services/src/duties_service.rs
+index 694b0f5..d0c3137 100644
+--- a/validator_client/validator_services/src/duties_service.rs
++++ b/validator_client/validator_services/src/duties_service.rs
+@@ -29,7 +29,8 @@ use std::sync::Arc;
+ use std::sync::atomic::{AtomicBool, Ordering};
+ use std::time::Duration;
+ use task_executor::TaskExecutor;
+-use tokio::{sync::mpsc::Sender, time::sleep};
++use tokio::sync::mpsc::Sender;
++use slot_clock::controlled::sleep;
+ use tracing::{debug, error, info, warn};
+ use types::{ChainSpec, Epoch, EthSpec, Hash256, SelectionProof, Slot};
+ use validator_metrics::{ATTESTATION_DUTY, get_int_gauge, set_int_gauge};
+@@ -634,6 +635,7 @@ pub fn start_update_service<S: ValidatorStore + 'static, T: SlotClock + 'static>
+                 // Run this poll before the wait, this should hopefully download all the indices
+                 // before the block/attestation tasks need them.
+                 poll_validator_indices(&duties_service).await;
++                if let Some(slot) = duties_service.slot_clock.now() { slot_clock::controlled::mark("indices", slot.as_u64()); }
+ 
+                 if let Some(duration) = duties_service.slot_clock.duration_to_next_slot() {
+                     sleep(duration).await;
+@@ -784,7 +786,17 @@ pub fn start_update_service<S: ValidatorStore + 'static, T: SlotClock + 'static>
+                     // This doesn't mean that the beacon node will get polled every slot
+                     // as the PTC duties service will return early if it deems it already has
+                     // enough information.
+-                    if let Some(duration) = duties_service.slot_clock.duration_to_next_slot() {
++                    if std::env::var_os("CHRONIX_CLOCK_START_MS").is_some() {
++                        if let Some(deadline) = duties_service.slot_clock
++                            .start_of(current_slot + 1)
++                            .and_then(slot_clock::controlled::instant_at) {
++                            #[cfg(test)]
++                            chronix_ptc_duties_before_sleep();
++                            slot_clock::controlled::sleep_until(deadline).await;
++                        } else {
++                            sleep(duties_service.slot_clock.slot_duration()).await;
++                        }
++                    } else if let Some(duration) = duties_service.slot_clock.duration_to_next_slot() {
+                         sleep(duration).await;
+                     } else {
+                         // Just sleep for one slot if we are unable to read the system clock, this gives
+@@ -2081,6 +2093,7 @@ async fn notify_block_production_service<S: ValidatorStore>(
+ 
+ #[cfg(test)]
+ mod test {
++    include!("chronix_ptc_duties_deadline_test.rs");
+     use super::*;
+     use std::future::{Ready, ready};
+     use types::test_utils::generate_deterministic_keypair;
+@@ -2423,3 +2436,11 @@ mod test {
+         assert_eq!(sorted(duties), stored_duties);
+     }
+ }
++
++#[cfg(test)]
++static CHRONIX_PTC_DUTIES_BEFORE_SLEEP: std::sync::Mutex<Option<Box<dyn FnOnce() + Send>>> = std::sync::Mutex::new(None);
++#[cfg(test)]
++fn chronix_ptc_duties_before_sleep() {
++    let callback = CHRONIX_PTC_DUTIES_BEFORE_SLEEP.lock().unwrap().take();
++    if let Some(callback) = callback { callback(); }
++}
 diff --git a/validator_client/validator_services/src/payload_attestation_service.rs b/validator_client/validator_services/src/payload_attestation_service.rs
-index 56adafb..436437b 100644
+index cf9cab6..863c86d 100644
 --- a/validator_client/validator_services/src/payload_attestation_service.rs
 +++ b/validator_client/validator_services/src/payload_attestation_service.rs
 @@ -8,7 +8,7 @@ use std::ops::Deref;
@@ -1651,7 +1640,7 @@ index 56adafb..436437b 100644
      use super::*;
      use crate::duties_service::DutiesServiceBuilder;
      use bls::{FixedBytesExtended, PublicKeyBytes, Signature};
-@@ -1484,3 +1495,11 @@ mod tests {
+@@ -1492,3 +1503,11 @@ mod tests {
          mock_ssz.expect(1).assert();
      }
  }
@@ -1664,7 +1653,7 @@ index 56adafb..436437b 100644
 +    if let Some(callback) = callback { callback(); }
 +}
 diff --git a/validator_client/validator_services/src/preparation_service.rs b/validator_client/validator_services/src/preparation_service.rs
-index cacab6a..1d79826 100644
+index 0e227b3..3132ae9 100644
 --- a/validator_client/validator_services/src/preparation_service.rs
 +++ b/validator_client/validator_services/src/preparation_service.rs
 @@ -8,7 +8,7 @@ use std::ops::Deref;
@@ -1677,7 +1666,7 @@ index cacab6a..1d79826 100644
  use types::{
      Address, ChainSpec, EthSpec, ProposerPreparationData, SignedValidatorRegistrationData, Slot,
 diff --git a/validator_client/validator_services/src/proposer_preferences_service.rs b/validator_client/validator_services/src/proposer_preferences_service.rs
-index ed19fc5..0ff67ad 100644
+index 88d81a8..4f8b2c5 100644
 --- a/validator_client/validator_services/src/proposer_preferences_service.rs
 +++ b/validator_client/validator_services/src/proposer_preferences_service.rs
 @@ -7,7 +7,7 @@ use std::collections::{HashMap, HashSet};
@@ -1690,7 +1679,7 @@ index ed19fc5..0ff67ad 100644
  use types::{ChainSpec, Epoch, EthSpec, ForkName, Hash256, ProposerPreferences, Slot};
  use validator_store::{ProposalData, ValidatorStore};
 diff --git a/validator_client/validator_services/src/sync.rs b/validator_client/validator_services/src/sync.rs
-index 4ab5523..c5bb038 100644
+index 4ab5523..851ca21 100644
 --- a/validator_client/validator_services/src/sync.rs
 +++ b/validator_client/validator_services/src/sync.rs
 @@ -628,6 +628,9 @@ pub async fn fill_in_aggregation_proofs<S: ValidatorStore, T: SlotClock + 'stati
@@ -1704,7 +1693,7 @@ index 4ab5523..c5bb038 100644
      // required since we do the actual aggregation in the slot before the duty slot.
      let start_slot = current_slot.as_u64() + 1;
 diff --git a/validator_client/validator_services/src/sync_committee_service.rs b/validator_client/validator_services/src/sync_committee_service.rs
-index e5d1d8f..ce2f94a 100644
+index 75b2e07..b6746c5 100644
 --- a/validator_client/validator_services/src/sync_committee_service.rs
 +++ b/validator_client/validator_services/src/sync_committee_service.rs
 @@ -14,7 +14,8 @@ use std::sync::Arc;
@@ -1760,7 +1749,7 @@ index e5d1d8f..ce2f94a 100644
          Ok(())
      }
  
-@@ -832,9 +839,9 @@ mod tests {
+@@ -850,9 +857,9 @@ mod tests {
      /// Resume real time so the service can complete signing and HTTP requests, then pause again.
      async fn wait_for_count(len: impl Fn() -> usize, count: usize) {
          tokio::time::resume();

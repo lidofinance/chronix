@@ -68,11 +68,11 @@
   "name": "gloas",
   "elFork": "amsterdam",
   "clFork": "gloas",
-  "clRef": "2d281dfa1b407f7c81cd123954a9fd18ee8f02d2",
+  "clRef": "bd6543400a2b0755decc803b0cd78f0c6a8588c2",
   "patch": "bakes/gloas/lighthouse.patch",
-  "rust": "rust@sha256:af306cfa71d987911a781c37b59d7d67d934f49684058f96cf72079c3626bfe0",
+  "rust": "rust@sha256:e187887ec511b3d93e45c0231d2f0fd59f1347526c58aa86343aa83c74f3e1a9",
   "genesisImage": "ethpandaops/ethereum-genesis-generator@sha256:d3bb2d426b1b579207ade0f1cbc533eea8fd345c23c7708dc5eed072a1816651",
-  "baselineImage": "ethpandaops/lighthouse@sha256:61ee7093e24598f93319322bed4b40a7f80614b1f3f584e97ad7a0f7d612bf75",
+  "baselineImage": "ethpandaops/lighthouse@sha256:9349d47622bac50e02dc532bae965cfaf4f38c56c50c5f6e0916a812dac35633",
   "phases": [
     0,
     3000,
@@ -96,7 +96,7 @@
     "SLOT_DURATION_IN_SECONDS": "12",
     "SLOT_DURATION_MS": "12000"
   },
-  "clVersion": "8.2.2",
+  "clVersion": "8.4.0-rc.2",
   "bakerVersion": 3,
   "clockWait": true,
   "directSync": true
