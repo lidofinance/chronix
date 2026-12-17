@@ -3,9 +3,9 @@
   "bake": {
     "schema": 1,
     "profile": "gloas",
-    "tag": "ci-b1dc99170207521163e1e6a3e58b4c8a0ede9e2f",
-    "key": "25bebbff20bd7f68a72570459c6d5dafcef0671bf00745bf9c86fa59423bfe59",
-    "createdAt": "2026-10-19T14:48:00.286Z",
+    "tag": "ci-d0f0a92955e5daf87712d2d3518055142cccda2f",
+    "key": "7af49a935935c4aa98c336d9a70f01949f291272ae69846ba60bb46f02f859af",
+    "createdAt": "2026-12-17T12:55:35.588Z",
     "recipe": {
       "schema": 1,
       "slotMs": 12000,
@@ -71,16 +71,17 @@
         "validators": "bakes/gloas/tests/validators.ts",
         "blob-schedule": "bakes/gloas/tests/blob_schedule.ts",
         "large-network": "bakes/gloas/tests/large_network.ts",
-        "fork-transition": "bakes/gloas/tests/fork_transition.ts"
+        "fork-transition": "bakes/gloas/tests/fork_transition.ts",
+        "fork-topup": "bakes/gloas/tests/fork_topup.ts"
       },
       "name": "gloas",
       "elFork": "amsterdam",
       "clFork": "gloas",
-      "clRef": "2d281dfa1b407f7c81cd123954a9fd18ee8f02d2",
+      "clRef": "bd6543400a2b0755decc803b0cd78f0c6a8588c2",
       "patch": "bakes/gloas/lighthouse.patch",
-      "rust": "rust@sha256:af306cfa71d987911a781c37b59d7d67d934f49684058f96cf72079c3626bfe0",
+      "rust": "rust@sha256:e187887ec511b3d93e45c0231d2f0fd59f1347526c58aa86343aa83c74f3e1a9",
       "genesisImage": "ethpandaops/ethereum-genesis-generator@sha256:d3bb2d426b1b579207ade0f1cbc533eea8fd345c23c7708dc5eed072a1816651",
-      "baselineImage": "ethpandaops/lighthouse@sha256:61ee7093e24598f93319322bed4b40a7f80614b1f3f584e97ad7a0f7d612bf75",
+      "baselineImage": "ethpandaops/lighthouse@sha256:9349d47622bac50e02dc532bae965cfaf4f38c56c50c5f6e0916a812dac35633",
       "phases": [
         0,
         3000,
@@ -104,16 +105,16 @@
         "SLOT_DURATION_IN_SECONDS": "12",
         "SLOT_DURATION_MS": "12000"
       },
-      "clVersion": "8.2.2",
+      "clVersion": "8.4.0-rc.2",
       "bakerVersion": 3,
       "clockWait": true,
       "directSync": true
     },
     "source": {
-      "cl": "2d281dfa1b407f7c81cd123954a9fd18ee8f02d2"
+      "cl": "bd6543400a2b0755decc803b0cd78f0c6a8588c2"
     },
     "hashes": {
-      "bakes/gloas/lighthouse.patch": "dcd956e36bfc03cc95642b97e8ed1f646246cc1888b3873c4fccf2efd551f04c",
+      "bakes/gloas/lighthouse.patch": "849512bf067293724c3f1e98879a80ab8952ae5a5a2388febf0a6b3a9da21f3b",
       "bakes/shared/controlled_clock.rs": "0a18399a79c38d732fd2f5bd78cbe7762ca4c5a012b646a47a8a44c4c6644299",
       "bakes/shared/controlled_clock_test.rs": "f16b58ca6e378b1c98ea4da5c59f5b70a07602a165b70d98c904aab71da8490a",
       "bakes/shared/native/verified_signature.rs": "6746df67b0cf6893d889b36aad83183c21a21a3e46d135ce035cce52617ecf3e",
@@ -127,8 +128,8 @@
     },
     "images": {
       "cl": {
-        "ref": "chronix-lighthouse:bake-005fb0c86d50b9baee461237",
-        "id": "sha256:aba8ff3279e5694eed1c57dec681dc3efc738449635dd5c367ae26bf6ad7e195",
+        "ref": "chronix-lighthouse:bake-c4f35e1671fe7f9fa4b2eaa8",
+        "id": "sha256:b3bf8f6c7087fbc7836cbb79c8d044c725825973b5e7102d753557723e0cceab",
         "platform": "linux/amd64"
       },
       "genesis": {
@@ -138,9 +139,9 @@
         "platform": "linux/amd64"
       },
       "baseline": {
-        "ref": "ethpandaops/lighthouse@sha256:61ee7093e24598f93319322bed4b40a7f80614b1f3f584e97ad7a0f7d612bf75",
-        "id": "sha256:a88ae03b307660bc84f3865dca6b7607e6c37034cdd7303c73b352df13d16cf0",
-        "digest": "ethpandaops/lighthouse@sha256:61ee7093e24598f93319322bed4b40a7f80614b1f3f584e97ad7a0f7d612bf75",
+        "ref": "ethpandaops/lighthouse@sha256:9349d47622bac50e02dc532bae965cfaf4f38c56c50c5f6e0916a812dac35633",
+        "id": "sha256:88e275b6cc2528064b2d7587b9ea57a3e6ce9abe71a8d63753b85c809a259fbd",
+        "digest": "ethpandaops/lighthouse@sha256:9349d47622bac50e02dc532bae965cfaf4f38c56c50c5f6e0916a812dac35633",
         "platform": "linux/amd64"
       }
     },
@@ -152,42 +153,42 @@
         "platform": "linux/amd64"
       },
       "rust": {
-        "ref": "rust@sha256:af306cfa71d987911a781c37b59d7d67d934f49684058f96cf72079c3626bfe0",
-        "id": "sha256:1dc2982f2cd4ba58fff5557629297b31e4ef59c02d8a38594afe9b02f59c4bd2",
-        "digest": "rust@sha256:af306cfa71d987911a781c37b59d7d67d934f49684058f96cf72079c3626bfe0",
+        "ref": "rust@sha256:e187887ec511b3d93e45c0231d2f0fd59f1347526c58aa86343aa83c74f3e1a9",
+        "id": "sha256:c99592e9b1cb77466e412fffaa01947ec4a47abdd9f23e045704be29e358437a",
+        "digest": "rust@sha256:e187887ec511b3d93e45c0231d2f0fd59f1347526c58aa86343aa83c74f3e1a9",
         "platform": "linux/amd64"
       }
     },
     "lighthouse": {
       "upstream": {
-        "version": "8.2.2",
-        "commit": "2d281dfa1b407f7c81cd123954a9fd18ee8f02d2",
+        "version": "8.4.0-rc.2",
+        "commit": "bd6543400a2b0755decc803b0cd78f0c6a8588c2",
         "repository": "https://github.com/sigp/lighthouse.git"
       },
       "baker": {
         "version": 3,
-        "hash": "e87aa71c38f52d6be09e05eb6756a98e35f5d48f49cae838f80af3d362a63663"
+        "hash": "00315a4b6ae35a2aa8ee8bdbc88df54ef9941b26b37776a911911f1aafbb8fe3"
       },
       "platform": "linux/amd64",
-      "key": "005fb0c86d50b9baee461237f36ebe01bb5c7d400a43467a63dcbe511bc74c30"
+      "key": "c4f35e1671fe7f9fa4b2eaa8661b6a6b1e7f47a17e26c53c0b9533b0b3c4263d"
     }
   },
   "lighthouse": {
-    "image": "ghcr.io/lidofinance/chronix-lighthouse-gloas:v8.2.2-2d281dfa1b40-b3-e87aa71c38f5",
-    "sourceCommit": "a2bb165d2601951888e98472caf0d83593c67ca8",
-    "digest": "ghcr.io/lidofinance/chronix-lighthouse-gloas@sha256:709cbb739253c2272850361e01ad7c2bc88f1ed0b726fc01273cf7936f8534b4",
+    "image": "ghcr.io/lidofinance/chronix-lighthouse-gloas:v8.4.0-rc.2-bd6543400a2b-b3-00315a4b6ae3",
+    "sourceCommit": "b21ceb6bdc440fb948cd0b2f1c4a89527f345e43",
+    "digest": "ghcr.io/lidofinance/chronix-lighthouse-gloas@sha256:96c3524ae8418938f2f744523d9f951d60c1d328f140c3d6c2bf38b09589993e",
     "build": {
       "upstream": {
-        "version": "8.2.2",
-        "commit": "2d281dfa1b407f7c81cd123954a9fd18ee8f02d2",
+        "version": "8.4.0-rc.2",
+        "commit": "bd6543400a2b0755decc803b0cd78f0c6a8588c2",
         "repository": "https://github.com/sigp/lighthouse.git"
       },
       "baker": {
         "version": 3,
-        "hash": "e87aa71c38f52d6be09e05eb6756a98e35f5d48f49cae838f80af3d362a63663"
+        "hash": "00315a4b6ae35a2aa8ee8bdbc88df54ef9941b26b37776a911911f1aafbb8fe3"
       },
       "platform": "linux/amd64",
-      "key": "005fb0c86d50b9baee461237f36ebe01bb5c7d400a43467a63dcbe511bc74c30"
+      "key": "c4f35e1671fe7f9fa4b2eaa8661b6a6b1e7f47a17e26c53c0b9533b0b3c4263d"
     }
   }
 }
