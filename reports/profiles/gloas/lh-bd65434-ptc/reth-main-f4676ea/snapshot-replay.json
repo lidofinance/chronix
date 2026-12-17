@@ -1,0 +1,24 @@
+{
+  "event": "snapshot-replay-passed",
+  "elapsedMs": 309042.280959,
+  "restoredCuts": [
+    3,
+    31,
+    32
+  ],
+  "continuedThrough": 226,
+  "naiveAttestationCut": 32,
+  "sparseNaiveAttestationCut": 35,
+  "bootstrap": [
+    "fresh",
+    "skip-replacement",
+    "index-failure"
+  ],
+  "profile": "gloas",
+  "bake": "lh-bd65434-ptc",
+  "bakeKey": "70f963bfcb35091c7fdc9d7ed76d8cf3307466004702d7f1a65bf4efc17ccc85",
+  "el": "reth-main-f4676ea",
+  "elImage": "sha256:c0829596463ba0511b5a16e1de232efb3844349d5718fc2655b366db67cf2a3d",
+  "runId": "7c2b855f-bce1-469a-b8d8-03d83a1807de",
+  "recordedAt": "2026-12-17T07:46:13.104Z"
+}

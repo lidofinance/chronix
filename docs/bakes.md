@@ -231,9 +231,12 @@ The Gloas patch reuses candidate balances and sixteen random values per SHA-256 
 validator sets use upstream batch shuffling. Native tests compare PTC and proposer selection with
 the original algorithm. Before resuming the VC, the BN processes real empty slots once and retains
 the resulting states for duties, proposals and block validation. Preparation does not substitute the
-canonical head or finalized checkpoint. Bakes with `preparedSkip` use ordinary bounded waits in
-place of the earlier 10–12 minute catch-up. Runs concurrent with compilation are not performance
-measurements.
+canonical head or finalized checkpoint. A payload timeliness vote for the head block is checked
+against the committee of that block's state. Lighthouse `bd654340` takes it from the shuffling
+cache, which can hold fork-epoch committees computed from a head before the fork; a top-up applied
+at the fork then made the beacon node reject its own block (scenario `fork-topup`). Bakes with
+`preparedSkip` use ordinary bounded waits in place of the earlier 10–12 minute catch-up. Runs
+concurrent with compilation are not performance measurements.
 
 ## Stable time advancement
 

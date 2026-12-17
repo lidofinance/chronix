@@ -1,0 +1,173 @@
+{
+  "schema": 1,
+  "profile": "gloas",
+  "tag": "lh-bd65434-ptc",
+  "key": "70f963bfcb35091c7fdc9d7ed76d8cf3307466004702d7f1a65bf4efc17ccc85",
+  "createdAt": "2026-12-17T07:21:30.576Z",
+  "recipe": {
+    "schema": 1,
+    "slotMs": 12000,
+    "slotsPerEpoch": 32,
+    "tailMs": 11500,
+    "clockSource": "bakes/shared/controlled_clock.rs",
+    "clockTest": "bakes/shared/controlled_clock_test.rs",
+    "clockEnvPrefix": "CHRONIX",
+    "sourceFiles": [
+      "bakes/shared/native/verified_signature.rs",
+      "bakes/shared/native/sync_batch.rs",
+      "bakes/gloas/native/weighted_selection.rs",
+      "bakes/gloas/native/prepare_skip.rs",
+      "bakes/shared/native/direct_sync_test.rs",
+      "bakes/gloas/native/ptc_deadline_test.rs",
+      "bakes/gloas/native/ptc_duties_deadline_test.rs",
+      "bakes/gloas/native/ptc_duties_deadline_mock.rs"
+    ],
+    "preparedSkip": true,
+    "ptcReadiness": true,
+    "nativeTests": [
+      {
+        "package": "bls",
+        "target": "chronix_verified_signature"
+      },
+      {
+        "package": "types",
+        "target": "chronix_weighted_selection"
+      },
+      {
+        "package": "beacon_chain",
+        "target": "chronix_direct_sync"
+      },
+      {
+        "package": "validator_services",
+        "target": "chronix_ptc_deadline"
+      }
+    ],
+    "runtime": "debian@sha256:3783cc01769c7b2b1b83a5c5ad96c815348e28ed7da68e2e3687004faa906251",
+    "clRepository": "https://github.com/sigp/lighthouse.git",
+    "tests": {
+      "baseline": "bakes/shared/tests/baseline.ts",
+      "lifecycle": "bakes/shared/tests/lifecycle.ts",
+      "e2e": "bakes/shared/tests/e2e.ts",
+      "warp": "bakes/shared/tests/warp.ts",
+      "warp-fast": "bakes/shared/tests/warp_fast.ts",
+      "warp-economics": "bakes/shared/tests/warp_economics.ts",
+      "protocol": "bakes/shared/tests/protocol_test.ts",
+      "withdrawal": "bakes/shared/tests/withdrawal_test.ts",
+      "deploy": "bakes/shared/tests/deploy.ts",
+      "gloas": "bakes/gloas/tests/gloas.ts",
+      "snapshot-replay": "bakes/gloas/tests/snapshot_replay.ts",
+      "snapshots": "bakes/gloas/tests/snapshots.ts",
+      "snapshot-external": "bakes/gloas/tests/snapshot_external.ts",
+      "snapshot-recovery": "bakes/gloas/tests/snapshot_recovery.ts",
+      "snapshot-deposits": "bakes/gloas/tests/snapshot_deposits.ts",
+      "snapshot-withdrawals": "bakes/gloas/tests/snapshot_withdrawals.ts",
+      "snapshot-blobs": "bakes/gloas/tests/snapshot_blobs.ts",
+      "genesis": "bakes/gloas/tests/genesis.ts",
+      "history": "bakes/gloas/tests/history.ts",
+      "beacon-api": "bakes/gloas/tests/beacon_api.ts",
+      "clients": "bakes/gloas/tests/clients.ts",
+      "validators": "bakes/gloas/tests/validators.ts",
+      "blob-schedule": "bakes/gloas/tests/blob_schedule.ts",
+      "large-network": "bakes/gloas/tests/large_network.ts",
+      "fork-transition": "bakes/gloas/tests/fork_transition.ts",
+      "fork-topup": "bakes/gloas/tests/fork_topup.ts"
+    },
+    "name": "gloas",
+    "elFork": "amsterdam",
+    "clFork": "gloas",
+    "clRef": "bd6543400a2b0755decc803b0cd78f0c6a8588c2",
+    "patch": "bakes/gloas/lighthouse.patch",
+    "rust": "rust@sha256:e187887ec511b3d93e45c0231d2f0fd59f1347526c58aa86343aa83c74f3e1a9",
+    "genesisImage": "ethpandaops/ethereum-genesis-generator@sha256:d3bb2d426b1b579207ade0f1cbc533eea8fd345c23c7708dc5eed072a1816651",
+    "baselineImage": "ethpandaops/lighthouse@sha256:9349d47622bac50e02dc532bae965cfaf4f38c56c50c5f6e0916a812dac35633",
+    "phases": [
+      0,
+      3000,
+      6000,
+      9000,
+      11500
+    ],
+    "attestationMs": 3000,
+    "aggregateMs": 6000,
+    "churnLimitQuotient": 32768,
+    "engineMethods": [
+      "engine_forkchoiceUpdatedV4",
+      "engine_getPayloadV6",
+      "engine_newPayloadV5"
+    ],
+    "genesisEnv": {
+      "ELECTRA_FORK_EPOCH": "0",
+      "FULU_FORK_EPOCH": "0",
+      "GLOAS_FORK_EPOCH": "0",
+      "HEZE_FORK_EPOCH": "18446744073709551615",
+      "SLOT_DURATION_IN_SECONDS": "12",
+      "SLOT_DURATION_MS": "12000"
+    },
+    "clVersion": "8.4.0-rc.2",
+    "bakerVersion": 3,
+    "clockWait": true,
+    "directSync": true
+  },
+  "source": {
+    "cl": "bd6543400a2b0755decc803b0cd78f0c6a8588c2"
+  },
+  "hashes": {
+    "bakes/gloas/lighthouse.patch": "849512bf067293724c3f1e98879a80ab8952ae5a5a2388febf0a6b3a9da21f3b",
+    "bakes/shared/controlled_clock.rs": "0a18399a79c38d732fd2f5bd78cbe7762ca4c5a012b646a47a8a44c4c6644299",
+    "bakes/shared/controlled_clock_test.rs": "f16b58ca6e378b1c98ea4da5c59f5b70a07602a165b70d98c904aab71da8490a",
+    "bakes/shared/native/verified_signature.rs": "6746df67b0cf6893d889b36aad83183c21a21a3e46d135ce035cce52617ecf3e",
+    "bakes/shared/native/sync_batch.rs": "eacb70b23c8537a6f93860dd6377bc6ea1827c2d74e782e2f805bd3ca22859ba",
+    "bakes/gloas/native/weighted_selection.rs": "e38a847e71364f1baa5a742e81b00fbcf5f11c3252708d9a4881b16dfdc426b3",
+    "bakes/gloas/native/prepare_skip.rs": "39b41f1662794c4ef59629f55eb72b178440e90ddefc617bf83409de940591f0",
+    "bakes/shared/native/direct_sync_test.rs": "958d5362df729ca0947e4e19770d0359cdd186dcb6af4d1abe4f55a77c357fc0",
+    "bakes/gloas/native/ptc_deadline_test.rs": "7c6910e34aeddd17803bb12a3153251b10b7e6862de3625c2deb8a1997c99800",
+    "bakes/gloas/native/ptc_duties_deadline_test.rs": "17d5912abe3ab5eeaca4da48e2f4a0d3a2382e4dc4baf8cc43aafc6926f7ec33",
+    "bakes/gloas/native/ptc_duties_deadline_mock.rs": "8b7014c02b407b19d9cf6b3a3ace1ba70f0cee152e1748afc09daa841f623d9b"
+  },
+  "images": {
+    "cl": {
+      "ref": "chronix-lighthouse:bake-65e363c7f1f95f4a91b2d5e0",
+      "id": "sha256:a6df828028b708188248f728b7fd9931510f55e6497738cb7dfb5ab60deda50b",
+      "platform": "linux/arm64"
+    },
+    "genesis": {
+      "ref": "ethpandaops/ethereum-genesis-generator@sha256:d3bb2d426b1b579207ade0f1cbc533eea8fd345c23c7708dc5eed072a1816651",
+      "id": "sha256:95d66723fab247e476861b7168e8b20150e85daeee734f2417a79c2db8e2b1a3",
+      "digest": "ethpandaops/ethereum-genesis-generator@sha256:d3bb2d426b1b579207ade0f1cbc533eea8fd345c23c7708dc5eed072a1816651",
+      "platform": "linux/arm64"
+    },
+    "baseline": {
+      "ref": "ethpandaops/lighthouse@sha256:9349d47622bac50e02dc532bae965cfaf4f38c56c50c5f6e0916a812dac35633",
+      "id": "sha256:527209385181a5e52f30495e4d305343cecb48b95507099c40a68f92bce1c72a",
+      "digest": "ethpandaops/lighthouse@sha256:9349d47622bac50e02dc532bae965cfaf4f38c56c50c5f6e0916a812dac35633",
+      "platform": "linux/arm64"
+    }
+  },
+  "builders": {
+    "runtime": {
+      "ref": "debian@sha256:3783cc01769c7b2b1b83a5c5ad96c815348e28ed7da68e2e3687004faa906251",
+      "id": "sha256:813cd0370d827a30abbef1cf99f88217f87fda9612dd5241c9015ba182d32428",
+      "digest": "debian@sha256:3783cc01769c7b2b1b83a5c5ad96c815348e28ed7da68e2e3687004faa906251",
+      "platform": "linux/arm64"
+    },
+    "rust": {
+      "ref": "rust@sha256:e187887ec511b3d93e45c0231d2f0fd59f1347526c58aa86343aa83c74f3e1a9",
+      "id": "sha256:30807b3da9689e0f0ed83f199190c76b53147951d6d96a87a2b6f3d709ce21ec",
+      "digest": "rust@sha256:e187887ec511b3d93e45c0231d2f0fd59f1347526c58aa86343aa83c74f3e1a9",
+      "platform": "linux/arm64"
+    }
+  },
+  "lighthouse": {
+    "upstream": {
+      "version": "8.4.0-rc.2",
+      "commit": "bd6543400a2b0755decc803b0cd78f0c6a8588c2",
+      "repository": "https://github.com/sigp/lighthouse.git"
+    },
+    "baker": {
+      "version": 3,
+      "hash": "0406c68f28674a9b7b61b27559ad27af396284fcef42eba8a0cef072872e1ddc"
+    },
+    "platform": "linux/arm64",
+    "key": "65e363c7f1f95f4a91b2d5e08db68fe1adc7345b0bdd36e20de97264b5bfc6ac"
+  }
+}

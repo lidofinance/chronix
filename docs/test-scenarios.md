@@ -61,6 +61,7 @@ Only network config values change; the preset stays mainnet with 32 slots of 12 
 | `EJECTION_BALANCE`, churn limits                                | `spec`                                                  | ✅                                         |
 | Blob limits                                                     | `blobSchedule: [{ epoch, max, target }]` for EL and CL  | ✅                                         |
 | Gloas fork epoch (fork during a scenario)                       | `gloasForkEpoch`; Fulu before the fork                  | ✅ PTC votes start at the first Gloas slot |
+| A balance change at the fork boundary                           | a top-up that becomes final in the last Fulu epoch      | ✅ scenario `fork-topup`                   |
 
 ## Validators
 

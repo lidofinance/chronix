@@ -1,0 +1,181 @@
+{
+  "event": "fork-topup-passed",
+  "passed": true,
+  "elapsedMs": 28115.436375,
+  "forkEpoch": 4,
+  "toppedUp": {
+    "index": 63,
+    "slot": 34,
+    "effectiveBalance": {
+      "before": "32000000000",
+      "after": "64000000000"
+    }
+  },
+  "finalized": {
+    "epoch": "5",
+    "root": "0x188e48ea60414ff635929fca8f6fcd7413ccf7051b2cc4770e8dd46b4c82a517"
+  },
+  "status": {
+    "id": "fork-topup-958cb10b",
+    "profile": "gloas",
+    "bake": "lh-bd65434-ptc",
+    "bakeKey": "70f963bfcb35091c7fdc9d7ed76d8cf3307466004702d7f1a65bf4efc17ccc85",
+    "sessionId": "a4ec8caa-5a50-4e12-9767-199fa6f21d29",
+    "now": 2000002699.5,
+    "slot": 224,
+    "automine": false,
+    "intervalMining": 0,
+    "el": {
+      "hash": "0x87dfd8f1cca4574096a038da700c83073f37627e30a0bfd5ce3c27e133be753d",
+      "parentHash": "0x6948f0a1421d775666dd69c2aeea4b5a3bb6acddccb9d5eb4dbf1089dd257425",
+      "sha3Uncles": "0x1dcc4de8dec75d7aab85b567b6ccd41ad312451b948a7413f0a142fd40d49347",
+      "miner": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+      "stateRoot": "0x9d2fa06426038b1de8eec7374183bb1a6a1258f365b27e2ede5a91863ebbe879",
+      "transactionsRoot": "0x56e81f171bcc55a6ff8345e692c0f86e5b48e01b996cadc001622fb5e363b421",
+      "receiptsRoot": "0x56e81f171bcc55a6ff8345e692c0f86e5b48e01b996cadc001622fb5e363b421",
+      "logsBloom": "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "difficulty": "0x0",
+      "number": "0xe0",
+      "gasLimit": "0x993e615",
+      "gasUsed": "0x0",
+      "timestamp": "0x77359e80",
+      "extraData": "0x726574682f76322e372e302f6c696e7578",
+      "mixHash": "0x9b5b33054ca9627205dc5b8fed8368f3f960ad9b11aa18f58e26e705cc150cbe",
+      "nonce": "0x0000000000000000",
+      "baseFeePerGas": "0x7",
+      "withdrawalsRoot": "0x8509872296350422f127a08cc7730d1ed6d2bab81fd8fc28950f5693952c82e3",
+      "blobGasUsed": "0x0",
+      "excessBlobGas": "0x0",
+      "parentBeaconBlockRoot": "0x6b69d60e50ce041c9dc170e4044a5f51ac399c34c7a5235d4b27d3815d3cf5ed",
+      "requestsHash": "0xe3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "blockAccessListHash": "0x5d21e7f4d8dee27e6266ee9c66b2e69f550290360519f5b695f1196ab84eb885",
+      "slotNumber": "0xe0",
+      "size": "0x47b",
+      "uncles": [],
+      "transactions": [],
+      "withdrawals": [
+        {
+          "index": "0xdc1",
+          "validatorIndex": "0x8",
+          "address": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+          "amount": "0x125e48"
+        },
+        {
+          "index": "0xdc2",
+          "validatorIndex": "0x9",
+          "address": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+          "amount": "0x125e48"
+        },
+        {
+          "index": "0xdc3",
+          "validatorIndex": "0xa",
+          "address": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+          "amount": "0x125e48"
+        },
+        {
+          "index": "0xdc4",
+          "validatorIndex": "0xb",
+          "address": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+          "amount": "0x125e48"
+        },
+        {
+          "index": "0xdc5",
+          "validatorIndex": "0xc",
+          "address": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+          "amount": "0x125e48"
+        },
+        {
+          "index": "0xdc6",
+          "validatorIndex": "0xd",
+          "address": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+          "amount": "0x125e48"
+        },
+        {
+          "index": "0xdc7",
+          "validatorIndex": "0xe",
+          "address": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+          "amount": "0x125e48"
+        },
+        {
+          "index": "0xdc8",
+          "validatorIndex": "0xf",
+          "address": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+          "amount": "0x125e48"
+        },
+        {
+          "index": "0xdc9",
+          "validatorIndex": "0x10",
+          "address": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+          "amount": "0x125e48"
+        },
+        {
+          "index": "0xdca",
+          "validatorIndex": "0x11",
+          "address": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+          "amount": "0x125e48"
+        },
+        {
+          "index": "0xdcb",
+          "validatorIndex": "0x12",
+          "address": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+          "amount": "0x125e48"
+        },
+        {
+          "index": "0xdcc",
+          "validatorIndex": "0x13",
+          "address": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+          "amount": "0x125e48"
+        },
+        {
+          "index": "0xdcd",
+          "validatorIndex": "0x14",
+          "address": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+          "amount": "0x125e48"
+        },
+        {
+          "index": "0xdce",
+          "validatorIndex": "0x15",
+          "address": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+          "amount": "0x125e48"
+        },
+        {
+          "index": "0xdcf",
+          "validatorIndex": "0x16",
+          "address": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+          "amount": "0x125e48"
+        },
+        {
+          "index": "0xdd0",
+          "validatorIndex": "0x17",
+          "address": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+          "amount": "0x1258c8"
+        }
+      ]
+    },
+    "finality": {
+      "execution_optimistic": false,
+      "finalized": false,
+      "data": {
+        "previous_justified": {
+          "epoch": "5",
+          "root": "0x188e48ea60414ff635929fca8f6fcd7413ccf7051b2cc4770e8dd46b4c82a517"
+        },
+        "current_justified": {
+          "epoch": "6",
+          "root": "0xab0e7534894aa1d3cb76d072277ff1b690ab9bce8dde5401a3a41d5af680239c"
+        },
+        "finalized": {
+          "epoch": "5",
+          "root": "0x188e48ea60414ff635929fca8f6fcd7413ccf7051b2cc4770e8dd46b4c82a517"
+        }
+      }
+    }
+  },
+  "profile": "gloas",
+  "bake": "lh-bd65434-ptc",
+  "bakeKey": "70f963bfcb35091c7fdc9d7ed76d8cf3307466004702d7f1a65bf4efc17ccc85",
+  "el": "reth-main-f4676ea",
+  "elImage": "sha256:c0829596463ba0511b5a16e1de232efb3844349d5718fc2655b366db67cf2a3d",
+  "runId": "7c2b855f-bce1-469a-b8d8-03d83a1807de",
+  "recordedAt": "2026-12-17T08:18:09.782Z"
+}

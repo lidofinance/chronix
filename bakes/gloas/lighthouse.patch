@@ -229,6 +229,46 @@ index cb91cc7..e21983a 100644
  mod beacon_fork_choice_store;
  pub mod beacon_proposer_cache;
  mod beacon_snapshot;
+diff --git a/beacon_node/beacon_chain/src/payload_attestation_verification/gossip_verified_payload_attestation.rs b/beacon_node/beacon_chain/src/payload_attestation_verification/gossip_verified_payload_attestation.rs
+index 9a30a21..bde386b 100644
+--- a/beacon_node/beacon_chain/src/payload_attestation_verification/gossip_verified_payload_attestation.rs
++++ b/beacon_node/beacon_chain/src/payload_attestation_verification/gossip_verified_payload_attestation.rs
+@@ -98,16 +98,25 @@ impl<T: BeaconChainTypes> VerifiedPayloadAttestationMessage<T> {
+         }
+ 
+         let message_epoch = slot.epoch(T::EthSpec::slots_per_epoch());
+-        let ptc = with_cached_shuffling(
+-            ctx.canonical_head,
+-            ctx.shuffling_cache,
+-            ctx.store,
+-            ctx.builder_onboarding_cache,
+-            ctx.spec,
+-            beacon_block_root,
+-            message_epoch,
+-            |cached_shuffling, _| cached_shuffling.ptc_for_slot(slot),
+-        )?;
++        let cached_head = ctx.canonical_head.cached_head();
++        let head_ptc = if cached_head.head_block_root() == beacon_block_root {
++            cached_head.snapshot.beacon_state.get_ptc(slot, ctx.spec).ok()
++        } else {
++            None
++        };
++        let ptc = match head_ptc {
++            Some(ptc) => ptc,
++            None => with_cached_shuffling(
++                ctx.canonical_head,
++                ctx.shuffling_cache,
++                ctx.store,
++                ctx.builder_onboarding_cache,
++                ctx.spec,
++                beacon_block_root,
++                message_epoch,
++                |cached_shuffling, _| cached_shuffling.ptc_for_slot(slot),
++            )?,
++        };
+ 
+         // [REJECT] `validator_index` is within `get_ptc(state, data.slot)`.
+         if !ptc.0.contains(&(validator_index as usize)) {
 diff --git a/beacon_node/beacon_chain/src/proposer_prep_service.rs b/beacon_node/beacon_chain/src/proposer_prep_service.rs
 index 57acf5b..48ae6d1 100644
 --- a/beacon_node/beacon_chain/src/proposer_prep_service.rs
