@@ -1,8 +1,8 @@
 {
   "schema": 1,
-  "version": "v1.1.2",
-  "sourceCommit": "c3a2d7dc085632cf7df0872431071b1f6b953ba1",
+  "version": "v1.2.0",
+  "sourceCommit": "b21ceb6bdc440fb948cd0b2f1c4a89527f345e43",
   "clients": {
-    "gloas": "0977d498086f9b5fe6aeccded284f5998c8a1151e66681b50b23956831bd6b4a"
+    "gloas": "873cbd9b13b06413c64ecbe50c0404e98abef13bfbfe4db481a743ff3a2c3824"
   }
 }
