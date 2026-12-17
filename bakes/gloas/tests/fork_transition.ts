@@ -168,6 +168,21 @@ while ((await net.lifecycle()).slot! < forkSlot - 2) {
 await intervalUntil(target);
 // A slot already in flight when interval mining stops may end one slot past the target.
 const lastSlot = (await net.lifecycle()).slot!;
+// The beacon node answers payload timeliness duties of the current and the next epoch.
+const ptcOnline = new Set<number>();
+for (const epoch of [FORK_EPOCH, FORK_EPOCH + 1]) {
+  const duties = await json<{ data: { slot: string; validator_index: string }[] }>(
+    `${net.url}/eth/v1/validator/duties/ptc/${epoch}`,
+    {
+      method: "POST",
+      headers: { "content-type": "application/json" },
+      body: JSON.stringify(Array.from({ length: 64 }, (_, index) => String(index))),
+    },
+  );
+  for (const duty of duties.data) {
+    if (!offline.includes(Number(duty.validator_index))) ptcOnline.add(Number(duty.slot));
+  }
+}
 let produced = 0;
 for (let slot = 1; slot <= lastSlot; slot++) {
   const found = await block(slot).catch((error) => {
@@ -256,20 +271,27 @@ async function assertGasLimits(devnet: Devnet): Promise<number> {
 }
 await finalizeAfterFork(net);
 const headGasLimit = await assertGasLimits(net);
-// The pinned VC cannot learn fork-epoch PTC duties from a pre-Gloas head state; from the next
-// epoch on the payload timeliness committee votes for present payloads.
-const nextEpoch = (FORK_EPOCH + 1) * 32;
-const nextBlocks = await Promise.all(
-  Array.from({ length: 32 }, (_, index) => optional(nextEpoch + 1 + index)),
+// The payload timeliness committee votes from the first Gloas slot: in the fork epoch and the next
+// one, every block that follows a block carries a vote for that block's present payload, unless
+// the whole committee of that slot is offline.
+const gloasBlocks = await Promise.all(
+  Array.from({ length: 65 }, (_, index) => optional(forkSlot + index)),
 );
-assert(
-  nextBlocks.some((item) =>
-    item?.data.message.body.payload_attestations?.some((vote) =>
-      Number(vote.data.slot) >= nextEpoch && vote.data.payload_present
-    )
-  ),
-  "no PTC vote for a present payload after the fork epoch",
-);
+let votedInForkEpoch = 0;
+for (let index = 1; index < gloasBlocks.length; index++) {
+  const child = gloasBlocks[index];
+  if (!gloasBlocks[index - 1] || !child) continue;
+  const slot = forkSlot + index - 1;
+  assert.equal(
+    child.data.message.body.payload_attestations?.some((vote) =>
+      Number(vote.data.slot) === slot && vote.data.payload_present
+    ) ?? false,
+    ptcOnline.has(slot),
+    `PTC vote for the present payload of slot ${slot}`,
+  );
+  if (ptcOnline.has(slot) && slot < forkSlot + 32) votedInForkEpoch++;
+}
+assert(votedInForkEpoch >= 16, "too few consecutive blocks in the fork epoch to check PTC votes");
 const liveness = await json<{ data: { index: string; is_live: boolean }[] }>(
   `${net.url}/eth/v1/validator/liveness/${Math.floor((await net.lifecycle()).slot! / 32) - 1}`,
   {

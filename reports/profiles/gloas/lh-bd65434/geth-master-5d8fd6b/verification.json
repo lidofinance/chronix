@@ -4,9 +4,9 @@
   "el": "geth-master-5d8fd6b",
   "elImage": "sha256:50acd60c272047362ff5369de1eae09dc0094ba714eeff0f88e8ab64d53903e5",
   "bakeKey": "632a4f161906612477f97d96823a9b9d8c7a59cd3811c7e53c383e5f586f0d9d",
-  "runId": "37430bb2-5d3c-4d18-af72-e8924d4e35e6",
-  "suiteHash": "d8992b084137b21f6a194b62924776a5bfb7c2d58eeed207c19cc1ea06db5f5f",
-  "startedAt": "2026-12-16T12:56:11.096Z",
+  "runId": "1638c587-8c3d-4581-bbc7-ed9a79474d2e",
+  "suiteHash": "42b75b39657bb42e2089df371d56e57af6d0e919f11f24e732a1b7d00acf8d59",
+  "startedAt": "2026-12-16T15:50:43.228Z",
   "scenarios": [
     "baseline",
     "lifecycle",
@@ -34,8 +34,8 @@
     "large-network",
     "fork-transition"
   ],
-  "finishedAt": "2026-12-16T13:42:11.533Z",
-  "elapsedMs": 2760412.26325,
+  "finishedAt": "2026-12-16T16:33:08.519Z",
+  "elapsedMs": 2545234.321875,
   "passed": false,
   "status": "failed",
   "error": "Error: Test process exited 1"

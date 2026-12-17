@@ -1,7 +1,7 @@
 {
   "event": "genesis-passed",
   "passed": true,
-  "elapsedMs": 60145.264959,
+  "elapsedMs": 59279.657709,
   "finalized": {
     "epoch": "2",
     "root": "0xab014d137b00def73f2097ca8c7236ddb32b855ff649d463c18a4bbd4898bbb4"
@@ -24,11 +24,11 @@
   },
   "traceSteps": 7,
   "status": {
-    "id": "genesis-3083af3d",
+    "id": "genesis-0ebd29a1",
     "profile": "gloas",
     "bake": "lh-bd65434",
     "bakeKey": "632a4f161906612477f97d96823a9b9d8c7a59cd3811c7e53c383e5f586f0d9d",
-    "sessionId": "8b1505f4-4bce-4eaf-806b-64ab2ee00e79",
+    "sessionId": "f5ee8d34-64bd-42e4-8a5f-a9eef4062458",
     "now": 2000001571.5,
     "slot": 130,
     "automine": false,
@@ -186,6 +186,6 @@
   "bakeKey": "632a4f161906612477f97d96823a9b9d8c7a59cd3811c7e53c383e5f586f0d9d",
   "el": "reth-main-f4676ea",
   "elImage": "sha256:c0829596463ba0511b5a16e1de232efb3844349d5718fc2655b366db67cf2a3d",
-  "runId": "398b5803-7425-412b-bc8b-b1320f377455",
-  "recordedAt": "2026-12-16T12:35:49.035Z"
+  "runId": "33e884cc-25d1-44d8-810e-d98526950649",
+  "recordedAt": "2026-12-16T15:31:48.657Z"
 }

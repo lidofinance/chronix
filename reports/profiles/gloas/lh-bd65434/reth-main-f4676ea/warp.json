@@ -14,12 +14,12 @@
     "validators": 64,
     "otherContainers": 0
   },
-  "elapsedMs": 227714.77591700002,
+  "elapsedMs": 223207.0375,
   "samples": [
     {
-      "advanceMs": 96544.342583,
+      "advanceMs": 95773.36345799999,
       "slots": 1000,
-      "readyMs": 96681.306708,
+      "readyMs": 95874.89349999999,
       "targetSlot": 1128,
       "receipt": {
         "type": "0x2",
@@ -46,9 +46,9 @@
       }
     },
     {
-      "advanceMs": 97654.04466700001,
+      "advanceMs": 94096.625458,
       "slots": 1000,
-      "readyMs": 97782.40820800001,
+      "readyMs": 94197.63266599999,
       "targetSlot": 2184,
       "receipt": {
         "type": "0x2",
@@ -463,11 +463,11 @@
   ],
   "signedValidators": 64,
   "status": {
-    "id": "warp-e1ff06f2",
+    "id": "warp-d4f3fbf9",
     "profile": "gloas",
     "bake": "lh-bd65434",
     "bakeKey": "632a4f161906612477f97d96823a9b9d8c7a59cd3811c7e53c383e5f586f0d9d",
-    "sessionId": "51e4bd75-9223-4cf3-a0eb-1d02224d9e6f",
+    "sessionId": "d69960c8-64e8-41bc-b141-dc3af06a3340",
     "now": 2000026891.5,
     "slot": 2240,
     "automine": false,
@@ -623,6 +623,6 @@
   "bakeKey": "632a4f161906612477f97d96823a9b9d8c7a59cd3811c7e53c383e5f586f0d9d",
   "el": "reth-main-f4676ea",
   "elImage": "sha256:c0829596463ba0511b5a16e1de232efb3844349d5718fc2655b366db67cf2a3d",
-  "runId": "398b5803-7425-412b-bc8b-b1320f377455",
-  "recordedAt": "2026-12-16T12:15:00.797Z"
+  "runId": "33e884cc-25d1-44d8-810e-d98526950649",
+  "recordedAt": "2026-12-16T15:11:44.374Z"
 }

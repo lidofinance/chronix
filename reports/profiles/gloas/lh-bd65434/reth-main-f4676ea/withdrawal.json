@@ -1,7 +1,7 @@
 {
   "event": "withdrawal-passed",
   "passed": true,
-  "elapsedMs": 47891.279583,
+  "elapsedMs": 45969.498625,
   "exiting": {
     "index": "0",
     "balance": "31719676731",
@@ -67,11 +67,11 @@
     }
   },
   "status": {
-    "id": "withdrawal-f096eaf7",
+    "id": "withdrawal-137612e2",
     "profile": "gloas",
     "bake": "lh-bd65434",
     "bakeKey": "632a4f161906612477f97d96823a9b9d8c7a59cd3811c7e53c383e5f586f0d9d",
-    "sessionId": "e945d7c9-7a6c-4bc6-bdda-00391e8f930f",
+    "sessionId": "2f5f16cf-d5b6-489e-a5d7-eb07b980242f",
     "now": 2000294923.5,
     "slot": 24576,
     "automine": false,
@@ -130,6 +130,6 @@
   "bakeKey": "632a4f161906612477f97d96823a9b9d8c7a59cd3811c7e53c383e5f586f0d9d",
   "el": "reth-main-f4676ea",
   "elImage": "sha256:c0829596463ba0511b5a16e1de232efb3844349d5718fc2655b366db67cf2a3d",
-  "runId": "398b5803-7425-412b-bc8b-b1320f377455",
-  "recordedAt": "2026-12-16T12:19:03.693Z"
+  "runId": "33e884cc-25d1-44d8-810e-d98526950649",
+  "recordedAt": "2026-12-16T15:15:42.602Z"
 }

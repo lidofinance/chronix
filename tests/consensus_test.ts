@@ -646,8 +646,8 @@ Deno.test("execution is read from the block body before Gloas and from envelopes
   }
 });
 
-Deno.test("the first Gloas epoch does not await payload attestations the VC cannot know", async () => {
-  for (const [slot, awaited] of [[32, false], [63, false], [64, true]] as const) {
+Deno.test("payload attestations are awaited from the first Gloas slot", async () => {
+  for (const [slot, awaited] of [[32, true], [63, true], [64, true]] as const) {
     await dutyFixture({ headSlot: slot, view: {} }, async (consensus, paths) => {
       consensus.schedule = new ForkSchedule(1, consensus.manifest.bake.recipe, {
         attestationMs: 4000,
@@ -1030,6 +1030,33 @@ Deno.test("a sync committee seat of an exited validator without a VC key is sile
       assert(view.syncSeats.includes(4));
     },
   );
+});
+
+Deno.test("the slot view has the payload timeliness committee from the first Gloas slot", async () => {
+  // Gloas starts at slot 64. Validators 6 and 7 have no VC key, so every slot has a view.
+  for (const [slot, members] of [[63, []], [64, [4, 6]], [95, [5, 7]]] as const) {
+    await laggingHeadFixture(
+      {
+        // The head block of the first Gloas slot is still the last Fulu block.
+        headSlot: slot - 1,
+        clockSlot: slot,
+        registry: keyless,
+        committee: (at) => [at % 6, 6 + at % 2],
+        seats: rotatingSeats,
+      },
+      async ({ control, manifest, paths }) => {
+        control.gloasForkSlot = 64;
+        const view = await control.view(manifest, slot);
+        assert(view);
+        assert.deepEqual(view.ptc, members, `slot ${slot}`);
+        assert.equal(
+          paths.some((path) => path.includes("/duties/ptc/")),
+          slot >= 64,
+          `PTC duty query at slot ${slot}`,
+        );
+      },
+    );
+  }
 });
 
 Deno.test("without a slot view, committees are read only from a head block at that slot", async () => {

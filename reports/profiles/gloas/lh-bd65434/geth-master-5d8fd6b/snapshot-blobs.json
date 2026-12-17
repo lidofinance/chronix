@@ -1,6 +1,6 @@
 {
   "passed": true,
-  "elapsedMs": 67211.724625,
+  "elapsedMs": 59468.64525,
   "savedSlot": 4,
   "transaction": "0x7a35f5b4f1c6551317fd8ca8356f4be6bc7633d584fd9f554fe4641dc764f191",
   "blockRoot": "0x516a74c1aae3b747526759a5e96fa26a061f48bc2745a6a2034922f5d775b975",
@@ -23,6 +23,6 @@
   "bakeKey": "632a4f161906612477f97d96823a9b9d8c7a59cd3811c7e53c383e5f586f0d9d",
   "el": "geth-master-5d8fd6b",
   "elImage": "sha256:50acd60c272047362ff5369de1eae09dc0094ba714eeff0f88e8ab64d53903e5",
-  "runId": "37430bb2-5d3c-4d18-af72-e8924d4e35e6",
-  "recordedAt": "2026-12-16T13:24:15.616Z"
+  "runId": "1638c587-8c3d-4581-bbc7-ed9a79474d2e",
+  "recordedAt": "2026-12-16T16:16:29.615Z"
 }

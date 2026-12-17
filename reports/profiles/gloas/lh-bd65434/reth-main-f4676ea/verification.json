@@ -4,9 +4,9 @@
   "el": "reth-main-f4676ea",
   "elImage": "sha256:c0829596463ba0511b5a16e1de232efb3844349d5718fc2655b366db67cf2a3d",
   "bakeKey": "632a4f161906612477f97d96823a9b9d8c7a59cd3811c7e53c383e5f586f0d9d",
-  "runId": "398b5803-7425-412b-bc8b-b1320f377455",
-  "suiteHash": "d8992b084137b21f6a194b62924776a5bfb7c2d58eeed207c19cc1ea06db5f5f",
-  "startedAt": "2026-12-16T12:08:13.533Z",
+  "runId": "33e884cc-25d1-44d8-810e-d98526950649",
+  "suiteHash": "42b75b39657bb42e2089df371d56e57af6d0e919f11f24e732a1b7d00acf8d59",
+  "startedAt": "2026-12-16T15:05:27.956Z",
   "scenarios": [
     "baseline",
     "lifecycle",
@@ -34,8 +34,8 @@
     "large-network",
     "fork-transition"
   ],
-  "finishedAt": "2026-12-16T12:55:16.487Z",
-  "elapsedMs": 2815397.823417,
+  "finishedAt": "2026-12-16T15:50:43.155Z",
+  "elapsedMs": 2715213.802625,
   "passed": true,
   "status": "passed"
 }

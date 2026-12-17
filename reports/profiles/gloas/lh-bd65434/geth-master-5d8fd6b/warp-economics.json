@@ -9,13 +9,13 @@
   "samples": [
     {
       "method": "advanceTime",
-      "elapsedMs": 8374.600833,
+      "elapsedMs": 9054.638665999999,
       "start": {
-        "id": "economics-57d76f47",
+        "id": "economics-cd4b5c27",
         "profile": "gloas",
         "bake": "lh-bd65434",
         "bakeKey": "632a4f161906612477f97d96823a9b9d8c7a59cd3811c7e53c383e5f586f0d9d",
-        "sessionId": "ec1541a4-ada2-416b-801c-17b735597d4c",
+        "sessionId": "384f4437-5e3f-4b9f-a63f-5a165af2f233",
         "now": 2000001547.5,
         "slot": 128,
         "automine": false,
@@ -167,11 +167,11 @@
         }
       },
       "end": {
-        "id": "economics-57d76f47",
+        "id": "economics-cd4b5c27",
         "profile": "gloas",
         "bake": "lh-bd65434",
         "bakeKey": "632a4f161906612477f97d96823a9b9d8c7a59cd3811c7e53c383e5f586f0d9d",
-        "sessionId": "ec1541a4-ada2-416b-801c-17b735597d4c",
+        "sessionId": "384f4437-5e3f-4b9f-a63f-5a165af2f233",
         "now": 2000002699.5,
         "slot": 224,
         "automine": false,
@@ -1818,8 +1818,8 @@
           "stateRoot": "0x7e6eed9c10e5834edc7647e567cc1e72b9cdd7849340d1d49d6fcb5fa6f9ca28"
         }
       ],
-      "nextTransactionMs": 131.59741700000086,
-      "warpAndNextTransactionMs": 8506.198250000001,
+      "nextTransactionMs": 111.51800000000003,
+      "warpAndNextTransactionMs": 9166.156665999999,
       "receipt": {
         "blockHash": "0xfbad55e0e292357c49b265b22b9b6179e16789a4bb11765e57ba23d4cb115090",
         "blockNumber": "0xe1",
@@ -1839,13 +1839,13 @@
     },
     {
       "method": "advanceTo",
-      "elapsedMs": 9910.426458999998,
+      "elapsedMs": 8537.129417,
       "start": {
-        "id": "economics-57d76f47",
+        "id": "economics-cd4b5c27",
         "profile": "gloas",
         "bake": "lh-bd65434",
         "bakeKey": "632a4f161906612477f97d96823a9b9d8c7a59cd3811c7e53c383e5f586f0d9d",
-        "sessionId": "ec1541a4-ada2-416b-801c-17b735597d4c",
+        "sessionId": "384f4437-5e3f-4b9f-a63f-5a165af2f233",
         "now": 2000002711.5,
         "slot": 225,
         "automine": false,
@@ -1999,11 +1999,11 @@
         }
       },
       "end": {
-        "id": "economics-57d76f47",
+        "id": "economics-cd4b5c27",
         "profile": "gloas",
         "bake": "lh-bd65434",
         "bakeKey": "632a4f161906612477f97d96823a9b9d8c7a59cd3811c7e53c383e5f586f0d9d",
-        "sessionId": "ec1541a4-ada2-416b-801c-17b735597d4c",
+        "sessionId": "384f4437-5e3f-4b9f-a63f-5a165af2f233",
         "now": 2000003863.5,
         "slot": 321,
         "automine": false,
@@ -3650,8 +3650,8 @@
           "stateRoot": "0x0634d762c53d6af3559ccf0ec534c103c3727d10a1dd786d8dd3003a440a5cdf"
         }
       ],
-      "nextTransactionMs": 99.97699999999895,
-      "warpAndNextTransactionMs": 10010.403458999997,
+      "nextTransactionMs": 99.32154199999786,
+      "warpAndNextTransactionMs": 8636.450958999998,
       "receipt": {
         "blockHash": "0xc62c6dc43cd8103bf130a68182a97898adb8a13ffd5b7d2c3b90fa22d4d03876",
         "blockNumber": "0x142",
@@ -3673,7 +3673,7 @@
   "failures": [],
   "failureSafety": {
     "removedIndex": "45",
-    "elapsedMs": 32138.668708999998,
+    "elapsedMs": 32188.008667000002,
     "stoppedSlot": 323
   },
   "profile": "gloas",
@@ -3681,6 +3681,6 @@
   "bakeKey": "632a4f161906612477f97d96823a9b9d8c7a59cd3811c7e53c383e5f586f0d9d",
   "el": "geth-master-5d8fd6b",
   "elImage": "sha256:50acd60c272047362ff5369de1eae09dc0094ba714eeff0f88e8ab64d53903e5",
-  "runId": "37430bb2-5d3c-4d18-af72-e8924d4e35e6",
-  "recordedAt": "2026-12-16T13:04:29.528Z"
+  "runId": "1638c587-8c3d-4581-bbc7-ed9a79474d2e",
+  "recordedAt": "2026-12-16T15:59:07.251Z"
 }

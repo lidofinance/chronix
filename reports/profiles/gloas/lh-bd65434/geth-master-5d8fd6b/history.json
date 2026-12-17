@@ -1,12 +1,12 @@
 {
   "event": "history-passed",
   "passed": true,
-  "elapsedMs": 222548.739459,
+  "elapsedMs": 198021.983708,
   "history": "archive",
   "depth": 800,
   "oldSlot": 8,
   "finalizedSlot": 736,
-  "snapshot": "44439d50-00d9-48bb-b77e-d7c180db8a40",
+  "snapshot": "b08acd17-b2d0-49e7-be5e-7c04ce7780c5",
   "jump": {
     "seconds": 259200,
     "fromSlot": 1608,
@@ -19,19 +19,19 @@
     ],
     "destinationProposer": 30,
     "destinationProduced": true,
-    "advanceMs": 27143.374291999993,
-    "readyMs": 27480.748500000016,
+    "advanceMs": 24205.323665999982,
+    "readyMs": 24496.305290999997,
     "receipt": {
       "blockHash": "0x97b7c5b5c2108fe84b4c3b321f7110fe41322fe3d9554cfe29d77e09bc39826a",
       "blockNumber": "0x64a"
     }
   },
   "status": {
-    "id": "history-3cfdd5ee",
+    "id": "history-93dcc6d3",
     "profile": "gloas",
     "bake": "lh-bd65434",
     "bakeKey": "632a4f161906612477f97d96823a9b9d8c7a59cd3811c7e53c383e5f586f0d9d",
-    "sessionId": "6cacb872-1a9a-4d9f-bfbe-98d2b0869efd",
+    "sessionId": "96091bf9-a827-4a3b-bb5a-f4258b955f72",
     "now": 2000278519.5,
     "slot": 23209,
     "automine": false,
@@ -92,6 +92,6 @@
   "bakeKey": "632a4f161906612477f97d96823a9b9d8c7a59cd3811c7e53c383e5f586f0d9d",
   "el": "geth-master-5d8fd6b",
   "elImage": "sha256:50acd60c272047362ff5369de1eae09dc0094ba714eeff0f88e8ab64d53903e5",
-  "runId": "37430bb2-5d3c-4d18-af72-e8924d4e35e6",
-  "recordedAt": "2026-12-16T13:29:07.604Z"
+  "runId": "1638c587-8c3d-4581-bbc7-ed9a79474d2e",
+  "recordedAt": "2026-12-16T16:20:49.723Z"
 }

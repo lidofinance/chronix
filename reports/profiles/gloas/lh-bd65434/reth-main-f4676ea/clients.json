@@ -1,14 +1,14 @@
 {
   "event": "clients-passed",
   "passed": true,
-  "elapsedMs": 27949.660207999998,
+  "elapsedMs": 26570.990417,
   "evidence": {
     "vc-graceful": {
-      "id": "clients-651500c2",
+      "id": "clients-f56cd532",
       "profile": "gloas",
       "bake": "lh-bd65434",
       "bakeKey": "632a4f161906612477f97d96823a9b9d8c7a59cd3811c7e53c383e5f586f0d9d",
-      "sessionId": "636c4b38-6970-4033-ad40-4675fdd9e893",
+      "sessionId": "27ff9f94-2e82-4a65-8673-93061e3e7d87",
       "now": 2000000515.5,
       "slot": 42,
       "automine": false,
@@ -160,11 +160,11 @@
       }
     },
     "bn-graceful": {
-      "id": "clients-651500c2",
+      "id": "clients-f56cd532",
       "profile": "gloas",
       "bake": "lh-bd65434",
       "bakeKey": "632a4f161906612477f97d96823a9b9d8c7a59cd3811c7e53c383e5f586f0d9d",
-      "sessionId": "636c4b38-6970-4033-ad40-4675fdd9e893",
+      "sessionId": "27ff9f94-2e82-4a65-8673-93061e3e7d87",
       "now": 2000000539.5,
       "slot": 44,
       "automine": false,
@@ -316,11 +316,11 @@
       }
     },
     "el-graceful": {
-      "id": "clients-651500c2",
+      "id": "clients-f56cd532",
       "profile": "gloas",
       "bake": "lh-bd65434",
       "bakeKey": "632a4f161906612477f97d96823a9b9d8c7a59cd3811c7e53c383e5f586f0d9d",
-      "sessionId": "636c4b38-6970-4033-ad40-4675fdd9e893",
+      "sessionId": "27ff9f94-2e82-4a65-8673-93061e3e7d87",
       "now": 2000000563.5,
       "slot": 46,
       "automine": false,
@@ -472,11 +472,11 @@
       }
     },
     "vc-killed": {
-      "id": "clients-651500c2",
+      "id": "clients-f56cd532",
       "profile": "gloas",
       "bake": "lh-bd65434",
       "bakeKey": "632a4f161906612477f97d96823a9b9d8c7a59cd3811c7e53c383e5f586f0d9d",
-      "sessionId": "636c4b38-6970-4033-ad40-4675fdd9e893",
+      "sessionId": "27ff9f94-2e82-4a65-8673-93061e3e7d87",
       "now": 2000000587.5,
       "slot": 48,
       "automine": false,
@@ -630,15 +630,15 @@
     "slotsToFinality": 80,
     "vc-lost": {
       "clientError": "Client vc exited on its own (exit 137); restore a snapshot, or down and up",
-      "abortMs": 21.03962500000125
+      "abortMs": 260.5006250000006
     }
   },
   "status": {
-    "id": "clients-651500c2",
+    "id": "clients-f56cd532",
     "profile": "gloas",
     "bake": "lh-bd65434",
     "bakeKey": "632a4f161906612477f97d96823a9b9d8c7a59cd3811c7e53c383e5f586f0d9d",
-    "sessionId": "636c4b38-6970-4033-ad40-4675fdd9e893",
+    "sessionId": "27ff9f94-2e82-4a65-8673-93061e3e7d87",
     "now": 2000001547.5,
     "slot": 128,
     "automine": false,
@@ -794,6 +794,6 @@
   "bakeKey": "632a4f161906612477f97d96823a9b9d8c7a59cd3811c7e53c383e5f586f0d9d",
   "el": "reth-main-f4676ea",
   "elImage": "sha256:c0829596463ba0511b5a16e1de232efb3844349d5718fc2655b366db67cf2a3d",
-  "runId": "398b5803-7425-412b-bc8b-b1320f377455",
-  "recordedAt": "2026-12-16T12:39:58.364Z"
+  "runId": "33e884cc-25d1-44d8-810e-d98526950649",
+  "recordedAt": "2026-12-16T15:35:54.947Z"
 }

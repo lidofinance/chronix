@@ -3,10 +3,10 @@
   "savedSlot": 3,
   "restores": [
     {
-      "elapsedMs": 26680.859709
+      "elapsedMs": 23512.714333000004
     },
     {
-      "elapsedMs": 26564.932917
+      "elapsedMs": 24207.672584000007
     }
   ],
   "savedSszBytes": 3144225,
@@ -22,12 +22,12 @@
     "to": 8320
   },
   "finalizedEpoch": "260",
-  "elapsedMs": 103551.46379200001,
+  "elapsedMs": 94157.96216699999,
   "profile": "gloas",
   "bake": "lh-bd65434",
   "bakeKey": "632a4f161906612477f97d96823a9b9d8c7a59cd3811c7e53c383e5f586f0d9d",
   "el": "reth-main-f4676ea",
   "elImage": "sha256:c0829596463ba0511b5a16e1de232efb3844349d5718fc2655b366db67cf2a3d",
-  "runId": "398b5803-7425-412b-bc8b-b1320f377455",
-  "recordedAt": "2026-12-16T12:26:13.906Z"
+  "runId": "33e884cc-25d1-44d8-810e-d98526950649",
+  "recordedAt": "2026-12-16T15:22:32.707Z"
 }

@@ -1,8 +1,8 @@
 {
   "event": "sequential-deploy-passed",
-  "recordedAt": "2026-12-16T13:06:39.360Z",
-  "elapsedMs": 12896.116542,
-  "readyMs": 10095.820375,
+  "recordedAt": "2026-12-16T16:01:07.698Z",
+  "elapsedMs": 9224.0515,
+  "readyMs": 6897.164417,
   "environment": {
     "host": "aarch64-apple-darwin",
     "engine": "29.10.1",
@@ -20,18 +20,18 @@
     {
       "mode": "raw-rpc",
       "count": 10,
-      "elapsedMs": 1569.94175
+      "elapsedMs": 1148.7308329999996
     },
     {
       "mode": "ethers-factory",
       "count": 10,
-      "elapsedMs": 1128.9794170000005
+      "elapsedMs": 1119.9081669999996
     }
   ],
-  "medianReceiptMs": 111.88100049999957,
-  "p95ReceiptMs": 220.19995899999958,
-  "maxReceiptMs": 391.9065410000003,
-  "maxReceiptGapMs": 398.45766600000024,
+  "medianReceiptMs": 101.62481200000002,
+  "p95ReceiptMs": 162.57412499999919,
+  "maxReceiptMs": 168.17174999999952,
+  "maxReceiptGapMs": 174.4749579999998,
   "protocolSeconds": 240,
   "manualAdvanceCalls": 0,
   "deployments": [
@@ -44,7 +44,7 @@
       "hash": "0x86af65a0e143f1f3d1b3e8d0cf34c44b74b14a5018de2144b97af14a6c21c894",
       "block": 1,
       "timestamp": 2000000012,
-      "sendToReceiptMs": 220.19995899999958
+      "sendToReceiptMs": 102.79945800000041
     },
     {
       "mode": "raw-rpc",
@@ -55,8 +55,8 @@
       "hash": "0xef5c42d468027e094ba51d3a5e56f7fec51bd168a7218c15a64ae8501e418148",
       "block": 2,
       "timestamp": 2000000024,
-      "sendToReceiptMs": 391.9065410000003,
-      "receiptGapMs": 398.45766600000024
+      "sendToReceiptMs": 168.17174999999952,
+      "receiptGapMs": 174.4749579999998
     },
     {
       "mode": "raw-rpc",
@@ -67,8 +67,8 @@
       "hash": "0x53db0ffcb57a592ebdbccfb3c3f43d48dfcfcf491b13971c9d4121804b16b2fd",
       "block": 3,
       "timestamp": 2000000036,
-      "sendToReceiptMs": 98.3211250000004,
-      "receiptGapMs": 101.45233400000143
+      "sendToReceiptMs": 98.16620800000055,
+      "receiptGapMs": 102.29491700000017
     },
     {
       "mode": "raw-rpc",
@@ -79,8 +79,8 @@
       "hash": "0x2e0185e730d3541ce6c216dc6b693c321d182c087f9707e67dd8f0a88ee93d9f",
       "block": 4,
       "timestamp": 2000000048,
-      "sendToReceiptMs": 97.55504099999962,
-      "receiptGapMs": 101.79629099999875
+      "sendToReceiptMs": 150.5950410000005,
+      "receiptGapMs": 158.0545830000001
     },
     {
       "mode": "raw-rpc",
@@ -91,8 +91,8 @@
       "hash": "0x27af10cbca804d45ed6a6b1f154b881b0c211ae0c5b5e002e4f633b33cfba1ec",
       "block": 5,
       "timestamp": 2000000060,
-      "sendToReceiptMs": 152.96479200000067,
-      "receiptGapMs": 157.92883400000028
+      "sendToReceiptMs": 57.72095799999988,
+      "receiptGapMs": 62.2348750000001
     },
     {
       "mode": "raw-rpc",
@@ -103,8 +103,8 @@
       "hash": "0xb89383c7df77cea16fba4f9f1f24c3ba4b1d8e5dd9537a146395dfd58ca5d068",
       "block": 6,
       "timestamp": 2000000072,
-      "sendToReceiptMs": 114.15170899999976,
-      "receiptGapMs": 117.3744999999999
+      "sendToReceiptMs": 93.68683299999975,
+      "receiptGapMs": 98.67362499999945
     },
     {
       "mode": "raw-rpc",
@@ -115,8 +115,8 @@
       "hash": "0x5f987e8dc6df684f1fef337914b369c1a787cd38deeb3026d60c47edcb2b4904",
       "block": 7,
       "timestamp": 2000000084,
-      "sendToReceiptMs": 93.29179099999965,
-      "receiptGapMs": 109.42179100000067
+      "sendToReceiptMs": 146.30383299999994,
+      "receiptGapMs": 149.21129199999996
     },
     {
       "mode": "raw-rpc",
@@ -127,8 +127,8 @@
       "hash": "0x841eb9d4f64e8c13d0b8ee946d705d04c7593b64925ef37b5dc9b05d47262bd7",
       "block": 8,
       "timestamp": 2000000096,
-      "sendToReceiptMs": 146.7621250000011,
-      "receiptGapMs": 155.5149590000001
+      "sendToReceiptMs": 100.45016599999963,
+      "receiptGapMs": 104.03558299999986
     },
     {
       "mode": "raw-rpc",
@@ -139,8 +139,8 @@
       "hash": "0x4f67a04a5cc12f2e93738a822603754b4363d7b5c504107fa8f50b3ad2439983",
       "block": 9,
       "timestamp": 2000000108,
-      "sendToReceiptMs": 96.28716700000041,
-      "receiptGapMs": 105.42058299999917
+      "sendToReceiptMs": 90.8971249999995,
+      "receiptGapMs": 94.65804200000002
     },
     {
       "mode": "raw-rpc",
@@ -151,8 +151,8 @@
       "hash": "0x630a0e8acd096b033131e493e8e1fb2fc20628779764832c0c8002ad2424a35f",
       "block": 10,
       "timestamp": 2000000120,
-      "sendToReceiptMs": 92.76391700000022,
-      "receiptGapMs": 96.9007500000007
+      "sendToReceiptMs": 95.9832920000008,
+      "receiptGapMs": 99.03441700000076
     },
     {
       "mode": "ethers-factory",
@@ -163,8 +163,8 @@
       "hash": "0x517ec40417e7cd8e233b25fa2581254a674291c5d55a6a429859117fa545345e",
       "block": 11,
       "timestamp": 2000000132,
-      "sendToReceiptMs": 129.85029199999917,
-      "receiptGapMs": 134.54641699999956
+      "sendToReceiptMs": 90.84879199999887,
+      "receiptGapMs": 94.02845799999886
     },
     {
       "mode": "ethers-factory",
@@ -175,8 +175,8 @@
       "hash": "0x41fed15c96ec95b211517f26278c89e5d072fee35ae74b565181e8c0d660f739",
       "block": 12,
       "timestamp": 2000000144,
-      "sendToReceiptMs": 122.24862500000017,
-      "receiptGapMs": 127.07566600000064
+      "sendToReceiptMs": 121.07579199999964,
+      "receiptGapMs": 124.49162500000057
     },
     {
       "mode": "ethers-factory",
@@ -187,8 +187,8 @@
       "hash": "0x2e5519cc2c5e98187bdf1f5a13b00d51f6b2e5069576a24497b08525d308ac9b",
       "block": 13,
       "timestamp": 2000000156,
-      "sendToReceiptMs": 110.63241700000071,
-      "receiptGapMs": 114.57454200000029
+      "sendToReceiptMs": 108.69987500000025,
+      "receiptGapMs": 112.09599999999955
     },
     {
       "mode": "ethers-factory",
@@ -199,8 +199,8 @@
       "hash": "0x7c019419c3b1452d9e0cf425eb0c1957cb5060d3c45018171ee98060ded25b20",
       "block": 14,
       "timestamp": 2000000168,
-      "sendToReceiptMs": 86.59391599999981,
-      "receiptGapMs": 89.62470799999937
+      "sendToReceiptMs": 87.9130839999998,
+      "receiptGapMs": 90.86241700000028
     },
     {
       "mode": "ethers-factory",
@@ -211,8 +211,8 @@
       "hash": "0x0621689bc42850a330fdc2de8786ab07409ab393c48d929b5505d01cbfce98b8",
       "block": 15,
       "timestamp": 2000000180,
-      "sendToReceiptMs": 108.65949999999975,
-      "receiptGapMs": 116.273459
+      "sendToReceiptMs": 107.78983300000073,
+      "receiptGapMs": 110.49179100000038
     },
     {
       "mode": "ethers-factory",
@@ -223,8 +223,8 @@
       "hash": "0xae14e44bd41db261543ead6f2055c5726c0fc714482b55b466af748c23e21810",
       "block": 16,
       "timestamp": 2000000192,
-      "sendToReceiptMs": 94.36179100000118,
-      "receiptGapMs": 97.15741600000001
+      "sendToReceiptMs": 85.56787500000064,
+      "receiptGapMs": 88.69579200000044
     },
     {
       "mode": "ethers-factory",
@@ -235,8 +235,8 @@
       "hash": "0x1dd311752da213b1f61ca031c964c718203e9c8dbfa3dbad1e5a3239c467043d",
       "block": 17,
       "timestamp": 2000000204,
-      "sendToReceiptMs": 113.12958399999843,
-      "receiptGapMs": 122.3389589999988
+      "sendToReceiptMs": 111.39858300000014,
+      "receiptGapMs": 113.66483299999891
     },
     {
       "mode": "ethers-factory",
@@ -247,8 +247,8 @@
       "hash": "0x6752d7daf47b9c63a691260a6984de1010f6f31ebf85ddf56e688e63e6926b1b",
       "block": 18,
       "timestamp": 2000000216,
-      "sendToReceiptMs": 116.31058400000074,
-      "receiptGapMs": 120.52212500000132
+      "sendToReceiptMs": 162.57412499999919,
+      "receiptGapMs": 165.7973750000001
     },
     {
       "mode": "ethers-factory",
@@ -259,8 +259,8 @@
       "hash": "0xe96b4dc707ed361d1e5874e9e33dffd9e3877e4255497b0d517af3c544ed7826",
       "block": 19,
       "timestamp": 2000000228,
-      "sendToReceiptMs": 78.29470799999945,
-      "receiptGapMs": 82.66766599999937
+      "sendToReceiptMs": 112.31975000000057,
+      "receiptGapMs": 116.46125000000029
     },
     {
       "mode": "ethers-factory",
@@ -271,8 +271,8 @@
       "hash": "0xa8b76f6bfcfbaa03b70d1ba8a18c076ee6e6b0055c4cf0707b9093ea2559dd05",
       "block": 20,
       "timestamp": 2000000240,
-      "sendToReceiptMs": 122.31270799999947,
-      "receiptGapMs": 124.94074999999975
+      "sendToReceiptMs": 99.85245899999973,
+      "receiptGapMs": 102.72133399999984
     }
   ],
   "profile": "gloas",
@@ -280,5 +280,5 @@
   "bakeKey": "632a4f161906612477f97d96823a9b9d8c7a59cd3811c7e53c383e5f586f0d9d",
   "el": "geth-master-5d8fd6b",
   "elImage": "sha256:50acd60c272047362ff5369de1eae09dc0094ba714eeff0f88e8ab64d53903e5",
-  "runId": "37430bb2-5d3c-4d18-af72-e8924d4e35e6"
+  "runId": "1638c587-8c3d-4581-bbc7-ed9a79474d2e"
 }

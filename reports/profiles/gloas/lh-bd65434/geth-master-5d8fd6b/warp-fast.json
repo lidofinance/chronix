@@ -14,12 +14,12 @@
     "validators": 64,
     "otherContainers": 0
   },
-  "elapsedMs": 50433.17575,
+  "elapsedMs": 50238.212583,
   "samples": [
     {
-      "advanceMs": 8821.210458000001,
+      "advanceMs": 8195.344958000001,
       "slots": 8192,
-      "readyMs": 8949.119583,
+      "readyMs": 8307.920000000002,
       "targetSlot": 8320,
       "receipt": {
         "blockHash": "0x8dc4fa58dac57285502fb1b157aa8c9d68067fccf5dc03b470f33c78dcdd89a9",
@@ -46,9 +46,9 @@
       }
     },
     {
-      "advanceMs": 8482.257959000002,
+      "advanceMs": 8125.239167,
       "slots": 8192,
-      "readyMs": 8591.981209000005,
+      "readyMs": 8231.923000000003,
       "targetSlot": 16576,
       "receipt": {
         "blockHash": "0xbe200840173e274453198be3343b686d52d231d270f687c04bc722e85bc6a6fe",
@@ -463,11 +463,11 @@
   ],
   "signedValidators": 64,
   "status": {
-    "id": "warp-7b6e6796",
+    "id": "warp-898aca9d",
     "profile": "gloas",
     "bake": "lh-bd65434",
     "bakeKey": "632a4f161906612477f97d96823a9b9d8c7a59cd3811c7e53c383e5f586f0d9d",
-    "sessionId": "6ef1a05e-6159-4545-aa8c-0eb39b012f09",
+    "sessionId": "b59f71f3-c261-478d-841a-0e12a6e5a599",
     "now": 2000199691.5,
     "slot": 16640,
     "automine": false,
@@ -526,6 +526,6 @@
   "bakeKey": "632a4f161906612477f97d96823a9b9d8c7a59cd3811c7e53c383e5f586f0d9d",
   "el": "geth-master-5d8fd6b",
   "elImage": "sha256:50acd60c272047362ff5369de1eae09dc0094ba714eeff0f88e8ab64d53903e5",
-  "runId": "37430bb2-5d3c-4d18-af72-e8924d4e35e6",
-  "recordedAt": "2026-12-16T13:03:16.454Z"
+  "runId": "1638c587-8c3d-4581-bbc7-ed9a79474d2e",
+  "recordedAt": "2026-12-16T15:57:54.316Z"
 }

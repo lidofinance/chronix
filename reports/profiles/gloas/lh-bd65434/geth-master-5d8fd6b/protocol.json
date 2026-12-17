@@ -1,7 +1,7 @@
 {
   "event": "protocol-passed",
   "passed": true,
-  "elapsedMs": 60824.620791,
+  "elapsedMs": 60256.188292,
   "activated": {
     "index": "64",
     "balance": "32000000000",
@@ -48,11 +48,11 @@
     }
   },
   "status": {
-    "id": "protocol-01c6fe30",
+    "id": "protocol-39e0df76",
     "profile": "gloas",
     "bake": "lh-bd65434",
     "bakeKey": "632a4f161906612477f97d96823a9b9d8c7a59cd3811c7e53c383e5f586f0d9d",
-    "sessionId": "54fe8416-6b58-4a64-b79c-6fd2cf61305d",
+    "sessionId": "47037b02-ad75-494a-9f0e-d5cb6aa70df2",
     "now": 2000198539.5,
     "slot": 16544,
     "automine": false,
@@ -120,6 +120,6 @@
   "bakeKey": "632a4f161906612477f97d96823a9b9d8c7a59cd3811c7e53c383e5f586f0d9d",
   "el": "geth-master-5d8fd6b",
   "elImage": "sha256:50acd60c272047362ff5369de1eae09dc0094ba714eeff0f88e8ab64d53903e5",
-  "runId": "37430bb2-5d3c-4d18-af72-e8924d4e35e6",
-  "recordedAt": "2026-12-16T13:05:31.864Z"
+  "runId": "1638c587-8c3d-4581-bbc7-ed9a79474d2e",
+  "recordedAt": "2026-12-16T16:00:09.136Z"
 }

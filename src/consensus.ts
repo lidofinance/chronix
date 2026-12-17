@@ -302,10 +302,7 @@ export class Consensus implements TimeBackend {
       if (gloas) {
         // Without a block at this slot the VC has nothing to attest to and sets no mark.
         const present = this.proposed?.slot !== slot || this.proposed.present;
-        // In the fork epoch the VC may not know its PTC duties (see PtcReadiness).
-        const forkEpoch = this.schedule.gloasEpoch > 0 &&
-          Math.floor(slot / 32) === this.schedule.gloasEpoch;
-        if (present && !forkEpoch && (!view || view.ptc.some(required))) {
+        if (present && (!view || view.ptc.some(required))) {
           await this.mark(m.vcClock, ["payload_attestations"], slot);
         }
       }

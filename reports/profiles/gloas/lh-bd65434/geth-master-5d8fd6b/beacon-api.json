@@ -1,16 +1,16 @@
 {
   "event": "beacon-api-passed",
   "passed": true,
-  "elapsedMs": 20288.959833,
+  "elapsedMs": 16681.263167,
   "epoch": 3,
   "slot": 96,
   "expectedWithdrawals": 16,
   "status": {
-    "id": "beacon-api-e5220382",
+    "id": "beacon-api-52d1d3f9",
     "profile": "gloas",
     "bake": "lh-bd65434",
     "bakeKey": "632a4f161906612477f97d96823a9b9d8c7a59cd3811c7e53c383e5f586f0d9d",
-    "sessionId": "9e38628f-0d41-4e0b-bdac-403c3196fc35",
+    "sessionId": "8e54e1e2-a78c-482d-ab3a-2cf5402efac5",
     "now": 2000001163.5,
     "slot": 96,
     "automine": false,
@@ -166,6 +166,6 @@
   "bakeKey": "632a4f161906612477f97d96823a9b9d8c7a59cd3811c7e53c383e5f586f0d9d",
   "el": "geth-master-5d8fd6b",
   "elImage": "sha256:50acd60c272047362ff5369de1eae09dc0094ba714eeff0f88e8ab64d53903e5",
-  "runId": "37430bb2-5d3c-4d18-af72-e8924d4e35e6",
-  "recordedAt": "2026-12-16T13:29:29.200Z"
+  "runId": "1638c587-8c3d-4581-bbc7-ed9a79474d2e",
+  "recordedAt": "2026-12-16T16:21:12.891Z"
 }

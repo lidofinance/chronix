@@ -1,7 +1,7 @@
 {
   "event": "fork-transition-passed",
   "passed": true,
-  "elapsedMs": 336000.107834,
+  "elapsedMs": 334870.423667,
   "forkEpoch": 2,
   "gasLimit": {
     "genesis": 60000000,
@@ -17,11 +17,11 @@
     "heldSlot": 7
   },
   "fuluSnapshot": {
-    "id": "e1ef7f6d-fb75-4218-800d-81049dcc0072",
+    "id": "d2e01025-8cb4-4911-badb-a328ae47975a",
     "headSlot": 3
   },
   "imported": {
-    "id": "fork-import-990cb117",
+    "id": "fork-import-2a9fcba6",
     "headSlot": "3",
     "finalized": {
       "epoch": "3",
@@ -32,13 +32,13 @@
     "epoch": "3",
     "root": "0x347ae821df46e3815edddac53492bd8c232daecb10161ee8bdf725d5cdc2af15"
   },
-  "snapshot": "82e9ea66-7006-4666-ae6c-9d1a689adb32",
+  "snapshot": "53f669af-b95d-4716-a105-110f393e67df",
   "status": {
-    "id": "fork-54c2dd4b",
+    "id": "fork-7d448411",
     "profile": "gloas",
     "bake": "lh-bd65434",
     "bakeKey": "632a4f161906612477f97d96823a9b9d8c7a59cd3811c7e53c383e5f586f0d9d",
-    "sessionId": "61759c9b-2498-40ce-a8ea-b5b0571295e3",
+    "sessionId": "5b1b7ee2-5c50-4550-9fce-9e26e348878a",
     "now": 2000001931.5,
     "slot": 160,
     "automine": false,
@@ -194,6 +194,6 @@
   "bakeKey": "632a4f161906612477f97d96823a9b9d8c7a59cd3811c7e53c383e5f586f0d9d",
   "el": "reth-main-f4676ea",
   "elImage": "sha256:c0829596463ba0511b5a16e1de232efb3844349d5718fc2655b366db67cf2a3d",
-  "runId": "398b5803-7425-412b-bc8b-b1320f377455",
-  "recordedAt": "2026-12-16T12:55:15.474Z"
+  "runId": "33e884cc-25d1-44d8-810e-d98526950649",
+  "recordedAt": "2026-12-16T15:50:42.151Z"
 }

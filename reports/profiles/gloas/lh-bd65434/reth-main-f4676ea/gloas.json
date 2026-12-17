@@ -1,6 +1,6 @@
 {
   "event": "gloas-passed",
-  "elapsedMs": 8726.999625,
+  "elapsedMs": 8365.428583,
   "clocks": {
     "bn": {
       "nowMs": 2000000047500,
@@ -100,11 +100,11 @@
     }
   },
   "status": {
-    "id": "gloas-c2585e78",
+    "id": "gloas-82f04fdb",
     "profile": "gloas",
     "bake": "lh-bd65434",
     "bakeKey": "632a4f161906612477f97d96823a9b9d8c7a59cd3811c7e53c383e5f586f0d9d",
-    "sessionId": "3e6a6e0f-2233-406c-8c35-27978c37faca",
+    "sessionId": "54fb7c9b-87b7-4c94-bd4b-bb423866effa",
     "now": 2000000059.5,
     "slot": 4,
     "automine": false,
@@ -260,6 +260,6 @@
   "bakeKey": "632a4f161906612477f97d96823a9b9d8c7a59cd3811c7e53c383e5f586f0d9d",
   "el": "reth-main-f4676ea",
   "elImage": "sha256:c0829596463ba0511b5a16e1de232efb3844349d5718fc2655b366db67cf2a3d",
-  "runId": "398b5803-7425-412b-bc8b-b1320f377455",
-  "recordedAt": "2026-12-16T12:19:24.689Z"
+  "runId": "33e884cc-25d1-44d8-810e-d98526950649",
+  "recordedAt": "2026-12-16T15:16:02.370Z"
 }
