@@ -225,7 +225,7 @@ async function compile(
     Cmd: [
       "sh",
       "-ec",
-      "apt-get update && apt-get install -y --no-install-recommends cmake libclang-dev protobuf-compiler && cargo test --release --locked -p slot_clock --test controlled" +
+      "apt-get update && apt-get install -y --no-install-recommends cmake clang libclang-dev protobuf-compiler && cargo test --release --locked -p slot_clock --test controlled" +
       nativeTests.map((t) => ` && cargo test --release --locked -p ${t.package} --test ${t.target}`)
         .join("") +
       (clockOnly

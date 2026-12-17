@@ -1,0 +1,40 @@
+{
+  "passed": true,
+  "cuts": [
+    {
+      "stage": "captured",
+      "elapsedMs": 24632.787582999998,
+      "restoredSlot": 3,
+      "verifiedNextSlots": [
+        4,
+        5
+      ]
+    },
+    {
+      "stage": "candidate-verified",
+      "elapsedMs": 29301.263708000006,
+      "restoredSlot": 3,
+      "verifiedNextSlots": [
+        4,
+        5
+      ]
+    },
+    {
+      "stage": "committed",
+      "elapsedMs": 29673.447750000007,
+      "restoredSlot": 3,
+      "verifiedNextSlots": [
+        4,
+        5
+      ]
+    }
+  ],
+  "elapsedMs": 103151.286708,
+  "profile": "gloas",
+  "bake": "lh-bd65434",
+  "bakeKey": "632a4f161906612477f97d96823a9b9d8c7a59cd3811c7e53c383e5f586f0d9d",
+  "el": "reth-main-f4676ea",
+  "elImage": "sha256:c0829596463ba0511b5a16e1de232efb3844349d5718fc2655b366db67cf2a3d",
+  "runId": "33e884cc-25d1-44d8-810e-d98526950649",
+  "recordedAt": "2026-12-16T15:25:26.440Z"
+}

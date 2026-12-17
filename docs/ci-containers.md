@@ -9,19 +9,19 @@ version pulls existing client images by digest; it never invokes the Rust compil
 Each successful stable Chronix publication also updates `chronix-<profile>:latest` to the same
 image. Prereleases keep the existing `latest` tag unchanged.
 
-| Artifact                    | Example                                                   | Version source   |
-| --------------------------- | --------------------------------------------------------- | ---------------- |
-| Patched Pectra Lighthouse   | `chronix-lighthouse-pectra:v7.1.0-cfb1f7331064-b1-<hash>` | Upstream + baker |
-| Patched Gloas Lighthouse    | `chronix-lighthouse-gloas:v8.2.2-2d281dfa1b40-b1-<hash>`  | Upstream + baker |
-| Chronix with Pectra clients | `ghcr.io/lidofinance/chronix-pectra:v1.2.3`               | Git tag `v1.2.3` |
-| Chronix service for Gloas   | `ghcr.io/lidofinance/chronix-gloas:v1.2.3`                | Git tag `v1.2.3` |
+| Artifact                    | Example                                                       | Version source   |
+| --------------------------- | ------------------------------------------------------------- | ---------------- |
+| Patched Pectra Lighthouse   | `chronix-lighthouse-pectra:v7.1.0-cfb1f7331064-b1-<hash>`     | Upstream + baker |
+| Patched Gloas Lighthouse    | `chronix-lighthouse-gloas:v8.4.0-rc.2-bd6543400a2b-b3-<hash>` | Upstream + baker |
+| Chronix with Pectra clients | `ghcr.io/lidofinance/chronix-pectra:v1.2.3`                   | Git tag `v1.2.3` |
+| Chronix service for Gloas   | `ghcr.io/lidofinance/chronix-gloas:v1.2.3`                    | Git tag `v1.2.3` |
 
 Lighthouse repositories also live under `ghcr.io/lidofinance/`. Their tags are derived
 automatically: `v<upstream-version>-<commit-12>-b<baker-version>-<baker-hash-12>`. There is no
 manually assigned client release number. `clVersion`, the pinned `clRef`, and `bakerVersion` are
 declared in each profile recipe. The builder reads the actual upstream Cargo package version and
 rejects a mismatch. Only Gloas images are built and published now; the Pectra rows document
-historical releases. The existing pins declare 7.1.0 for Pectra and 8.2.2 for Gloas; the Gloas
+historical releases. The existing pins declare 7.1.0 for Pectra and 8.4.0-rc.2 for Gloas; the Gloas
 commit identifies the experimental branch even though its Cargo version is shared with other
 revisions.
 

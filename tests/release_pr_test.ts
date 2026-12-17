@@ -26,6 +26,8 @@ async function clients(
   const result: Record<string, PublishedClients> = {};
   for (const profile of selected) {
     const bake = await readBake(profile, "ci-main-merge");
+    // The tracked manifest may predate the recipe's Lighthouse pin.
+    bake.source.cl = profiles[profile].clRef;
     bake.recipe.clVersion = profiles[profile].clVersion;
     bake.recipe.bakerVersion = profiles[profile].bakerVersion;
     bake.lighthouse = await lighthouseBuild(profiles[profile], "linux/amd64");

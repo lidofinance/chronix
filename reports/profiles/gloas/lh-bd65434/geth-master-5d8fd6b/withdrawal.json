@@ -1,0 +1,135 @@
+{
+  "event": "withdrawal-passed",
+  "passed": true,
+  "elapsedMs": 46224.72625,
+  "exiting": {
+    "index": "0",
+    "balance": "31719676731",
+    "status": "active_exiting",
+    "validator": {
+      "pubkey": "0xa39882700ed7f72fcdbac07081b7c0c912cb8647ed8494926e6c9c2fc1a7415c7c60e3afcc3d3278fe25b50b851c3ad5",
+      "withdrawal_credentials": "0x010000000000000000000000f39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+      "effective_balance": "31000000000",
+      "slashed": false,
+      "activation_eligibility_epoch": "0",
+      "activation_epoch": "0",
+      "exit_epoch": "261",
+      "withdrawable_epoch": "517"
+    }
+  },
+  "afterFirstWithdrawal": {
+    "index": "0",
+    "balance": "0",
+    "status": "withdrawal_possible",
+    "validator": {
+      "pubkey": "0xa39882700ed7f72fcdbac07081b7c0c912cb8647ed8494926e6c9c2fc1a7415c7c60e3afcc3d3278fe25b50b851c3ad5",
+      "withdrawal_credentials": "0x010000000000000000000000f39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+      "effective_balance": "31000000000",
+      "slashed": false,
+      "activation_eligibility_epoch": "0",
+      "activation_epoch": "0",
+      "exit_epoch": "261",
+      "withdrawable_epoch": "517"
+    }
+  },
+  "exited": {
+    "index": "0",
+    "balance": "0",
+    "status": "withdrawal_done",
+    "validator": {
+      "pubkey": "0xa39882700ed7f72fcdbac07081b7c0c912cb8647ed8494926e6c9c2fc1a7415c7c60e3afcc3d3278fe25b50b851c3ad5",
+      "withdrawal_credentials": "0x010000000000000000000000f39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+      "effective_balance": "0",
+      "slashed": false,
+      "activation_eligibility_epoch": "0",
+      "activation_epoch": "0",
+      "exit_epoch": "261",
+      "withdrawable_epoch": "517"
+    }
+  },
+  "withdrawal": {
+    "index": "0x7d1",
+    "validatorIndex": "0x0",
+    "address": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+    "amount": "0x7623d1d92"
+  },
+  "requests": {
+    "direct": {
+      "hash": "0x15fec92f92077af3148f15b3ae30cc66b19df26be27400b41e286fd47a9a2783",
+      "fee": "1",
+      "gasUsed": "575533",
+      "exitEpoch": "261"
+    },
+    "withheld": {
+      "slot": 8197,
+      "hash": "0xb87fe0bd1c5564e1a194e2e503ba003d371f99d906f4a9ec05bef60c57ef7a49",
+      "exitEpoch": "261"
+    }
+  },
+  "status": {
+    "id": "withdrawal-43611ede",
+    "profile": "gloas",
+    "bake": "lh-bd65434",
+    "bakeKey": "632a4f161906612477f97d96823a9b9d8c7a59cd3811c7e53c383e5f586f0d9d",
+    "sessionId": "dcdd99ce-8d65-4c74-8085-977282ae411e",
+    "now": 2000294923.5,
+    "slot": 24576,
+    "automine": false,
+    "intervalMining": 0,
+    "el": {
+      "baseFeePerGas": "0x11",
+      "blobGasUsed": "0x0",
+      "blockAccessListHash": "0x5617e46a1b0d797368aa842b5fbcdbf6b719c512b7c02c44a483b8a30562980a",
+      "difficulty": "0x0",
+      "excessBlobGas": "0x0",
+      "extraData": "0xd883011107846765746888676f312e32372e31856c696e7578",
+      "gasLimit": "0xa7009b4",
+      "gasUsed": "0x0",
+      "hash": "0xd33cf9ae8c0c4202047da4dd75143e68257848080b2373c3c8cf807a0986e684",
+      "logsBloom": "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "miner": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+      "mixHash": "0x278b45d61fa56e8af0ce6814ebd439026dd55c1a57f33c10acbce0dbd9552cdd",
+      "nonce": "0x0000000000000000",
+      "number": "0x88",
+      "parentBeaconBlockRoot": "0x061af6802c1eb327c3ec48bdd5ea6e1ee23878b0c2dcbaa9ca0252083ea4b891",
+      "parentHash": "0x8aa774e92eba4fbc158e3603f1559c91838a614c972cfd76f76aa14ccb47af83",
+      "receiptsRoot": "0x56e81f171bcc55a6ff8345e692c0f86e5b48e01b996cadc001622fb5e363b421",
+      "requestsHash": "0xe3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "sha3Uncles": "0x1dcc4de8dec75d7aab85b567b6ccd41ad312451b948a7413f0a142fd40d49347",
+      "size": "0x2a2",
+      "slotNumber": "0x6000",
+      "stateRoot": "0x41532d67cac39e1b860685a37f179e17ef1240cc73c1c73cd679cb4765dd24f8",
+      "timestamp": "0x773a1400",
+      "transactions": [],
+      "transactionsRoot": "0x56e81f171bcc55a6ff8345e692c0f86e5b48e01b996cadc001622fb5e363b421",
+      "uncles": [],
+      "withdrawals": [],
+      "withdrawalsRoot": "0x56e81f171bcc55a6ff8345e692c0f86e5b48e01b996cadc001622fb5e363b421"
+    },
+    "finality": {
+      "execution_optimistic": false,
+      "finalized": false,
+      "data": {
+        "previous_justified": {
+          "epoch": "3",
+          "root": "0x0621e8ae42b0505c471d14aebdbe08639a031913ee84cd2bdbc15976ca77451a"
+        },
+        "current_justified": {
+          "epoch": "3",
+          "root": "0x0621e8ae42b0505c471d14aebdbe08639a031913ee84cd2bdbc15976ca77451a"
+        },
+        "finalized": {
+          "epoch": "2",
+          "root": "0xf5cb8268452e93af8b4630996cd4a73b115e3226560349eb3e29c4d234c6d97d"
+        }
+      }
+    }
+  },
+  "profile": "gloas",
+  "bake": "lh-bd65434",
+  "bakeKey": "632a4f161906612477f97d96823a9b9d8c7a59cd3811c7e53c383e5f586f0d9d",
+  "el": "geth-master-5d8fd6b",
+  "elImage": "sha256:50acd60c272047362ff5369de1eae09dc0094ba714eeff0f88e8ab64d53903e5",
+  "runId": "1638c587-8c3d-4581-bbc7-ed9a79474d2e",
+  "recordedAt": "2026-12-16T16:00:56.902Z"
+}

@@ -27,6 +27,8 @@ const descriptions: Record<string, string> = {
   clients: "stop, kill and restart of EL, beacon node and validator client through the API",
   "fork-transition":
     "Fulu genesis with a later Gloas fork keeps every slot, finality and snapshots",
+  "fork-topup":
+    "a top-up applied at the Gloas fork boundary keeps every slot, payload votes and finality",
   "large-network": "1024 validators with selected aggregators finalize, also partly offline",
   "blob-schedule": "genesis blob schedule limits blobs per block in the EL and Lighthouse",
   validators:

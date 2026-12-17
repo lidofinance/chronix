@@ -290,10 +290,9 @@ await using net = await Devnet.start({
 With `gloasForkEpoch`, slots before the fork use Fulu duty times from the beacon node's spec, carry
 their payload inside the block and have no payload timeliness committee. `withholdPayload` needs
 Gloas slots. Snapshots work on both sides of the fork: a Fulu head is saved with the payload its
-block carries, and a restored or imported pre-fork network forks again at the same epoch. The pinned
-Lighthouse cannot derive fork-epoch PTC duties from a pre-Gloas head state, so its validator client
-casts no payload attestations in the first Gloas epoch; Chronix does not wait for them there, and
-PTC votes start in the following epoch.
+block carries, and a restored or imported pre-fork network forks again at the same epoch. The
+payload timeliness committee votes from the first Gloas slot, and Chronix waits for its votes there
+as in every later slot.
 
 The total of all groups must stay within 64–1024 validators. From 1024 validators committees have 32
 members and only selected members aggregate; Chronix checks that selection with the same

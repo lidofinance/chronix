@@ -1,0 +1,97 @@
+{
+  "event": "history-passed",
+  "passed": true,
+  "elapsedMs": 198021.983708,
+  "history": "archive",
+  "depth": 800,
+  "oldSlot": 8,
+  "finalizedSlot": 736,
+  "snapshot": "b08acd17-b2d0-49e7-be5e-7c04ce7780c5",
+  "jump": {
+    "seconds": 259200,
+    "fromSlot": 1608,
+    "toSlot": 23208,
+    "offline": [
+      60,
+      61,
+      62,
+      63
+    ],
+    "destinationProposer": 30,
+    "destinationProduced": true,
+    "advanceMs": 24205.323665999982,
+    "readyMs": 24496.305290999997,
+    "receipt": {
+      "blockHash": "0x97b7c5b5c2108fe84b4c3b321f7110fe41322fe3d9554cfe29d77e09bc39826a",
+      "blockNumber": "0x64a"
+    }
+  },
+  "status": {
+    "id": "history-93dcc6d3",
+    "profile": "gloas",
+    "bake": "lh-bd65434",
+    "bakeKey": "632a4f161906612477f97d96823a9b9d8c7a59cd3811c7e53c383e5f586f0d9d",
+    "sessionId": "96091bf9-a827-4a3b-bb5a-f4258b955f72",
+    "now": 2000278519.5,
+    "slot": 23209,
+    "automine": false,
+    "intervalMining": 0,
+    "el": {
+      "baseFeePerGas": "0x7",
+      "blobGasUsed": "0x0",
+      "blockAccessListHash": "0xceb4e7507c41728df91b044ee71e748f492b7dd91b7a43a1cae099f10dbad258",
+      "difficulty": "0x0",
+      "excessBlobGas": "0x0",
+      "extraData": "0xd883011107846765746888676f312e32372e31856c696e7578",
+      "gasLimit": "0x3938700",
+      "gasUsed": "0x2ee0",
+      "hash": "0x97b7c5b5c2108fe84b4c3b321f7110fe41322fe3d9554cfe29d77e09bc39826a",
+      "logsBloom": "0x00000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000000",
+      "miner": "0xf39fd6e51aad88f6f4ce6ab8827279cfffb92266",
+      "mixHash": "0xbe517fca8c038a019f2fc2e99a2a92fd490ad90d5e9103bbc632ac6d61fccf17",
+      "nonce": "0x0000000000000000",
+      "number": "0x64a",
+      "parentBeaconBlockRoot": "0x88fe689a419612ad20bb65bfabe5bc6be671e0ac624b75b1c7c058685cafce27",
+      "parentHash": "0x334006bbc17a966df24249d6bde509cea74e6793ce141ae9fdc77ebe3c392857",
+      "receiptsRoot": "0x1c28b848d6ca8701ac373358e7e9451ec8931fc2f0234f9bdf6a5c6ad9470be9",
+      "requestsHash": "0xe3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "sha3Uncles": "0x1dcc4de8dec75d7aab85b567b6ccd41ad312451b948a7413f0a142fd40d49347",
+      "size": "0x319",
+      "slotNumber": "0x5aa9",
+      "stateRoot": "0x470652969dde5226ba110ee6e4aee01380b52c1073e98186746ea7fb3cab3130",
+      "timestamp": "0x7739d3ec",
+      "transactions": [
+        "0xca72c436e29559986fb32dff6bb12ba9f7796a52286f76aa4fae0c5646e461b4"
+      ],
+      "transactionsRoot": "0x50cf0140c951199bec97379e7b271ffb890a1e491fa0e81792653f57bcc24f90",
+      "uncles": [],
+      "withdrawals": [],
+      "withdrawalsRoot": "0x56e81f171bcc55a6ff8345e692c0f86e5b48e01b996cadc001622fb5e363b421"
+    },
+    "finality": {
+      "execution_optimistic": false,
+      "finalized": false,
+      "data": {
+        "previous_justified": {
+          "epoch": "49",
+          "root": "0xcb4f553eac5ea5ae3f9f340d4e56ae3654d22411d6d5d53c39cf7c2bf813c986"
+        },
+        "current_justified": {
+          "epoch": "49",
+          "root": "0xcb4f553eac5ea5ae3f9f340d4e56ae3654d22411d6d5d53c39cf7c2bf813c986"
+        },
+        "finalized": {
+          "epoch": "48",
+          "root": "0xe4c4eaa04786e7ce184542cae35b5d40c8fde58a985f098fd526766cc65f7aa9"
+        }
+      }
+    }
+  },
+  "profile": "gloas",
+  "bake": "lh-bd65434",
+  "bakeKey": "632a4f161906612477f97d96823a9b9d8c7a59cd3811c7e53c383e5f586f0d9d",
+  "el": "geth-master-5d8fd6b",
+  "elImage": "sha256:50acd60c272047362ff5369de1eae09dc0094ba714eeff0f88e8ab64d53903e5",
+  "runId": "1638c587-8c3d-4581-bbc7-ed9a79474d2e",
+  "recordedAt": "2026-12-16T16:20:49.723Z"
+}

@@ -155,6 +155,9 @@ edit('consensus/types/src/state/beacon_state.rs',
 (root / 'consensus/types/tests').mkdir(exist_ok=True)
 (root / 'consensus/types/tests/chronix_weighted_selection.rs').write_text(
     '#[path = "../src/state/chronix_weighted_selection.rs"]\nmod selection;\n')
+# The types package lists its test targets explicitly (autotests = false).
+with (root / 'consensus/types/Cargo.toml').open('a') as file:
+    file.write('\n[[test]]\nname = "chronix_weighted_selection"\npath = "tests/chronix_weighted_selection.rs"\n')
 
 shutil.copyfile('bakes/gloas/native/prepare_skip.rs', root / 'beacon_node/beacon_chain/src/chronix_controlled_skip.rs')
 edit('beacon_node/beacon_chain/src/lib.rs', 'pub mod chronix_sync_batch;', 'pub mod chronix_sync_batch;\nmod chronix_controlled_skip;')
@@ -189,7 +192,42 @@ edit('beacon_node/beacon_chain/src/beacon_proposer_cache.rs',
         } else { None };
         let (head_state_root, head_state) = cached.unwrap_or_else(||
             (head.head_state_root(), head.snapshot.beacon_state.clone()));''')
-for path in ['beacon_node/http_api/src/attester_duties.rs', 'beacon_node/http_api/src/ptc_duties.rs']:
+# PTC duties need no edit: upstream reads the advanced state through get_advanced_hot_state.
+# The shuffling cache keys the fork epoch's payload timeliness committees by the attester
+# shuffling id, and its first request comes from a head before the fork. Those committees depend
+# on the balances at the fork itself. The head block's state has the ones that block processing
+# uses, so a vote for the head is checked and aggregated against them.
+edit('beacon_node/beacon_chain/src/payload_attestation_verification/gossip_verified_payload_attestation.rs',
+     '''        let ptc = with_cached_shuffling(
+            ctx.canonical_head,
+            ctx.shuffling_cache,
+            ctx.store,
+            ctx.builder_onboarding_cache,
+            ctx.spec,
+            beacon_block_root,
+            message_epoch,
+            |cached_shuffling, _| cached_shuffling.ptc_for_slot(slot),
+        )?;''',
+     '''        let cached_head = ctx.canonical_head.cached_head();
+        let head_ptc = if cached_head.head_block_root() == beacon_block_root {
+            cached_head.snapshot.beacon_state.get_ptc(slot, ctx.spec).ok()
+        } else {
+            None
+        };
+        let ptc = match head_ptc {
+            Some(ptc) => ptc,
+            None => with_cached_shuffling(
+                ctx.canonical_head,
+                ctx.shuffling_cache,
+                ctx.store,
+                ctx.builder_onboarding_cache,
+                ctx.spec,
+                beacon_block_root,
+                message_epoch,
+                |cached_shuffling, _| cached_shuffling.ptc_for_slot(slot),
+            )?,
+        };''')
+for path in ['beacon_node/http_api/src/attester_duties.rs']:
     edit(path, '''            Some((
                 head.beacon_state_root(),
                 head.beacon_state.clone(),

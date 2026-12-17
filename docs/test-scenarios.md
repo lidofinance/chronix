@@ -54,13 +54,14 @@ Validators are defined in groups, each with its own parameters.
 
 Only network config values change; the preset stays mainnet with 32 slots of 12 seconds per epoch.
 
-| Parameter                                                       | How                                                     | Status                                                   |
-| --------------------------------------------------------------- | ------------------------------------------------------- | -------------------------------------------------------- |
-| `CHURN_LIMIT_QUOTIENT`, `CONSOLIDATION_CHURN_LIMIT_QUOTIENT`    | `churnLimitQuotient`, `consolidationChurnLimitQuotient` | ✅                                                       |
-| `SHARD_COMMITTEE_PERIOD`, `MIN_VALIDATOR_WITHDRAWABILITY_DELAY` | `spec`                                                  | ✅                                                       |
-| `EJECTION_BALANCE`, churn limits                                | `spec`                                                  | ✅                                                       |
-| Blob limits                                                     | `blobSchedule: [{ epoch, max, target }]` for EL and CL  | ✅                                                       |
-| Gloas fork epoch (fork during a scenario)                       | `gloasForkEpoch`; Fulu before the fork                  | ✅ PTC votes start one epoch after the fork (Lighthouse) |
+| Parameter                                                       | How                                                     | Status                                     |
+| --------------------------------------------------------------- | ------------------------------------------------------- | ------------------------------------------ |
+| `CHURN_LIMIT_QUOTIENT`, `CONSOLIDATION_CHURN_LIMIT_QUOTIENT`    | `churnLimitQuotient`, `consolidationChurnLimitQuotient` | ✅                                         |
+| `SHARD_COMMITTEE_PERIOD`, `MIN_VALIDATOR_WITHDRAWABILITY_DELAY` | `spec`                                                  | ✅                                         |
+| `EJECTION_BALANCE`, churn limits                                | `spec`                                                  | ✅                                         |
+| Blob limits                                                     | `blobSchedule: [{ epoch, max, target }]` for EL and CL  | ✅                                         |
+| Gloas fork epoch (fork during a scenario)                       | `gloasForkEpoch`; Fulu before the fork                  | ✅ PTC votes start at the first Gloas slot |
+| A balance change at the fork boundary                           | a top-up that becomes final in the last Fulu epoch      | ✅ scenario `fork-topup`                   |
 
 ## Validators
 

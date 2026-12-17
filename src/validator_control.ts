@@ -300,14 +300,11 @@ export class ValidatorControl {
       `attesters:${epoch}:${indices.length}`,
       () => duties<AttesterDuty>("attester", epoch),
     );
-    // Before Gloas there is no PTC; in the fork epoch a pre-Gloas head cannot compute it, and the
-    // VC cannot know it either, so it is never awaited there.
-    const ptc = this.gloasForkSlot > 0 && epoch * 32 <= this.gloasForkSlot
-      ? { data: [] }
-      : await this.cached(
-        `ptc:${epoch}:${indices.length}`,
-        () => duties<{ slot: string; validator_index: string }>("ptc", epoch),
-      );
+    // Before Gloas there is no PTC, and the beacon node refuses the query.
+    const ptc = epoch * 32 < this.gloasForkSlot ? { data: [] } : await this.cached(
+      `ptc:${epoch}:${indices.length}`,
+      () => duties<{ slot: string; validator_index: string }>("ptc", epoch),
+    );
     const proposer = proposers.data.find((duty) => Number(duty.slot) === slot)?.validator_index;
     return {
       silent,

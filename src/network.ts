@@ -262,7 +262,6 @@ export class Network {
     if (ptcReadiness) {
       this.ptcReadiness = new PtcReadiness();
       this.ptcReadiness.recent = (epoch) => this.validatorControl?.recent(epoch) ?? new Set();
-      this.ptcReadiness.gloasEpoch = config.genesis?.gloasForkEpoch ?? 0;
     }
     const clockEnv = config.mode === "controlled"
       ? [
