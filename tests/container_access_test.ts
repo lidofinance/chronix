@@ -177,6 +177,28 @@ Deno.test("client logs select exact owner and role, demux stdout/stderr, and sup
   sink.destroy();
 });
 
+Deno.test("a client log of 10,000 lines comes out whole", async () => {
+  const infra = new Infrastructure("unit-long-log");
+  const lines = Array.from({ length: 10_000 }, (_, i) => `line ${i}\n`);
+  // One line is longer than any chunk, so frames also span chunk borders.
+  lines.push(`${"x".repeat(40_000)}\n`);
+  infra.docker.listContainers = () =>
+    Promise.resolve([{ Id: "owned" }]) as ReturnType<typeof infra.docker.listContainers>;
+  infra.docker.getContainer = () =>
+    ({
+      logs: () => Promise.resolve(Buffer.concat(lines.map((line) => frame(1, line)))),
+    }) as unknown as ReturnType<typeof infra.docker.getContainer>;
+  const output: Uint8Array[] = [];
+  const stdout = new Writable({
+    write(chunk, _encoding, done) {
+      output.push(chunk);
+      done();
+    },
+  });
+  await infra.clientLogs("bn", { tail: "all" }, stdout, new PassThrough());
+  assert.equal(Buffer.concat(output).toString(), lines.join(""));
+});
+
 Deno.test("container CLI selects client logs and requires explicit token access", () => {
   assert.deepEqual(clientCommand(["logs", "cl", "--tail", "42", "--follow"]), {
     command: "logs",
