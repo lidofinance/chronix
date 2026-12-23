@@ -18,6 +18,13 @@ import { deadline } from "./http.ts";
 export const LABEL = "io.chronix.id";
 export const ROLE = "io.chronix.role";
 export const GENERATION = "io.chronix.generation";
+/**
+ * docker-modem's `demuxStream` recurses for every frame of a chunk and copies the rest of the chunk
+ * each time. A whole log in one chunk takes gigabytes or overflows the stack.
+ */
+function* chunks(data: Uint8Array, size = 16 * 1024): Generator<Uint8Array> {
+  for (let start = 0; start < data.length; start += size) yield data.subarray(start, start + size);
+}
 export function dockerClient(): Docker {
   const host = Deno.env.get("DOCKER_HOST");
   const explicit = Deno.env.get("CHRONIX_DOCKER_SOCKET");
@@ -463,7 +470,7 @@ export class Infrastructure {
     const data = options.follow
       ? await container.logs({ ...logOptions, follow: true })
       : await container.logs({ ...logOptions, follow: false });
-    const stream = data instanceof Uint8Array ? Readable.from([data]) : data as Readable;
+    const stream = data instanceof Uint8Array ? Readable.from(chunks(data)) : data as Readable;
     const done = finished(stream, { cleanup: true });
     this.docker.modem.demuxStream(stream, stdout, stderr);
     await done;
